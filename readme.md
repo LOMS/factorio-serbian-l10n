@@ -4,6 +4,17 @@
 
 Преведени су `base`, `space-age`, `quality`, `recycler`, `elevated-rails`; `core` (интерфејс) само делимично.
 
+## Како инсталирати
+
+1. Преузети [factorio-serbian-locale.zip](https://github.com/LOMS/factorio-serbian-l10n/releases/latest/download/factorio-serbian-locale.zip).
+2. Затворити игру и отворити њен фолдер (Steam: десни клик на Factorio → Manage → Browse local files).
+3. Распаковати архиву у тај фолдер и дозволити замену фајлова. Windows: Extract All, па изабрати баш фолдер игре.
+4. У игри, Settings → Interface, изабрати **Српски** или **Srpski (latinica)**.вв
+
+На macOS фолдер игре је `factorio.app/Contents`: `ditto -x -k factorio-serbian-locale.zip путања/до/factorio.app/Contents`.
+
+После ажурирања игре по потреби поновити инсталацију.
+
 ## Употреба
 
 Потребан је Python 3. Путања до игре: променљива `FACTORIO_PATH` или `tools/common.py`.
