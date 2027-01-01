@@ -9,28 +9,30 @@
 1. Преузети [factorio-serbian-locale.zip](https://github.com/LOMS/factorio-serbian-l10n/releases/latest/download/factorio-serbian-locale.zip).
 2. Затворити игру и отворити њен фолдер (Steam: десни клик на Factorio → Manage → Browse local files).
 3. Распаковати архиву у тај фолдер и дозволити замену фајлова. Windows: Extract All, па изабрати баш фолдер игре.
-4. У игри, Settings → Interface, изабрати **Српски** или **Srpski (latinica)**.вв
+4. У игри, Settings → Interface, изабрати **Српски** или **Srpski (latinica)**.
 
 На macOS фолдер игре је `factorio.app/Contents`: `ditto -x -k factorio-serbian-locale.zip путања/до/factorio.app/Contents`.
 
 После ажурирања игре по потреби поновити инсталацију.
 
-## Употреба
+## Дорада локализације
 
-Потребан је Python 3. Путања до игре: променљива `FACTORIO_PATH` или `tools/common.py`.
+Овај део је за оне који желе да исправљају или допуњују превод. За играње није потребан.
+
+Преводи су у `src/translations/*.po`. Мењати само `msgstr`, и то **латиницом**: ћирилица се прави аутоматски. Речи које треба да остану латиницом уписују се у `src/keep-latin.txt`.
+
+Потребни су Python 3 и инсталирана игра (путања: променљива `FACTORIO_PATH` или `tools/common.py`).
 
 ```shell
-just build     # build/factorio-serbian-locale.zip, распаковати у Factorio фолдер
-just install   # билд + копирање у игру (оригинали иду у backup/)
-just dry-run   # шта би install променио
+just extract   # преузме нове и измењене редове из игре
 just check     # покривеност и покварене ознаке
 just missing   # плус списак непреведених редова
-just translit улаз.cfg излаз.cfg
+just dry-run   # шта би install променио
+just install   # билд + копирање у игру (оригинали иду у backup/)
+just compile   # само архива: build/factorio-serbian-locale.zip
 ```
 
 Без [just](https://github.com/casey/just) исто раде скрипте из `tools/`.
-
-Преводе мењати само у `src/` (ћирилица). Ажурирање игре преко Steam-а враћа оригиналне фајлове, тада поново покренути `install.py`.
 
 ## Издање
 
