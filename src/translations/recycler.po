@@ -1,0 +1,54 @@
+msgctxt ".recycler-input-slot-tooltip"
+msgen "Item to be recycled"
+msgru "Предмет для переработки"
+msgstr "Predmet za reciklažu"
+
+msgctxt "mod-name.recycler"
+msgen "Recycler"
+msgru "Переработчик"
+msgstr "Reciklator"
+
+msgctxt "mod-description.recycler"
+msgen "Get ingredients back!"
+msgru "Получи ингредиенты обратно!"
+msgstr "Vrati sastojke!"
+
+msgctxt "technology-name.recycling"
+msgen "Recycling"
+msgru "Переработка"
+msgstr "Reciklaža"
+
+msgctxt "technology-description.recycling"
+msgen "The recycler reverses most processes except smelting and chemistry, returning 25% of the ingredients on average. Fluid ingredients are not regained. Other items are usually returned 25% of the time (losing 75%)."
+msgru "Переработчик обращает вспять большинство процессов, кроме плавки и химии, и возвращает в среднем 25% ингредиентов. Жидкие ингредиенты не возвращаются. Другие предметы обычно возвращаются в 25% случаев (теряется 75%)."
+msgstr "Reciklator obrće većinu procesa osim topljenja i hemije i u proseku vraća 25% sastojaka. Tečni sastojci se ne vraćaju. Ostali predmeti se obično vraćaju u 25% slučajeva (gubi se 75%)."
+
+msgctxt "entity-name.recycler"
+msgen "Recycler"
+msgru "Переработчик"
+msgstr "Reciklator"
+
+msgctxt "entity-description.recycler"
+msgen "The recycler reverses most processes except smelting and chemistry, returning 25% of the ingredients on average. Fluid ingredients are not regained. Other items are usually returned 25% of the time (losing 75%)."
+msgru "Переработчик обращает вспять большинство процессов, кроме плавки и химии, и возвращает в среднем 25% ингредиентов. Жидкие ингредиенты не возвращаются. Другие предметы обычно возвращаются в 25% случаев (теряется 75%)."
+msgstr "Reciklator obrće većinu procesa osim topljenja i hemije i u proseku vraća 25% sastojaka. Tečni sastojci se ne vraćaju. Ostali predmeti se obično vraćaju u 25% slučajeva (gubi se 75%)."
+
+msgctxt "recipe-name.recycling"
+msgen "__1__ recycling"
+msgru "__1__: переработка"
+msgstr "Reciklaža: __1__"
+
+msgctxt "inventory-restriction.cant-be-recycled"
+msgen "__1__ cannot be recycled."
+msgru "__1__ невозможно переработать."
+msgstr "__1__ se ne može reciklirati."
+
+msgctxt "inventory-restriction.cant-be-recycled_until"
+msgen "__1__ cannot be recycled until __2__ is researched."
+msgru "__1__ невозможно переработать, пока __2__ не исследована."
+msgstr "__1__ se ne može reciklirati dok se ne istraži __2__."
+
+msgctxt "tips-and-tricks-item-description.production-entity-list"
+msgen "[entity=electric-mining-drill] Electric mining drill \n[entity=pumpjack] Pumpjack \n[entity=assembling-machine-2] Assembling machine 2 \n[entity=assembling-machine-3] Assembling machine 3 \n[entity=electric-furnace] Electric furnace \n[entity=recycler] Recycler \n[entity=chemical-plant] Chemical plant \n[entity=centrifuge] Centrifuge"
+msgru "[entity=electric-mining-drill] Электрический бур \n[entity=pumpjack] Насосная станция \n[entity=assembling-machine-2] Сборочный автомат 2 \n[entity=assembling-machine-3] Сборочный автомат 3 \n[entity=electric-furnace] Электрическая печь \n[entity=recycler] Переработчик \n[entity=chemical-plant] Химический завод \n[entity=centrifuge] Центрифуга"
+msgstr "[entity=electric-mining-drill] Električna bušilica \n[entity=pumpjack] Naftna pumpa \n[entity=assembling-machine-2] Mašina za sklapanje 2 \n[entity=assembling-machine-3] Mašina za sklapanje 3 \n[entity=electric-furnace] Električna peć \n[entity=recycler] Reciklator \n[entity=chemical-plant] Hemijska fabrika \n[entity=centrifuge] Centrifuga"

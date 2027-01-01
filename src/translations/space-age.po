@@ -1,0 +1,4389 @@
+msgctxt "autoplace-control-names.gleba_plants"
+msgen "Gleba plants"
+msgru "Растения Глебы"
+msgstr "Biljke na Glebi"
+
+msgctxt "autoplace-control-names.gleba_enemy_base"
+msgen "Gleba enemy bases"
+msgru "Вражеские базы Глебы"
+msgstr "Neprijateljske baze na Glebi"
+
+msgctxt "autoplace-control-names.gleba_water"
+msgen "Gleba water"
+msgru "Вода Глебы"
+msgstr "Voda na Glebi"
+
+msgctxt "autoplace-control-names.fulgora_islands"
+msgen "Fulgora islands"
+msgru "Острова Фульгоры"
+msgstr "Ostrva na Fulgori"
+
+msgctxt "autoplace-control-names.vulcanus_volcanism"
+msgen "Vulcanus volcanism"
+msgru "Вулканическая активность Вулкана"
+msgstr "Vulkanizam na Vulcanusu"
+
+msgctxt "autoplace-control-names.gleba_cliff"
+msgen "Gleba cliffs"
+msgru "Скалы Глебы"
+msgstr "Litice na Glebi"
+
+msgctxt "autoplace-control-names.fulgora_cliff"
+msgen "Fulgora cliffs"
+msgru "Скалы Фульгоры"
+msgstr "Litice na Fulgori"
+
+msgctxt "map-gen-preset-name.vulcanus"
+msgen "Vulcanus"
+msgru "Вулкан"
+msgstr "Vulcanus"
+
+msgctxt "map-gen-preset-description.vulcanus"
+msgen "A highly volcanically active planet."
+msgru "Планета с высокой вулканической активностью."
+msgstr "Vrlo vulkanski aktivna planeta."
+
+msgctxt "entity-description.cargo-landing-pad"
+msgen "Creates a landing spot for all items ejected from space platforms in orbit. Makes logistic requests for items from orbiting platforms."
+msgru "Создаёт место приземления для всех предметов, сбрасываемых с космических платформ на орбите. Делает логистические запросы на предметы с орбитальных платформ."
+msgstr "Označava mesto za sletanje svih predmeta koji se izbace sa svemirskih platformi u orbiti. Šalje logističke zahteve za predmete sa platformi u orbiti."
+
+msgctxt "entity-description.offshore-pump"
+msgen "Extracts fluid from bodies of water, lava, and various oceans."
+msgru "Качает жидкость из водоёмов, лавы и различных океанов."
+msgstr "Crpi tečnost iz vodenih površina, lave i raznih okeana."
+
+msgctxt "entity-description.turbo-underground-belt"
+msgen "Used to allow a belt to cross entities or impassable terrain."
+msgru "Используется для того, чтобы позволить конвейеру пересекать объекты или непроходимую местность."
+msgstr "Omogućava pokretnoj traci da pređe preko objekata ili neprohodnog terena."
+
+msgctxt "entity-description.turbo-splitter"
+msgen "Splits and/or joins transport belts' cargo 1:1."
+msgru "Объединяет или разделяет входящий поток с конвейеров в соотношении 1:1."
+msgstr "Spaja i/ili razdvaja teret pokretnih traka u odnosu 1:1."
+
+msgctxt "entity-description.rocket-silo"
+msgen "Used to launch items and players to space platforms."
+msgru "Используется для запуска предметов и игроков на космические платформы."
+msgstr "Koristi se za lansiranje predmeta i igrača na svemirske platforme."
+
+msgctxt "entity-description.cargo-bay"
+msgen "Increases the hub and landing pad inventory size, and adds an additional cargo hatch."
+msgru "Увеличивает размер инвентаря хаба и посадочной площадки и добавляет дополнительный грузовой люк."
+msgstr "Povećava kapacitet inventara haba i teretnog sletališta i dodaje još jedan teretni otvor."
+
+msgctxt "entity-description.landing-pad-unloading-bay"
+msgen "Allows inserters to remove items from the shared inventory when attached to a cargo landing pad."
+msgru "Позволяет манипуляторам удалять предметы из общего инвентаря при присоединении к грузовой площадке."
+msgstr "Kada je priključen na teretno sletalište, omogućava umetačima da uzimaju predmete iz zajedničkog inventara."
+
+msgctxt "entity-description.cargo-pod"
+msgen "Used to transfer items from the space platform to the planet's surface.\nIt is launched automatically upon a space platform arriving in orbit if the [entity=cargo-landing-pad] is requesting cargo.\nIt can be sent manually by __CONTROL__stack-transfer__ on the item icon in the space platform hub GUI."
+msgru "Используется для передачи предметов с космической платформы на поверхность планеты.\nОна запускается автоматически при прибытии космической платформы на орбиту, если [entity=cargo-landing-pad] запрашивает груз.\nОна может быть отправлена вручную с помощью __CONTROL__stack-transfer__ на значке предмета в графическом интерфейсе хаба космической платформы."
+msgstr "Koristi se za prebacivanje predmeta sa svemirske platforme na površinu planete.\nLansira se automatski kada svemirska platforma stigne u orbitu, ako [entity=cargo-landing-pad] zahteva teret.\nMože se poslati i ručno pomoću __CONTROL__stack-transfer__ na ikonici predmeta u interfejsu haba svemirske platforme."
+
+msgctxt "entity-description.cargo-pod-container"
+msgen "Appears on the planet's surface with cargo from the space platform. It is destroyed upon removing the cargo.\nWhen [entity=cargo-landing-pad] is built, delivery pods stop arriving at the initial coordinates, and cargo is delivered directly there."
+msgru "Появляется на поверхности планеты вместе с грузом с космической платформы. Уничтожается при удалении груза.\nКогда построена [entity=cargo-landing-pad], капсулы доставки перестают прибывать в начальные координаты, и груз доставляется на площадку."
+msgstr "Pojavljuje se na površini planete sa teretom sa svemirske platforme. Uništava se kada se teret izvadi.\nKada se izgradi [entity=cargo-landing-pad], kapsule sa dostavom prestaju da sleću na početne koordinate, a teret se dostavlja direktno tamo."
+
+msgctxt "entity-description.big-mining-drill"
+msgen "A larger more powerful drill with a large mining area. Can mine harder ores."
+msgru "Более мощный бур с большой площадью добычи. Может добывать более твёрдые руды."
+msgstr "Veća i snažnija bušilica sa velikom površinom vađenja. Može da vadi tvrđe rude."
+
+msgctxt "entity-description.agricultural-tower"
+msgen "Plants seeds and harvests mature plants."
+msgru "Сажает семена и собирает выросшие растения."
+msgstr "Sadi seme i bere zrele biljke."
+
+msgctxt "entity-description.asteroid-collector"
+msgen "Collects asteroid chunks. Bigger asteroids must be broken up into chunks by turrets."
+msgru "Собирает обломки астероидов. Крупные астероиды должны быть разбиты на мелкие куски турелями."
+msgstr "Sakuplja komade asteroida. Kupole moraju razbiti veće asteroide na komade."
+
+msgctxt "entity-description.captive-biter-spawner"
+msgen "This creature requires food and will slowly starve if not fed. It will transform upon starvation. It can be captured by targeting [entity=biter-spawner] with [item=capture-robot-rocket]"
+msgru "Этому существу требуется пища, и если его не кормить, оно будет медленно умирать от голода. После голодания оно трансформируется. Его можно захватить, нацелив [item=capture-robot-rocket] на [entity=biter-spawner]."
+msgstr "Ovom stvorenju je potrebna hrana i polako će umirati od gladi ako se ne hrani. Od gladi će se preobraziti. Može se zarobiti ciljanjem gnezda [entity=biter-spawner] pomoću [item=capture-robot-rocket]."
+
+msgctxt "entity-description.capture-robot"
+msgen "Grapples on and captures the targeted [entity=biter-spawner] into [entity=captive-biter-spawner]."
+msgru "Захватывает и превращает целевой [entity=biter-spawner] в [entity=captive-biter-spawner]."
+msgstr "Kači se za ciljano gnezdo [entity=biter-spawner] i zarobljava ga, pretvarajući ga u [entity=captive-biter-spawner]."
+
+msgctxt "entity-description.capture-robot-rocket"
+msgen "Grapples on and captures the targeted [entity=biter-spawner] into [entity=captive-biter-spawner]."
+msgru "Захватывает и превращает целевой [entity=biter-spawner] в [entity=captive-biter-spawner]."
+msgstr "Kači se za ciljano gnezdo [entity=biter-spawner] i zarobljava ga, pretvarajući ga u [entity=captive-biter-spawner]."
+
+msgctxt "entity-description.crusher"
+msgen "Can crush certain items, such as asteroids, into smaller chunks."
+msgru "Может дробить некоторые предметы, например астероиды, на мелкие кусочки."
+msgstr "Može da drobi određene predmete, kao što su asteroidi, u manje komade."
+
+msgctxt "entity-description.cryogenic-plant"
+msgen "Critical for cryogenic research and processes."
+msgru "Критически важен для криогенных исследований и процессов."
+msgstr "Neophodna za kriogena istraživanja i procese."
+
+msgctxt "entity-description.electromagnetic-plant"
+msgen "Critical for electromagnetic research and processes."
+msgru "Критически важен для электромагнитных исследований и процессов."
+msgstr "Neophodna za elektromagnetna istraživanja i procese."
+
+msgctxt "entity-description.foundry"
+msgen "Allows new smelting and metallurgy recipes."
+msgru "Позволяет использовать новые рецепты плавки и металлургии."
+msgstr "Omogućuje nove recepte topljenja i metalurgije."
+
+msgctxt "entity-description.fusion-reactor"
+msgen "Uses fluoroketone with fusion power cells to make plasma."
+msgru "Использует фторкетон с термоядерными топливными элементами для получения плазмы."
+msgstr "Koristi fluoroketon i fuzione gorivne ćelije za stvaranje plazme."
+
+msgctxt "entity-description.fusion-generator"
+msgen "Consumes plasma to create electric energy."
+msgru "Потребляет плазму для генерации электроэнергии."
+msgstr "Troši plazmu za proizvodnju električne energije."
+
+msgctxt "entity-description.heating-tower"
+msgen "Generates heat from chemical fuels with very high efficiency. Does not stop burning when at maximum temperature. Passes heat to connected heat pipes which can be used for steam power, or to prevent freezing."
+msgru "Генерирует тепло из химического топлива с очень высокой эффективностью. Не прекращает горение при достижении максимальной температуры. Передаёт тепло в подключённые тепловые трубы, которые можно использовать для получения пара или для предотвращения замерзания."
+msgstr "Sa veoma visokom efikasnošću stvara toplotu od hemijskih goriva. Ne prestaje da sagoreva ni na maksimalnoj temperaturi. Prenosi toplotu na povezane toplotne cevi, koje se mogu koristiti za parne pogone ili za sprečavanje zamrzavanja."
+
+msgctxt "entity-description.lightning-collector"
+msgen "Protects a large area from lightning strikes and converts the energy into the electric network."
+msgru "Защищает большую территорию от ударов молний и передаёт их энергию в электрическую сеть."
+msgstr "Štiti veliku površinu od udara munja i njihovu energiju predaje u električnu mrežu."
+
+msgctxt "entity-description.lightning-rod"
+msgen "Protects a small area from lightning strikes and converts the energy into the electric network."
+msgru "Защищает небольшую территорию от ударов молний и передаёт их энергию в электрическую сеть."
+msgstr "Štiti malu površinu od udara munja i njihovu energiju predaje u električnu mrežu."
+
+msgctxt "entity-description.railgun-turret"
+msgen "A long range electric cannon turret. Effective against enemies and asteroids."
+msgru "Электрическая пушечная турель большой дальности. Эффективна против врагов и астероидов."
+msgstr "Električna topovska kupola velikog dometa. Efikasna protiv neprijatelja i asteroida."
+
+msgctxt "entity-description.thruster"
+msgen "Allows space platforms to travel to other planets. Must be built on the south edge of space platform."
+msgru "Позволяет космическим платформам путешествовать к другим планетам. Должен быть построен на южном краю космической платформы."
+msgstr "Omogućava svemirskim platformama da putuju na druge planete. Mora se postaviti na južnoj ivici svemirske platforme."
+
+msgctxt "entity-description.tesla-turret"
+msgen "Electrocutes a nearby enemy. The electric bolt can bounce to secondary enemies in an arcing chain."
+msgru "Бьёт током по ближайшему противнику. Электрический импульс может перескочить к другим врагам по цепочке."
+msgstr "Udara strujom neprijatelja u blizini. Električni luk može lančano preskakati na druge neprijatelje."
+
+msgctxt "entity-description.jellystem"
+msgen "A Gleba abomination that grows wrinkled jellynuts."
+msgru "Мерзость с Глебы, которая выращивает сморщенные желеорехи."
+msgstr "Grozota sa Glebe na kojoj rastu smežurani želeorasi."
+
+msgctxt "entity-description.yumako-tree"
+msgen "A Gleba tree that yields nutritious yumako fruit."
+msgru "Дерево с Глебы, дающее питательные фрукты юмако."
+msgstr "Drvo sa Glebe koje daje hranljive plodove jumaka."
+
+msgctxt "entity-description.space-platform-hub"
+msgen "The platform hub is the core of the space platform. It receives items from planets and dispatches them to cargo landing pads. It is created by launching [item=space-platform-starter-pack]."
+msgru "Хаб платформы - это ядро космической платформы. Он получает предметы с планет и отправляет их на грузовые посадочные площадки. Отправьте в космос [item=space-platform-starter-pack] для создания хаба."
+msgstr "Hab je jezgro svemirske platforme. Prima predmete sa planeta i šalje ih na teretna sletališta. Pravi se lansiranjem [item=space-platform-starter-pack]."
+
+msgctxt "entity-description.lightning"
+msgen "Lightning is a natural phenomenon that damages unprotected entities and the player character. At the same time, it can be used as a source of energy."
+msgru "Молния - это природное явление, которое наносит урон незащищённым объектам и персонажу игрока. В то же время её можно использовать как источник энергии."
+msgstr "Munja je prirodna pojava koja oštećuje nezaštićene objekte i lik igrača. Istovremeno se može koristiti kao izvor energije."
+
+msgctxt "entity-description.stack-inserter"
+msgen "Stack inserter capable of filling transport belts in layers."
+msgru "Пакетный манипулятор способен заполнять конвейеры послойно."
+msgstr "Slažući umetač može da puni pokretne trake u više slojeva."
+
+msgctxt "entity-description.fulgoran-ruin-attractor"
+msgen "Protects a small area from lightning strikes."
+msgru "Защищает небольшую территорию от ударов молний."
+msgstr "Štiti malu površinu od udara munja."
+
+msgctxt "entity-description.small-demolisher"
+msgen "A massive territorial creature with high regeneration. Does not like to be disturbed."
+msgru "Массивное территориальное существо с высокой регенерацией. Не любит, когда его беспокоят."
+msgstr "Ogromno teritorijalno stvorenje koje se brzo regeneriše. Ne voli da bude uznemiren."
+
+msgctxt "entity-description.medium-demolisher"
+msgen "A massive territorial creature with high regeneration. Does not like to be disturbed."
+msgru "Массивное территориальное существо с высокой регенерацией. Не любит, когда его беспокоят."
+msgstr "Ogromno teritorijalno stvorenje koje se brzo regeneriše. Ne voli da bude uznemiren."
+
+msgctxt "entity-description.big-demolisher"
+msgen "A massive territorial creature with high regeneration. Does not like to be disturbed."
+msgru "Массивное территориальное существо с высокой регенерацией. Не любит, когда его беспокоят."
+msgstr "Ogromno teritorijalno stvorenje koje se brzo regeneriše. Ne voli da bude uznemiren."
+
+msgctxt "entity-description.iron-stromatolite"
+msgen "A rocky formation caused by iron bacteria."
+msgru "Скалистое образование, вызванное жизнедеятельностью железобактерий."
+msgstr "Stenovita tvorevina koju stvaraju gvozdene bakterije."
+
+msgctxt "entity-description.copper-stromatolite"
+msgen "A rocky formation caused by copper bacteria."
+msgru "Скалистое образование, вызванное жизнедеятельностью меднобактерий."
+msgstr "Stenovita tvorevina koju stvaraju bakarne bakterije."
+
+msgctxt "entity-name.vulcanus-chimney"
+msgen "Chimney vent"
+msgru "Дымоход"
+msgstr "Dimnjak oduška"
+
+msgctxt "entity-name.vulcanus-chimney-faded"
+msgen "Faded chimney vent"
+msgru "Потускневший дымоход"
+msgstr "Izbledeli dimnjak oduška"
+
+msgctxt "entity-name.vulcanus-chimney-cold"
+msgen "Extinct chimney vent"
+msgru "Потухший дымоход"
+msgstr "Ugašeni dimnjak oduška"
+
+msgctxt "entity-name.vulcanus-chimney-short"
+msgen "Short chimney"
+msgru "Короткий дымоход"
+msgstr "Kratak dimnjak"
+
+msgctxt "entity-name.vulcanus-chimney-truncated"
+msgen "Truncated chimney"
+msgru "Обвалившийся дымоход"
+msgstr "Obrušeni dimnjak"
+
+msgctxt "entity-name.huge-volcanic-rock"
+msgen "Huge volcanic rock"
+msgru "Огромный вулканический камень"
+msgstr "Ogromna vulkanska stena"
+
+msgctxt "entity-name.huge-volcanic-rock-hot"
+msgen "Huge hot volcanic rock"
+msgru "Огромный горячий вулканический камень"
+msgstr "Ogromna vrela vulkanska stena"
+
+msgctxt "entity-name.big-volcanic-rock"
+msgen "Big volcanic rock"
+msgru "Большой вулканический камень"
+msgstr "Velika vulkanska stena"
+
+msgctxt "entity-name.big-volcanic-rock-hot"
+msgen "Big hot volcanic rock"
+msgru "Большой горячий вулканический камень"
+msgstr "Velika vrela vulkanska stena"
+
+msgctxt "entity-name.boompuff-explosion"
+msgen "Boompuff"
+msgru "Взрыв хлопушки"
+msgstr "Bumpaf"
+
+msgctxt "entity-name.biochamber"
+msgen "Biochamber"
+msgru "Биокамера"
+msgstr "Biokomora"
+
+msgctxt "entity-name.scrap"
+msgen "Scrap"
+msgru "Металлолом"
+msgstr "Otpad"
+
+msgctxt "entity-name.fulgoran-ruin-attractor"
+msgen "Fulgoran lightning attractor"
+msgru "Фульгорианский аттрактор молний"
+msgstr "Fulgorski atraktor munja"
+
+msgctxt "entity-name.fulgoran-ruin-stonehenge"
+msgen "Big Fulgoran ruin"
+msgru "Большие фульгорианские руины"
+msgstr "Velika fulgorska ruševina"
+
+msgctxt "entity-name.fulgoran-ruin-vault"
+msgen "Fulgoran vault ruin"
+msgru "Руины фульгорианского хранилища"
+msgstr "Ruševina fulgorskog trezora"
+
+msgctxt "entity-name.fulgoran-ruin-colossal"
+msgen "Colossal Fulgoran ruin"
+msgru "Гигантские фульгорианские руины"
+msgstr "Kolosalna fulgorska ruševina"
+
+msgctxt "entity-name.fulgoran-ruin-huge"
+msgen "Huge Fulgoran ruin"
+msgru "Огромные фульгорианские руины"
+msgstr "Ogromna fulgorska ruševina"
+
+msgctxt "entity-name.fulgoran-ruin-big"
+msgen "Big Fulgoran ruin"
+msgru "Большие фульгорианские руины"
+msgstr "Velika fulgorska ruševina"
+
+msgctxt "entity-name.fulgoran-ruin-medium"
+msgen "Medium Fulgoran ruin"
+msgru "Средние фульгорианские руины"
+msgstr "Srednja fulgorska ruševina"
+
+msgctxt "entity-name.fulgoran-ruin-small"
+msgen "Small Fulgoran ruin"
+msgru "Малые фульгорианские руины"
+msgstr "Mala fulgorska ruševina"
+
+msgctxt "entity-name.fulgora-sunk-ruin-big"
+msgen "Big flooded Fulgoran ruin"
+msgru "Большие затопленные фульгорианские руины"
+msgstr "Velika poplavljena fulgorska ruševina"
+
+msgctxt "entity-name.fulgora-sunk-ruin-medium-tall"
+msgen "Medium flooded Fulgoran ruin"
+msgru "Средние затопленные фульгорианские руины"
+msgstr "Srednja poplavljena fulgorska ruševina"
+
+msgctxt "entity-name.fulgurite"
+msgen "Fulgorite"
+msgru "Фульгорит"
+msgstr "Fulgorit"
+
+msgctxt "entity-name.fulgurite-small"
+msgen "Fulgorite pieces"
+msgru "Куски фульгорита"
+msgstr "Komadi fulgorita"
+
+msgctxt "entity-name.turbo-loader"
+msgen "Turbo loader"
+msgru "Турбо-погрузчик"
+msgstr "Turbo utovarivač"
+
+msgctxt "entity-name.space-platform-hub"
+msgen "Space platform hub"
+msgru "Хаб космической платформы"
+msgstr "Hab svemirske platforme"
+
+msgctxt "entity-name.cargo-bay"
+msgen "Cargo bay"
+msgru "Грузовой отсек"
+msgstr "Teretni odeljak"
+
+msgctxt "entity-name.landing-pad-unloading-bay"
+msgen "Landing pad unloading bay"
+msgru "Разгрузочный отсек посадочной площадки"
+msgstr "Istovarni odeljak teretnog sletališta"
+
+msgctxt "entity-name.cargo-bay-remnants"
+msgen "Cargo bay remnants"
+msgru "Обломки грузового отсека"
+msgstr "Ostaci teretnog odeljka"
+
+msgctxt "entity-name.tungsten-ore"
+msgen "Tungsten ore"
+msgru "Вольфрамовая руда"
+msgstr "Ruda volframa"
+
+msgctxt "entity-name.calcite"
+msgen "Calcite"
+msgru "Кальцит"
+msgstr "Kalcit"
+
+msgctxt "entity-name.sulfuric-acid-geyser"
+msgen "Sulfuric acid geyser"
+msgru "Гейзер серной кислоты"
+msgstr "Gejzir sumporne kiseline"
+
+msgctxt "entity-name.fluorine-vent"
+msgen "Fluorine vent"
+msgru "Фторный источник"
+msgstr "Odušak fluora"
+
+msgctxt "entity-name.lithium-brine"
+msgen "Lithium brine"
+msgru "Литиевый раствор"
+msgstr "Litijumski rastvor"
+
+msgctxt "entity-name.big-mining-drill"
+msgen "Big mining drill"
+msgru "Большой бур"
+msgstr "Velika bušilica"
+
+msgctxt "entity-name.big-mining-drill-remnants"
+msgen "Big mining drill remnants"
+msgru "Обломки большого бура"
+msgstr "Ostaci velike bušilice"
+
+msgctxt "entity-name.agricultural-tower"
+msgen "Agricultural tower"
+msgru "Сельскохозяйственная башня"
+msgstr "Poljoprivredni toranj"
+
+msgctxt "entity-name.asteroid-collector"
+msgen "Asteroid collector"
+msgru "Сборщик астероидов"
+msgstr "Sakupljač asteroida"
+
+msgctxt "entity-name.huge-metallic-asteroid"
+msgen "Huge metallic asteroid"
+msgru "Огромный металлический астероид"
+msgstr "Ogromni metalni asteroid"
+
+msgctxt "entity-name.big-metallic-asteroid"
+msgen "Big metallic asteroid"
+msgru "Большой металлический астероид"
+msgstr "Veliki metalni asteroid"
+
+msgctxt "entity-name.medium-metallic-asteroid"
+msgen "Medium metallic asteroid"
+msgru "Средний металлический астероид"
+msgstr "Srednji metalni asteroid"
+
+msgctxt "entity-name.small-metallic-asteroid"
+msgen "Small metallic asteroid"
+msgru "Малый металлический астероид"
+msgstr "Mali metalni asteroid"
+
+msgctxt "entity-name.huge-carbonic-asteroid"
+msgen "Huge carbonic asteroid"
+msgru "Огромный углеродный астероид"
+msgstr "Ogromni ugljenični asteroid"
+
+msgctxt "entity-name.big-carbonic-asteroid"
+msgen "Big carbonic asteroid"
+msgru "Большой углеродный астероид"
+msgstr "Veliki ugljenični asteroid"
+
+msgctxt "entity-name.medium-carbonic-asteroid"
+msgen "Medium carbonic asteroid"
+msgru "Средний углеродный астероид"
+msgstr "Srednji ugljenični asteroid"
+
+msgctxt "entity-name.small-carbonic-asteroid"
+msgen "Small carbonic asteroid"
+msgru "Малый углеродный астероид"
+msgstr "Mali ugljenični asteroid"
+
+msgctxt "entity-name.huge-oxide-asteroid"
+msgen "Huge oxide asteroid"
+msgru "Огромный оксидный астероид"
+msgstr "Ogromni oksidni asteroid"
+
+msgctxt "entity-name.big-oxide-asteroid"
+msgen "Big oxide asteroid"
+msgru "Большой оксидный астероид"
+msgstr "Veliki oksidni asteroid"
+
+msgctxt "entity-name.medium-oxide-asteroid"
+msgen "Medium oxide asteroid"
+msgru "Средний оксидный астероид"
+msgstr "Srednji oksidni asteroid"
+
+msgctxt "entity-name.small-oxide-asteroid"
+msgen "Small oxide asteroid"
+msgru "Малый оксидный астероид"
+msgstr "Mali oksidni asteroid"
+
+msgctxt "entity-name.huge-promethium-asteroid"
+msgen "Huge promethium asteroid"
+msgru "Огромный прометиевый астероид"
+msgstr "Ogromni prometijumski asteroid"
+
+msgctxt "entity-name.big-promethium-asteroid"
+msgen "Big promethium asteroid"
+msgru "Большой прометиевый астероид"
+msgstr "Veliki prometijumski asteroid"
+
+msgctxt "entity-name.medium-promethium-asteroid"
+msgen "Medium promethium asteroid"
+msgru "Средний прометиевый астероид"
+msgstr "Srednji prometijumski asteroid"
+
+msgctxt "entity-name.small-promethium-asteroid"
+msgen "Small promethium asteroid"
+msgru "Малый прометиевый астероид"
+msgstr "Mali prometijumski asteroid"
+
+msgctxt "entity-name.captive-biter-spawner"
+msgen "Captive biter spawner"
+msgru "Захваченный улей кусак"
+msgstr "Zarobljeno gnezdo ugrizača"
+
+msgctxt "entity-name.biolab"
+msgen "Biolab"
+msgru "Биолаборатория"
+msgstr "Biološka laboratorija"
+
+msgctxt "entity-name.capture-robot"
+msgen "Capture bot"
+msgru "Дрон-захватчик"
+msgstr "Robot zarobljivač"
+
+msgctxt "entity-name.capture-robot-rocket"
+msgen "Capture bot rocket"
+msgru "Ракета с дронами-захватчиками"
+msgstr "Raketa robota zarobljivača"
+
+msgctxt "entity-name.crusher"
+msgen "Crusher"
+msgru "Дробилка"
+msgstr "Drobilica"
+
+msgctxt "entity-name.cryogenic-plant"
+msgen "Cryogenic plant"
+msgru "Криогенный завод"
+msgstr "Kriogena fabrika"
+
+msgctxt "entity-name.electromagnetic-plant"
+msgen "Electromagnetic plant"
+msgru "Электромагнитный завод"
+msgstr "Elektromagnetna fabrika"
+
+msgctxt "entity-name.foundry"
+msgen "Foundry"
+msgru "Литейная"
+msgstr "Livnica"
+
+msgctxt "entity-name.fusion-reactor"
+msgen "Fusion reactor"
+msgru "Термоядерный реактор"
+msgstr "Fuzioni reaktor"
+
+msgctxt "entity-name.heating-tower"
+msgen "Heating tower"
+msgru "Нагревательная башня"
+msgstr "Grejni toranj"
+
+msgctxt "entity-name.lightning"
+msgen "Lightning"
+msgru "Молния"
+msgstr "Munja"
+
+msgctxt "entity-name.lightning-collector"
+msgen "Lightning collector"
+msgru "Сборщик молний"
+msgstr "Sakupljač munja"
+
+msgctxt "entity-name.lightning-rod"
+msgen "Lightning rod"
+msgru "Молниеотвод"
+msgstr "Gromobran"
+
+msgctxt "entity-name.railgun-turret"
+msgen "Railgun turret"
+msgru "Рельсотронная турель"
+msgstr "Kupola sa elektromagnetnim topom"
+
+msgctxt "entity-name.thruster"
+msgen "Thruster"
+msgru "Ускоритель"
+msgstr "Potisnik"
+
+msgctxt "entity-name.tesla-turret"
+msgen "Tesla turret"
+msgru "Тесла-турель"
+msgstr "Tesla kupola"
+
+msgctxt "entity-name.tesla-turret-stun"
+msgen "Tesla turret stun"
+msgru "Оглушение тесла-турелью"
+msgstr "Ošamućenje od Tesla kupole"
+
+msgctxt "entity-name.tesla-turret-slow"
+msgen "Tesla turret slow"
+msgru "Замедление тесла-турелью"
+msgstr "Usporavanje od Tesla kupole"
+
+msgctxt "entity-name.turbo-transport-belt"
+msgen "Turbo transport belt"
+msgru "Турбо-конвейер"
+msgstr "Turbo pokretna traka"
+
+msgctxt "entity-name.turbo-underground-belt"
+msgen "Turbo underground belt"
+msgru "Подземный турбо-конвейер"
+msgstr "Turbo podzemna pokretna traka"
+
+msgctxt "entity-name.turbo-splitter"
+msgen "Turbo splitter"
+msgru "Турбо-разделитель"
+msgstr "Turbo razdeljivač"
+
+msgctxt "entity-name.crater-cliff"
+msgen "Crater edge"
+msgru "Кратер"
+msgstr "Ivica kratera"
+
+msgctxt "entity-name.cliff-vulcanus"
+msgen "Vulcanus cliff"
+msgru "Скала Вулкана"
+msgstr "Litica na Vulcanusu"
+
+msgctxt "entity-name.cliff-gleba"
+msgen "Gleba cliff"
+msgru "Скала Глебы"
+msgstr "Litica na Glebi"
+
+msgctxt "entity-name.cliff-fulgora"
+msgen "Plateau edge"
+msgru "Край плато"
+msgstr "Ivica platoa"
+
+msgctxt "entity-name.slipstack"
+msgen "Slipstack"
+msgru "Липучник"
+msgstr "Slipstek"
+
+msgctxt "entity-name.cuttlepop"
+msgen "Cuttlepop"
+msgru "Каракатица"
+msgstr "Katlpop"
+
+msgctxt "entity-name.sunnycomb"
+msgen "Sunnycomb"
+msgru "Солнечный гребешок"
+msgstr "Sanikomb"
+
+msgctxt "entity-name.teflilly"
+msgen "Teflilly"
+msgru "Тефлилия"
+msgstr "Teflili"
+
+msgctxt "entity-name.yumako-tree"
+msgen "Yumako tree"
+msgru "Дерево юмако"
+msgstr "Jumako drvo"
+
+msgctxt "entity-name.boompuff"
+msgen "Boompuff"
+msgru "Хлопушка"
+msgstr "Bumpaf"
+
+msgctxt "entity-name.funneltrunk"
+msgen "Funneltrunk"
+msgru "Вороночник"
+msgstr "Fanltrank"
+
+msgctxt "entity-name.hairyclubnub"
+msgen "Hairy clubnub"
+msgru "Волосатик"
+msgstr "Dlakavi klabnab"
+
+msgctxt "entity-name.jellystem"
+msgen "Jellystem"
+msgru "Желейник"
+msgstr "Želestablo"
+
+msgctxt "entity-name.lickmaw"
+msgen "Lickmaw"
+msgru "Лизун"
+msgstr "Likmav"
+
+msgctxt "entity-name.stingfrond"
+msgen "Stingfrond"
+msgru "Жгучецвет"
+msgstr "Stingfrond"
+
+msgctxt "entity-name.ashland-lichen-tree"
+msgen "Ashland tree"
+msgru "Пепельное дерево"
+msgstr "Drvo pepeljaste zemlje"
+
+msgctxt "entity-name.ashland-lichen-tree-flaming"
+msgen "Flaming ashland tree"
+msgru "Пылающее пепельное дерево"
+msgstr "Zapaljeno drvo pepeljaste zemlje"
+
+msgctxt "entity-name.rocket-turret"
+msgen "Rocket turret"
+msgru "Ракетная турель"
+msgstr "Raketna kupola"
+
+msgctxt "entity-name.lithium-iceberg-huge"
+msgen "Huge lithium ice formation"
+msgru "Огромное образование литиевых льдов"
+msgstr "Ogromni ledeni breg litijuma"
+
+msgctxt "entity-name.lithium-iceberg-big"
+msgen "Big lithium ice formation"
+msgru "Большое образование литиевых льдов"
+msgstr "Veliki ledeni breg litijuma"
+
+msgctxt "entity-name.gleba-spawner"
+msgen "Egg raft"
+msgru "Яичная кладка"
+msgstr "Splav jaja"
+
+msgctxt "entity-name.gleba-spawner-small"
+msgen "Small egg raft"
+msgru "Малая яичная кладка"
+msgstr "Mali splav jaja"
+
+msgctxt "entity-name.gleba-spawner-corpse"
+msgen "Gleba spawner corpse"
+msgru "Труп гнезда с Глебы"
+msgstr "Leš gnezda sa Glebe"
+
+msgctxt "entity-name.gleba-spawner-corpse-small"
+msgen "Small Gleba spawner corpse"
+msgru "Малый труп гнезда с Глебы"
+msgstr "Mali leš gnezda sa Glebe"
+
+msgctxt "entity-name.small-stomper-pentapod"
+msgen "Small stomper pentapod"
+msgru "Малый пятиног-топтун"
+msgstr "Mali petonogi gazilac"
+
+msgctxt "entity-name.small-strafer-pentapod"
+msgen "Small strafer pentapod"
+msgru "Малый пятиног-ходун"
+msgstr "Mali petonogi strelac"
+
+msgctxt "entity-name.small-wriggler-pentapod"
+msgen "Small wriggler pentapod"
+msgru "Малый пятиног-ползун"
+msgstr "Mali petonogi gmizavac"
+
+msgctxt "entity-name.small-wriggler-pentapod-corpse"
+msgen "Small wriggler pentapod corpse"
+msgru "Труп малого пятинога-ползуна"
+msgstr "Leš malog petonogog gmizavca"
+
+msgctxt "entity-name.small-wriggler-pentapod-premature"
+msgen "Small premature wriggler pentapod"
+msgru "Малый недоразвитый пятиног-ползун"
+msgstr "Mali nedozreli petonogi gmizavac"
+
+msgctxt "entity-name.medium-stomper-pentapod"
+msgen "Medium stomper pentapod"
+msgru "Средний пятиног-топтун"
+msgstr "Srednji petonogi gazilac"
+
+msgctxt "entity-name.medium-strafer-pentapod"
+msgen "Medium strafer pentapod"
+msgru "Средний пятиног-ходун"
+msgstr "Srednji petonogi strelac"
+
+msgctxt "entity-name.medium-wriggler-pentapod"
+msgen "Medium wriggler pentapod"
+msgru "Средний пятиног-ползун"
+msgstr "Srednji petonogi gmizavac"
+
+msgctxt "entity-name.medium-wriggler-pentapod-corpse"
+msgen "Medium wriggler pentapod corpse"
+msgru "Труп среднего пятинога-ползуна"
+msgstr "Leš srednjeg petonogog gmizavca"
+
+msgctxt "entity-name.medium-wriggler-pentapod-premature"
+msgen "Medium premature wriggler pentapod"
+msgru "Средний недоразвитый пятиног-ползун"
+msgstr "Srednji nedozreli petonogi gmizavac"
+
+msgctxt "entity-name.big-stomper-pentapod"
+msgen "Big stomper pentapod"
+msgru "Большой пятиног-топтун"
+msgstr "Veliki petonogi gazilac"
+
+msgctxt "entity-name.big-strafer-pentapod"
+msgen "Big strafer pentapod"
+msgru "Большой пятиног-ходун"
+msgstr "Veliki petonogi strelac"
+
+msgctxt "entity-name.big-wriggler-pentapod"
+msgen "Big wriggler pentapod"
+msgru "Большой пятиног-ползун"
+msgstr "Veliki petonogi gmizavac"
+
+msgctxt "entity-name.big-wriggler-pentapod-corpse"
+msgen "Big wriggler pentapod corpse"
+msgru "Труп большого пятинога-ползуна"
+msgstr "Leš velikog petonogog gmizavca"
+
+msgctxt "entity-name.big-wriggler-pentapod-premature"
+msgen "Big premature wriggler pentapod"
+msgru "Большой недоразвитый пятиног-ползун"
+msgstr "Veliki nedozreli petonogi gmizavac"
+
+msgctxt "entity-name.small-stomper-corpse"
+msgen "Small stomper pentapod corpse"
+msgru "Труп малого пятинога-топтуна"
+msgstr "Leš malog petonogog gazioca"
+
+msgctxt "entity-name.medium-stomper-corpse"
+msgen "Medium stomper pentapod corpse"
+msgru "Труп среднего пятинога-топтуна"
+msgstr "Leš srednjeg petonogog gazioca"
+
+msgctxt "entity-name.big-stomper-corpse"
+msgen "Big stomper pentapod corpse"
+msgru "Труп большого пятинога-топтуна"
+msgstr "Leš velikog petonogog gazioca"
+
+msgctxt "entity-name.small-strafer-corpse"
+msgen "Small strafer pentapod corpse"
+msgru "Труп малого пятинога-ходуна"
+msgstr "Leš malog petonogog strelca"
+
+msgctxt "entity-name.medium-strafer-corpse"
+msgen "Medium strafer pentapod corpse"
+msgru "Труп среднего пятинога-ходуна"
+msgstr "Leš srednjeg petonogog strelca"
+
+msgctxt "entity-name.big-strafer-corpse"
+msgen "Big strafer pentapod corpse"
+msgru "Труп большого пятинога-ходуна"
+msgstr "Leš velikog petonogog strelca"
+
+msgctxt "entity-name.small-stomper-shell"
+msgen "Small stomper pentapod shell"
+msgru "Панцирь малого пятинога-топтуна"
+msgstr "Oklop malog petonogog gazioca"
+
+msgctxt "entity-name.medium-stomper-shell"
+msgen "Medium stomper pentapod shell"
+msgru "Панцирь среднего пятинога-топтуна"
+msgstr "Oklop srednjeg petonogog gazioca"
+
+msgctxt "entity-name.big-stomper-shell"
+msgen "Big stomper pentapod shell"
+msgru "Панцирь большого пятинога-топтуна"
+msgstr "Oklop velikog petonogog gazioca"
+
+msgctxt "entity-name.leg"
+msgen "Leg"
+msgru "Нога"
+msgstr "Noga"
+
+msgctxt "entity-name.fusion-generator"
+msgen "Fusion generator"
+msgru "Термоядерный генератор"
+msgstr "Fuzioni generator"
+
+msgctxt "entity-name.stack-inserter"
+msgen "Stack inserter"
+msgru "Пакетный манипулятор"
+msgstr "Slažući umetač"
+
+msgctxt "entity-name.big-fulgora-rock"
+msgen "Big Fulgora rock"
+msgru "Большой фульгорианский камень"
+msgstr "Velika stena na Fulgori"
+
+msgctxt "entity-name.small-demolisher"
+msgen "Small demolisher"
+msgru "Малый разрушитель"
+msgstr "Mali uništavač"
+
+msgctxt "entity-name.medium-demolisher"
+msgen "Medium demolisher"
+msgru "Средний разрушитель"
+msgstr "Srednji uništavač"
+
+msgctxt "entity-name.big-demolisher"
+msgen "Big demolisher"
+msgru "Большой разрушитель"
+msgstr "Veliki uništavač"
+
+msgctxt "entity-name.demolisher-segment"
+msgen "__1__ segment"
+msgru "__1__: сегмент"
+msgstr "__1__: segment"
+
+msgctxt "entity-name.demolisher-tail"
+msgen "__1__ tail"
+msgru "__1__: хвост"
+msgstr "__1__: rep"
+
+msgctxt "entity-name.demolisher-corpse"
+msgen "__1__ remains"
+msgru "__1__: останки"
+msgstr "__1__: ostaci"
+
+msgctxt "entity-name.demolisher-ash-cloud"
+msgen "__1__ ash cloud"
+msgru "__1__: пепельное облако"
+msgstr "__1__: oblak pepela"
+
+msgctxt "entity-name.demolisher-expanding-ash-cloud"
+msgen "__1__ expanding ash cloud __2__"
+msgru "__1__ выпускает пепельное облако __2__"
+msgstr "__1__: oblak pepela koji se širi __2__"
+
+msgctxt "entity-name.demolisher-ash-cloud-visual-dummy"
+msgen "Demolisher ash cloud (visual dummy)"
+msgru "Пепельное облако разрушителя (визуальная пустышка)"
+msgstr "Oblak pepela uništavača (vizuelna lutka)"
+
+msgctxt "entity-name.demolisher-fissure"
+msgen "__1__ erupting fissure"
+msgru "__1__: извергающаяся трещина"
+msgstr "__1__: eruptivna pukotina"
+
+msgctxt "entity-name.demolisher-fissure-scorchmark"
+msgen "__1__ fissure scorchmark"
+msgru "__1__: след от ожога трещины"
+msgstr "__1__: trag paljevine pukotine"
+
+msgctxt "entity-name.demolisher-fissure-explosion"
+msgen "__1__ fissure explosion"
+msgru "__1__: взрыв трещины"
+msgstr "__1__: eksplozija pukotine"
+
+msgctxt "entity-name.demolisher-fissure-damage-explosion"
+msgen "__1__ fissure explosion damage"
+msgru "__1__: взрыв трещины (повреждения)"
+msgstr "__1__: šteta od eksplozije pukotine"
+
+msgctxt "entity-name.demolisher-ash-cloud-trail"
+msgen "__1__ ash cloud trail"
+msgru "__1__: след пепельного облака"
+msgstr "__1__: trag oblaka pepela"
+
+msgctxt "entity-name.demolisher-trail-upper"
+msgen "__1__ trail upper"
+msgru "__1__: верх следа"
+msgstr "__1__: gornji trag"
+
+msgctxt "entity-name.demolisher-trail-lower"
+msgen "__1__ trail lower"
+msgru "__1__: низ следа"
+msgstr "__1__: donji trag"
+
+msgctxt "entity-name.vulcanus-cliff-collapse"
+msgen "Vulcanus cliff collapse"
+msgru "Обрушение скалы Вулкана"
+msgstr "Urušavanje litice na Vulcanusu"
+
+msgctxt "entity-name.iron-stromatolite"
+msgen "Iron stromatolite"
+msgru "Железный строматолит"
+msgstr "Gvozdeni stromatolit"
+
+msgctxt "entity-name.copper-stromatolite"
+msgen "Copper stromatolite"
+msgru "Медный строматолит"
+msgstr "Bakarni stromatolit"
+
+msgctxt "entity-name.water-cane"
+msgen "Water cane"
+msgru "Водяной тростник"
+msgstr "Vodena trska"
+
+msgctxt "entity-name.wube-logo-space-platform"
+msgen "Wube logo (space platform)"
+msgru "Логотип Wube (космическая платформа)"
+msgstr "Wube logo (svemirska platforma)"
+
+msgctxt "decorative-name.black-sceptre"
+msgen "Black sceptre"
+msgru "Чёрный скипетр"
+msgstr "Crni skiptar"
+
+msgctxt "decorative-name.pink-phalanges"
+msgen "Pink phalanges"
+msgru "Розовые фаланги"
+msgstr "Ružičasti članci"
+
+msgctxt "decorative-name.green-cup"
+msgen "Green cup"
+msgru "Зелёная чашечка"
+msgstr "Zelena čašica"
+
+msgctxt "decorative-name.coral-water"
+msgen "Coral (water)"
+msgru "Коралл (в воде)"
+msgstr "Koral (u vodi)"
+
+msgctxt "decorative-name.coral-land"
+msgen "Coral (land)"
+msgru "Коралл (на суше)"
+msgstr "Koral (na kopnu)"
+
+msgctxt "decorative-name.coral-stunted"
+msgen "Stunted coral"
+msgru "Чахлый коралл"
+msgstr "Zakržljali koral"
+
+msgctxt "decorative-name.coral-stunted-grey"
+msgen "Stunted coral grey"
+msgru "Серый чахлый коралл"
+msgstr "Sivi zakržljali koral"
+
+msgctxt "decorative-name.yellow-lettuce-lichen-1x1"
+msgen "Yellow lettuce lichen 1x1"
+msgru "Жёлтый салатный лишайник 1x1"
+msgstr "Žuti salatasti lišaj 1x1"
+
+msgctxt "decorative-name.yellow-lettuce-lichen-3x3"
+msgen "Yellow lettuce lichen 3x3"
+msgru "Жёлтый салатный лишайник 3x3"
+msgstr "Žuti salatasti lišaj 3x3"
+
+msgctxt "decorative-name.yellow-lettuce-lichen-6x6"
+msgen "Yellow lettuce lichen 6x6"
+msgru "Жёлтый салатный лишайник 6x6"
+msgstr "Žuti salatasti lišaj 6x6"
+
+msgctxt "decorative-name.yellow-lettuce-lichen-cups-1x1"
+msgen "Yellow lettuce lichen cups 1x1"
+msgru "Чашечки жёлтого салатного лишайника 1x1"
+msgstr "Čašice žutog salatastog lišaja 1x1"
+
+msgctxt "decorative-name.yellow-lettuce-lichen-cups-3x3"
+msgen "Yellow lettuce lichen cups 3x3"
+msgru "Чашечки жёлтого салатного лишайника 3x3"
+msgstr "Čašice žutog salatastog lišaja 3x3"
+
+msgctxt "decorative-name.yellow-lettuce-lichen-cups-6x6"
+msgen "Yellow lettuce lichen cups 6x6"
+msgru "Чашечки жёлтого салатного лишайника 6x6"
+msgstr "Čašice žutog salatastog lišaja 6x6"
+
+msgctxt "decorative-name.honeycomb-fungus"
+msgen "Medium honeycomb fungus"
+msgru "Средний сотовый гриб"
+msgstr "Srednja saćasta gljiva"
+
+msgctxt "decorative-name.honeycomb-fungus-1x1"
+msgen "Small honeycomb fungus"
+msgru "Малый сотовый гриб"
+msgstr "Mala saćasta gljiva"
+
+msgctxt "decorative-name.honeycomb-fungus-decayed"
+msgen "Dead honeycomb fungus"
+msgru "Мёртвый сотовый гриб"
+msgstr "Mrtva saćasta gljiva"
+
+msgctxt "decorative-name.green-lettuce-lichen-1x1"
+msgen "Green lettuce lichen 1x1"
+msgru "Зелёный салатный лишайник 1x1"
+msgstr "Zeleni salatasti lišaj 1x1"
+
+msgctxt "decorative-name.green-lettuce-lichen-3x3"
+msgen "Green lettuce lichen 3x3"
+msgru "Зелёный салатный лишайник 3x3"
+msgstr "Zeleni salatasti lišaj 3x3"
+
+msgctxt "decorative-name.green-lettuce-lichen-6x6"
+msgen "Green lettuce lichen 6x6"
+msgru "Зелёный салатный лишайник 6x6"
+msgstr "Zeleni salatasti lišaj 6x6"
+
+msgctxt "decorative-name.green-lettuce-lichen-water-1x1"
+msgen "Green lettuce lichen water 1x1"
+msgru "Зелёный салатный лишайник 1x1 в воде"
+msgstr "Zeleni salatasti lišaj u vodi 1x1"
+
+msgctxt "decorative-name.green-lettuce-lichen-water-3x3"
+msgen "Green lettuce lichen water 3x3"
+msgru "Зелёный салатный лишайник 3x3 в воде"
+msgstr "Zeleni salatasti lišaj u vodi 3x3"
+
+msgctxt "decorative-name.green-lettuce-lichen-water-6x6"
+msgen "Green lettuce lichen water 6x6"
+msgru "Зелёный салатный лишайник 6x6 в воде"
+msgstr "Zeleni salatasti lišaj u vodi 6x6"
+
+msgctxt "decorative-name.pale-lettuce-lichen-1x1"
+msgen "Pale lettuce lichen 1x1"
+msgru "Бледный салатный лишайник 1x1"
+msgstr "Bledi salatasti lišaj 1x1"
+
+msgctxt "decorative-name.pale-lettuce-lichen-3x3"
+msgen "Pale lettuce lichen 3x3"
+msgru "Бледный салатный лишайник 3x3"
+msgstr "Bledi salatasti lišaj 3x3"
+
+msgctxt "decorative-name.pale-lettuce-lichen-6x6"
+msgen "Pale lettuce lichen 6x6"
+msgru "Бледный салатный лишайник 6x6"
+msgstr "Bledi salatasti lišaj 6x6"
+
+msgctxt "decorative-name.pale-lettuce-lichen-water-1x1"
+msgen "Pale lettuce lichen water 1x1"
+msgru "Бледный салатный лишайник 1x1 в воде"
+msgstr "Bledi salatasti lišaj u vodi 1x1"
+
+msgctxt "decorative-name.pale-lettuce-lichen-water-3x3"
+msgen "Pale lettuce lichen water 3x3"
+msgru "Бледный салатный лишайник 3x3 в воде"
+msgstr "Bledi salatasti lišaj u vodi 3x3"
+
+msgctxt "decorative-name.pale-lettuce-lichen-water-6x6"
+msgen "Pale lettuce lichen water 6x6"
+msgru "Бледный салатный лишайник 6x6 в воде"
+msgstr "Bledi salatasti lišaj u vodi 6x6"
+
+msgctxt "decorative-name.split-gill-1x1"
+msgen "Small split gill lichen"
+msgru "Малый раздвоенный жаберный лишайник"
+msgstr "Mali cepanolisti lišaj"
+
+msgctxt "decorative-name.split-gill-2x2"
+msgen "Medium split gill lichen"
+msgru "Средний раздвоенный жаберный лишайник"
+msgstr "Srednji cepanolisti lišaj"
+
+msgctxt "decorative-name.split-gill-dying-1x1"
+msgen "Small dying split gill lichen"
+msgru "Засыхающий малый раздвоенный жаберный лишайник"
+msgstr "Mali uveli cepanolisti lišaj"
+
+msgctxt "decorative-name.split-gill-dying-2x2"
+msgen "Medium dying split gill lichen"
+msgru "Засыхающий средний раздвоенный жаберный лишайник"
+msgstr "Srednji uveli cepanolisti lišaj"
+
+msgctxt "decorative-name.split-gill-red-1x1"
+msgen "Small split gill lichen red"
+msgru "Красный малый раздвоенный жаберный лишайник"
+msgstr "Mali crveni cepanolisti lišaj"
+
+msgctxt "decorative-name.split-gill-red-2x2"
+msgen "Medium split gill lichen red"
+msgru "Красный средний раздвоенный жаберный лишайник"
+msgstr "Srednji crveni cepanolisti lišaj"
+
+msgctxt "decorative-name.fuchsia-pita"
+msgen "Fuchsia pita"
+msgru "Фуксиевая агава"
+msgstr "Fuksijska agava"
+
+msgctxt "decorative-name.wispy-lichen"
+msgen "Wispy lichen"
+msgru "Вислый лишайник"
+msgstr "Pramenasti lišaj"
+
+msgctxt "decorative-name.mycelium"
+msgen "Mycelium"
+msgru "Мицелий"
+msgstr "Micelijum"
+
+msgctxt "decorative-name.veins"
+msgen "Vein"
+msgru "Прожилка"
+msgstr "Žila"
+
+msgctxt "decorative-name.veins-small"
+msgen "Small vein"
+msgru "Малая прожилка"
+msgstr "Mala žila"
+
+msgctxt "decorative-name.small-fulgoran-gravewort"
+msgen "Small Fulgoran gravewort"
+msgru "Небольшой фульгорианский могильник"
+msgstr "Mala fulgorska grobljanka"
+
+msgctxt "decorative-name.medium-fulgoran-gravewort"
+msgen "Medium Fulgoran gravewort"
+msgru "Средний фульгорианский могильник"
+msgstr "Srednja fulgorska grobljanka"
+
+msgctxt "decorative-name.urchin-cactus"
+msgen "Urchin cactus"
+msgru "Ободранный кактус"
+msgstr "Ježasti kaktus"
+
+msgctxt "decorative-name.brambles"
+msgen "Brambles"
+msgru "Ежевика"
+msgstr "Trnje"
+
+msgctxt "decorative-name.blood-grape"
+msgen "Blood grape"
+msgru "Кровавый виноград"
+msgstr "Krvavo grožđe"
+
+msgctxt "decorative-name.blood-grape-vibrant"
+msgen "Blood grape red"
+msgru "Красный кровавый виноград"
+msgstr "Crveno krvavo grožđe"
+
+msgctxt "decorative-name.brown-cup"
+msgen "Brown cup"
+msgru "Коричневая чашечка"
+msgstr "Braon čašica"
+
+msgctxt "decorative-name.polycephalum-slime"
+msgen "Polycephalum slime"
+msgru "Многоголовый слизевик"
+msgstr "Mnogoglava sluznjača"
+
+msgctxt "decorative-name.polycephalum-balloon"
+msgen "Polycephalum balloon"
+msgru "Многоголовый шар"
+msgstr "Mnogoglavi balon"
+
+msgctxt "decorative-name.curly-roots-orange"
+msgen "Curly roots orange"
+msgru "Оранжевые вьющиеся корни"
+msgstr "Narandžasto uvijeno korenje"
+
+msgctxt "decorative-name.curly-roots-grey"
+msgen "Curly roots grey"
+msgru "Серые вьющиеся корни"
+msgstr "Sivo uvijeno korenje"
+
+msgctxt "decorative-name.pale-lettuce-lichen-cups-1x1"
+msgen "Pale lettuce lichen cups 1x1"
+msgru "Чашечки бледного салатного лишайника 1x1"
+msgstr "Čašice bledog salatastog lišaja 1x1"
+
+msgctxt "decorative-name.pale-lettuce-lichen-cups-3x3"
+msgen "Pale lettuce lichen cups 3x3"
+msgru "Чашечки бледного салатного лишайника 3x3"
+msgstr "Čašice bledog salatastog lišaja 3x3"
+
+msgctxt "decorative-name.pale-lettuce-lichen-cups-6x6"
+msgen "Pale lettuce lichen cups 6x6"
+msgru "Чашечки бледного салатного лишайника 6x6"
+msgstr "Čašice bledog salatastog lišaja 6x6"
+
+msgctxt "decorative-name.gleba-spawner-slime"
+msgen "Spawning foam"
+msgru "Нерестовая пена"
+msgstr "Mrestilišna pena"
+
+msgctxt "decorative-name.medium-volcanic-rock"
+msgen "Medium volcanic rock"
+msgru "Средний вулканический камень"
+msgstr "Srednji vulkanski kamen"
+
+msgctxt "decorative-name.small-volcanic-rock"
+msgen "Small volcanic rock"
+msgru "Малый вулканический камень"
+msgstr "Mali vulkanski kamen"
+
+msgctxt "decorative-name.tiny-volcanic-rock"
+msgen "Tiny volcanic rock"
+msgru "Крошечный вулканический камень"
+msgstr "Sićušni vulkanski kamen"
+
+msgctxt "decorative-name.tiny-rock-cluster"
+msgen "Pebbles"
+msgru "Галька"
+msgstr "Kamenčići"
+
+msgctxt "decorative-name.small-sulfur-rock"
+msgen "Small sulfur rock"
+msgru "Малый серный камень"
+msgstr "Mali sumporni kamen"
+
+msgctxt "decorative-name.tiny-sulfur-rock"
+msgen "Tiny sulfur rock"
+msgru "Крошечный серный камень"
+msgstr "Sićušni sumporni kamen"
+
+msgctxt "decorative-name.sulfur-rock-cluster"
+msgen "Pebbles"
+msgru "Галька"
+msgstr "Kamenčići"
+
+msgctxt "decorative-name.v-green-hairy-grass"
+msgen "Vulcanus green grass"
+msgru "Зелёная трава Вулкана"
+msgstr "Zelena trava sa Vulcanusa"
+
+msgctxt "decorative-name.v-brown-hairy-grass"
+msgen "Vulcanus brown grass"
+msgru "Коричневая трава Вулкана"
+msgstr "Braon trava sa Vulcanusa"
+
+msgctxt "decorative-name.v-brown-carpet-grass"
+msgen "Vulcanus carpet grass"
+msgru "Ковровая трава Вулкана"
+msgstr "Tepih-trava sa Vulcanusa"
+
+msgctxt "decorative-name.v-red-pita"
+msgen "Vulcanus pita"
+msgru "Агава Вулкана"
+msgstr "Agava sa Vulcanusa"
+
+msgctxt "decorative-name.vulcanus-rock-decal-large"
+msgen "Large volcanic stone"
+msgru "Большой вулканический камень"
+msgstr "Veliki vulkanski kamen"
+
+msgctxt "decorative-name.vulcanus-crack-decal"
+msgen "Large cold cracks"
+msgru "Большие холодные трещины"
+msgstr "Velike hladne pukotine"
+
+msgctxt "decorative-name.vulcanus-crack-decal-large"
+msgen "Huge cold cracks"
+msgru "Огромные холодные трещины"
+msgstr "Ogromne hladne pukotine"
+
+msgctxt "decorative-name.vulcanus-crack-decal-huge-warm"
+msgen "Huge warm cracks"
+msgru "Огромные тёплые трещины"
+msgstr "Ogromne tople pukotine"
+
+msgctxt "decorative-name.vulcanus-crack-decal-warm"
+msgen "Large warm cracks"
+msgru "Большие тёплые трещины"
+msgstr "Velike tople pukotine"
+
+msgctxt "decorative-name.calcite-stain"
+msgen "Calcite stain"
+msgru "Пятно кальцита"
+msgstr "Mrlja kalcita"
+
+msgctxt "decorative-name.calcite-stain-small"
+msgen "Calcite stain"
+msgru "Пятно кальцита"
+msgstr "Mrlja kalcita"
+
+msgctxt "decorative-name.sulfur-stain"
+msgen "Sulfur stain"
+msgru "Пятно серы"
+msgstr "Mrlja sumpora"
+
+msgctxt "decorative-name.sulfur-stain-small"
+msgen "Sulfur stain"
+msgru "Пятно серы"
+msgstr "Mrlja sumpora"
+
+msgctxt "decorative-name.sulfuric-acid-puddle"
+msgen "Sulfuric acid puddle"
+msgru "Лужа серной кислоты"
+msgstr "Bara sumporne kiseline"
+
+msgctxt "decorative-name.sulfuric-acid-puddle-small"
+msgen "Sulfuric acid puddle"
+msgru "Лужа серной кислоты"
+msgstr "Bara sumporne kiseline"
+
+msgctxt "decorative-name.crater-small"
+msgen "Small crater"
+msgru "Малый кратер"
+msgstr "Mali krater"
+
+msgctxt "decorative-name.crater-large"
+msgen "Large crater"
+msgru "Большой кратер"
+msgstr "Veliki krater"
+
+msgctxt "decorative-name.pumice-relief-decal"
+msgen "Rock decal"
+msgru "Скалистая текстура"
+msgstr "Kamena šara"
+
+msgctxt "decorative-name.vulcanus-sand-decal"
+msgen "Vulcanus sand decal"
+msgru "Песочная текстура Вулкана"
+msgstr "Peščana šara sa Vulcanusa"
+
+msgctxt "decorative-name.vulcanus-dune-decal"
+msgen "Vulcanus dune decal"
+msgru "Дюнная текстура Вулкана"
+msgstr "Šara dina sa Vulcanusa"
+
+msgctxt "decorative-name.vulcanus-lava-fire"
+msgen "Lava edge fire"
+msgru "Огненный край лавы"
+msgstr "Vatra na ivici lave"
+
+msgctxt "decorative-name.waves-decal"
+msgen "Waves"
+msgru "Волны"
+msgstr "Talasi"
+
+msgctxt "decorative-name.barnacles-decal"
+msgen "Barnacles decal"
+msgru "Текстура барнакла"
+msgstr "Šara vitičara"
+
+msgctxt "decorative-name.grey-cracked-mud-decal"
+msgen "Grey cracked mud decal"
+msgru "Текстура серой потрескавшейся глины"
+msgstr "Šara sivog ispucalog blata"
+
+msgctxt "decorative-name.pink-lichen-decal"
+msgen "Pink lichen decal"
+msgru "Текстура розового лишайника"
+msgstr "Šara ružičastog lišaja"
+
+msgctxt "decorative-name.lithium-iceberg-medium"
+msgen "Medium lithium ice formation"
+msgru "Среднее образование литиевых льдов"
+msgstr "Srednja ledena tvorevina litijuma"
+
+msgctxt "decorative-name.lithium-iceberg-small"
+msgen "Small lithium ice formation"
+msgru "Малое образование литиевых льдов"
+msgstr "Mala ledena tvorevina litijuma"
+
+msgctxt "decorative-name.lithium-iceberg-tiny"
+msgen "Tiny lithium ice formation"
+msgru "Крошечное образование литиевых льдов"
+msgstr "Sićušna ledena tvorevina litijuma"
+
+msgctxt "decorative-name.space-platform-decorative-tiny"
+msgen "Space platform decorative tiny"
+msgru "Крошечное украшение космической платформы"
+msgstr "Sićušni ukras svemirske platforme"
+
+msgctxt "decorative-name.space-platform-decorative-1x1"
+msgen "Space platform decorative 1x1"
+msgru "Украшение космической платформы 1х1"
+msgstr "Ukras svemirske platforme 1x1"
+
+msgctxt "decorative-name.space-platform-decorative-2x2"
+msgen "Space platform decorative 2x2"
+msgru "Украшение космической платформы 2х2"
+msgstr "Ukras svemirske platforme 2x2"
+
+msgctxt "decorative-name.space-platform-decorative-4x4"
+msgen "Space platform decorative 4x4"
+msgru "Украшение космической платформы 4х4"
+msgstr "Ukras svemirske platforme 4x4"
+
+msgctxt "decorative-name.space-platform-decorative-pipes-1x1"
+msgen "Space platform decorative pipes 1x1"
+msgru "Декоративные трубы космической платформы 1х1"
+msgstr "Ukrasne cevi svemirske platforme 1x1"
+
+msgctxt "decorative-name.space-platform-decorative-pipes-1x2"
+msgen "Space platform decorative pipes 1x2"
+msgru "Декоративные трубы космической платформы 1х2"
+msgstr "Ukrasne cevi svemirske platforme 1x2"
+
+msgctxt "decorative-name.space-platform-decorative-pipes-2x1"
+msgen "Space platform decorative pipes 2x1"
+msgru "Декоративные трубы космической платформы 2х1"
+msgstr "Ukrasne cevi svemirske platforme 2x1"
+
+msgctxt "decorative-name.medium-fulgora-rock"
+msgen "Medium Fulgora rock"
+msgru "Средний фульгорианский камень"
+msgstr "Srednji fulgorski kamen"
+
+msgctxt "decorative-name.small-fulgora-rock"
+msgen "Small Fulgora rock"
+msgru "Малый фульгорианский камень"
+msgstr "Mali fulgorski kamen"
+
+msgctxt "decorative-name.tiny-fulgora-rock"
+msgen "Tiny Fulgora rock"
+msgru "Крошечный фульгорианский камень"
+msgstr "Sićušni fulgorski kamen"
+
+msgctxt "decorative-name.fulgoran-ruin-tiny"
+msgen "Tiny Fulgoran ruin"
+msgru "Крошечные фульгорианские руины"
+msgstr "Sićušna fulgorska ruševina"
+
+msgctxt "decorative-name.fulgora-sunk-ruin-big-decal"
+msgen "Big flooded Fulgoran ruin decal"
+msgru "Текстура больших затопленных фульгорианских руин"
+msgstr "Šara velike poplavljene fulgorske ruševine"
+
+msgctxt "decorative-name.fulgora-sunk-ruin-medium"
+msgen "Medium flooded Fulgoran ruin"
+msgru "Средние затопленные фульгорианские руины"
+msgstr "Srednja poplavljena fulgorska ruševina"
+
+msgctxt "decorative-name.fulgora-sunk-ruin-small"
+msgen "Small flooded Fulgoran ruin"
+msgru "Небольшие затопленные фульгорианские руины"
+msgstr "Mala poplavljena fulgorska ruševina"
+
+msgctxt "decorative-name.solo-barnacle"
+msgen "Solo Barnacle"
+msgru "Одиночный барнакл"
+msgstr "Usamljeni vitičar"
+
+msgctxt "decorative-name.yellow-coral"
+msgen "Yellow coral"
+msgru "Жёлтый коралл"
+msgstr "Žuti koral"
+
+msgctxt "decorative-name.matches-small"
+msgen "Small match fungus"
+msgru "Малый спичечный гриб"
+msgstr "Mala šibicasta gljiva"
+
+msgctxt "decorative-name.white-carpet-grass"
+msgen "White carpet grass"
+msgru "Белая ковровая трава"
+msgstr "Bela tepih-trava"
+
+msgctxt "decorative-name.nerve-roots-dense"
+msgen "Nerve roots dense"
+msgru "Густые нервные корешки"
+msgstr "Gusto nervno korenje"
+
+msgctxt "decorative-name.nerve-roots-sparse"
+msgen "Nerve roots sparse"
+msgru "Редкие нервные корешки"
+msgstr "Retko nervno korenje"
+
+msgctxt "decorative-name.red-nerve-roots-veins-dense"
+msgen "Red Nerve root veins dense"
+msgru "Густые жилки красных нервных корешков"
+msgstr "Guste žile crvenog nervnog korenja"
+
+msgctxt "decorative-name.red-nerve-roots-veins-sparse"
+msgen "Red Nerve root veins sparse"
+msgru "Редкие жилки красных нервных корешков"
+msgstr "Retke žile crvenog nervnog korenja"
+
+msgctxt "decorative-name.purple-nerve-roots-veins-dense"
+msgen "Purple Nerve root veins dense"
+msgru "Густые жилки пурпурных нервных корешков"
+msgstr "Guste žile ljubičastog nervnog korenja"
+
+msgctxt "decorative-name.purple-nerve-roots-veins-sparse"
+msgen "Purple Nerve root veins sparse"
+msgru "Редкие жилки пурпурных нервных корешков"
+msgstr "Retke žile ljubičastog nervnog korenja"
+
+msgctxt "decorative-name.cream-nerve-roots-veins-dense"
+msgen "Cream Nerve root veins dense"
+msgru "Густые жилки кремовых нервных корешков"
+msgstr "Guste žile krem nervnog korenja"
+
+msgctxt "decorative-name.cream-nerve-roots-veins-sparse"
+msgen "Cream Nerve root veins sparse"
+msgru "Редкие жилки кремовых нервных корешков"
+msgstr "Retke žile krem nervnog korenja"
+
+msgctxt "decorative-name.knobbly-roots"
+msgen "Knobbly roots"
+msgru "Мохнатые корни"
+msgstr "Čvornovato korenje"
+
+msgctxt "decorative-name.knobbly-roots-orange"
+msgen "Knobbly roots orange"
+msgru "Оранжевые мохнатые корни"
+msgstr "Narandžasto čvornovato korenje"
+
+msgctxt "decorative-name.red-lichen-decal"
+msgen "Red lichen decal"
+msgru "Текстура красного лишайника"
+msgstr "Šara crvenog lišaja"
+
+msgctxt "decorative-name.floating-iceberg-large"
+msgen "Big floating iceberg"
+msgru "Большой плавающий айсберг"
+msgstr "Velika plutajuća santa leda"
+
+msgctxt "decorative-name.floating-iceberg-small"
+msgen "Small floating iceberg"
+msgru "Малый плавающий айсберг"
+msgstr "Mala plutajuća santa leda"
+
+msgctxt "decorative-name.aqulio-ice-decal-blue"
+msgen "Ice decal"
+msgru "Ледяная текстура"
+msgstr "Ledena šara"
+
+msgctxt "decorative-name.aqulio-snowy-decal"
+msgen "Light snow decal"
+msgru "Текстура небольшого снега"
+msgstr "Šara lakog snega"
+
+msgctxt "decorative-name.snow-drift-decal"
+msgen "Snow drift decal"
+msgru "Текстура снежного сугроба"
+msgstr "Šara snežnog nanosa"
+
+msgctxt "equipment-name.toolbelt-equipment"
+msgen "Toolbelt equipment"
+msgru "Пояс для инструментов (оборудование)"
+msgstr "Opasač za alat"
+
+msgctxt "equipment-name.battery-mk3-equipment"
+msgen "Personal battery MK3"
+msgru "Личный аккумулятор МК3"
+msgstr "Lična baterija MK3"
+
+msgctxt "equipment-name.fusion-reactor-equipment"
+msgen "Portable fusion reactor"
+msgru "Портативный термоядерный реактор"
+msgstr "Prenosivi fuzioni reaktor"
+
+msgctxt "fluid-name.lava"
+msgen "Lava"
+msgru "Лава"
+msgstr "Lava"
+
+msgctxt "fluid-name.ammoniacal-solution"
+msgen "Ammoniacal solution"
+msgru "Аммиачный раствор"
+msgstr "Amonijačni rastvor"
+
+msgctxt "fluid-name.lithium-brine"
+msgen "Lithium brine"
+msgru "Литиевый раствор"
+msgstr "Litijumski rastvor"
+
+msgctxt "fluid-name.fluorine"
+msgen "Fluorine"
+msgru "Фтор"
+msgstr "Fluor"
+
+msgctxt "fluid-name.fluoroketone-cold"
+msgen "Fluoroketone (Cold)"
+msgru "Фторкетон (холодный)"
+msgstr "Fluoroketon (hladan)"
+
+msgctxt "fluid-name.fluoroketone-hot"
+msgen "Fluoroketone (Hot)"
+msgru "Фторкетон (горячий)"
+msgstr "Fluoroketon (vruć)"
+
+msgctxt "fluid-name.ammonia"
+msgen "Ammonia"
+msgru "Аммиак"
+msgstr "Amonijak"
+
+msgctxt "fluid-name.molten-copper"
+msgen "Molten copper"
+msgru "Расплавленная медь"
+msgstr "Rastopljeni bakar"
+
+msgctxt "fluid-name.molten-iron"
+msgen "Molten iron"
+msgru "Расплавленное железо"
+msgstr "Rastopljeno gvožđe"
+
+msgctxt "fluid-name.holmium-solution"
+msgen "Holmium solution"
+msgru "Гольмиевый раствор"
+msgstr "Rastvor holmijuma"
+
+msgctxt "fluid-name.electrolyte"
+msgen "Electrolyte"
+msgru "Электролит"
+msgstr "Elektrolit"
+
+msgctxt "fluid-name.thruster-fuel"
+msgen "Thruster fuel"
+msgru "Топливо для ускорителя"
+msgstr "Gorivo za potisnike"
+
+msgctxt "fluid-name.thruster-oxidizer"
+msgen "Thruster oxidizer"
+msgru "Окислитель для ускорителя"
+msgstr "Oksidator za potisnike"
+
+msgctxt "fluid-name.fusion-plasma"
+msgen "Plasma"
+msgru "Плазма"
+msgstr "Plazma"
+
+msgctxt "fluid-description.thruster-fuel"
+msgen "Liquid thruster fuel"
+msgru "Жидкое топливо для ускорителя"
+msgstr "Tečno gorivo za potisnike"
+
+msgctxt "fluid-description.fusion-plasma"
+msgen "Ultra-high-temperature ions generated in [entity=fusion-reactor] and consumed by a [entity=fusion-generator]. It is not a normal fluid and cannot be moved in [entity=pipe], it can only be moved through the Fusion reactor and Fusion generator.\nThe temperature of plasma determines its energy value.\nA quantity of plasma also represents that amount of coolant that travels with it, and the heated coolant is output by the Fusion generator as the plasma is used for energy."
+msgru "Сверхвысокотемпературные ионы, которые генерирует [entity=fusion-reactor] и потребляет [entity=fusion-generator]. Плазма не является обычной жидкостью и не может перемещаться по [entity=pipe], её можно перемещать только через термоядерный реактор и термоядерный генератор.\nТемпература плазмы определяет её энергетическую ценность.\nКоличество плазмы также представляет собой количество охлаждающей жидкости, которая перемещается вместе с ней, а нагретая охлаждающая жидкость выводится термоядерным генератором, когда плазма используется для получения энергии."
+msgstr "Joni izuzetno visoke temperature koji nastaju u [entity=fusion-reactor] i troše se u [entity=fusion-generator]. Nije obična tečnost i ne može se prenositi kroz [entity=pipe], već samo kroz fuzioni reaktor i fuzioni generator.\nTemperatura plazme određuje njenu energetsku vrednost.\nKoličina plazme predstavlja i količinu rashladne tečnosti koja putuje zajedno s njom, a zagrejanu rashladnu tečnost fuzioni generator ispušta dok se plazma koristi za dobijanje energije."
+
+msgctxt "item-description.space-science-pack"
+msgen "Used by labs for research. Obtained by processing asteroids in space."
+msgru "Используется лабораториями для исследований. Получается при переработке астероидов в космосе."
+msgstr "Laboratorije ga koriste za istraživanje. Dobija se preradom asteroida u svemiru."
+
+msgctxt "item-description.artificial-yumako-soil"
+msgen "Must be placed over [tile=wetland-yumako]."
+msgru "Необходимо разместить поверх [tile=wetland-yumako]."
+msgstr "Mora se postaviti na [tile=wetland-yumako]."
+
+msgctxt "item-description.artificial-jellynut-soil"
+msgen "Must be placed over [tile=wetland-jellynut]."
+msgru "Необходимо разместить поверх [tile=wetland-jellynut]."
+msgstr "Mora se postaviti preko [tile=wetland-jellynut]."
+
+msgctxt "item-description.overgrowth-yumako-soil"
+msgen "Soil for [entity=yumako-tree] placeable anywhere in the green biome."
+msgru "Почва для [entity=yumako-tree], которую можно разместить в любом месте зелёного биома."
+msgstr "Zemlja za [entity=yumako-tree] koja se može postaviti bilo gde u zelenom biomu."
+
+msgctxt "item-description.overgrowth-jellynut-soil"
+msgen "Soil for [entity=jellystem] placeable anywhere in the red biome."
+msgru "Почва для [entity=jellystem], которую можно разместить в любом месте красного биома."
+msgstr "Zemlja za [entity=jellystem] koja se može postaviti bilo gde u crvenom biomu."
+
+msgctxt "item-description.fusion-reactor-equipment"
+msgen "Provides power for equipment modules."
+msgru "Обеспечивает энергией модули оборудования."
+msgstr "Napaja module opreme."
+
+msgctxt "item-description.space-platform-foundation"
+msgen "Can be placed in space to extend existing space platforms."
+msgru "Можно строить в космосе для расширения существующих платформ."
+msgstr "Može se postaviti u svemiru za proširenje postojećih svemirskih platformi."
+
+msgctxt "item-description.space-platform-starter-pack"
+msgen "Contains everything needed to set up a space platform foundation."
+msgru "Содержит всё необходимое для строительства фундамента космической платформы."
+msgstr "Sadrži sve što je potrebno za postavljanje temelja svemirske platforme."
+
+msgctxt "item-description.yumako"
+msgen "Nutritious farmable crop. Grants burst of health regeneration when eaten."
+msgru "Питательная сельскохозяйственная культура. При поедании даёт ускорение регенерации здоровья."
+msgstr "Hranljiva biljka pogodna za uzgoj. Kada se pojede, pruža naglu regeneraciju zdravlja."
+
+msgctxt "item-description.jellynut"
+msgen "Slimy farmable crop. Grants burst of movement speed when eaten."
+msgru "Слизистая культура, которую можно выращивать. При поедании увеличивает скорость передвижения."
+msgstr "Sluzava biljka pogodna za uzgoj. Kada se pojede, pruža naglo povećanje brzine kretanja."
+
+msgctxt "item-description.yumako-mash"
+msgen "Grants burst of health regeneration when eaten."
+msgru "При поедании даёт ускорение регенерации здоровья."
+msgstr "Kada se pojede, naglo ubrzava obnavljanje zdravlja."
+
+msgctxt "item-description.jelly"
+msgen "Grants burst of movement speed when eaten."
+msgru "При поедании даёт увеличение скорости передвижения."
+msgstr "Kada se pojede, naglo povećava brzinu kretanja."
+
+msgctxt "item-description.bioflux"
+msgen "Highly nutritious blend of Gleba crops. Grants burst of both health regeneration and movement speed when eaten."
+msgru "Высокопитательная смесь культур Глебы. При поедании ускоряет регенерацию здоровья и скорость передвижения."
+msgstr "Veoma hranljiva mešavina biljaka sa Glebe. Kada se pojede, pruža naglu regeneraciju zdravlja i povećanje brzine kretanja."
+
+msgctxt "item-description.metallic-asteroid-chunk"
+msgen "An asteroid chunk with high metal content."
+msgru "Кусок астероида с высоким содержанием металлов."
+msgstr "Komad asteroida sa visokim sadržajem metala."
+
+msgctxt "item-description.carbonic-asteroid-chunk"
+msgen "An asteroid chunk with high carbon content."
+msgru "Кусок астероида с высоким содержанием углерода."
+msgstr "Komad asteroida sa visokim sadržajem ugljenika."
+
+msgctxt "item-description.oxide-asteroid-chunk"
+msgen "An asteroid chunk with high oxygen content."
+msgru "Кусок астероида с высоким содержанием кислорода."
+msgstr "Komad asteroida sa visokim sadržajem kiseonika."
+
+msgctxt "item-description.promethium-asteroid-chunk"
+msgen "An asteroid chunk only found when approaching the shattered planet."
+msgru "Кусок астероида, который можно найти только достигнув разрушенной планеты."
+msgstr "Komad asteroida koji se može naći samo pri približavanju razbijenoj planeti."
+
+msgctxt "item-description.capture-robot-rocket"
+msgen "Grapples on and captures the targeted [entity=biter-spawner] into [entity=captive-biter-spawner]."
+msgru "Захватывает и превращает целевой [entity=biter-spawner] в [entity=captive-biter-spawner]."
+msgstr "Kači se za ciljano gnezdo [entity=biter-spawner] i zarobljava ga, pretvarajući ga u [entity=captive-biter-spawner]."
+
+msgctxt "item-description.railgun-ammo"
+msgen "Used to break even the biggest asteroids."
+msgru "Используются для разрушения даже самых больших астероидов."
+msgstr "Razbija čak i najveće asteroide."
+
+msgctxt "item-description.ice-platform"
+msgen "A stable floating platform of ice for sufficiently cold planets."
+msgru "Стабильная плавающая платформа изо льда для достаточно холодных планет."
+msgstr "Stabilna plutajuća platforma od leda za dovoljno hladne planete."
+
+msgctxt "item-description.foundation"
+msgen "Engineered structural foundation with heat shielding and deep screw piles. Can be placed on lava, oil ocean, and most water."
+msgru "Спроектированный структурный фундамент с теплозащитой и глубокими винтовыми сваями. Может быть установлен на лаве, нефтяном океане и большинстве водных объектов."
+msgstr "Projektovani noseći temelj sa toplotnom zaštitom i dubokim zavrtanjskim šipovima. Može se postaviti na lavu, naftni okean i većinu voda."
+
+msgctxt "item-description.yumako-seed"
+msgen "Can be planted on yumako soil."
+msgru "Можно посадить в почву юмако."
+msgstr "Može se posaditi na jumako zemljištu."
+
+msgctxt "item-description.jellynut-seed"
+msgen "Can be planted on jellynut soil."
+msgru "Можно посадить в почву желеореха."
+msgstr "Može se posaditi na zemljištu za želeorah."
+
+msgctxt "item-group-name.space"
+msgen "Space"
+msgru "Космос"
+msgstr "Svemir"
+
+msgctxt "asteroid-chunk-name.metallic-asteroid-chunk"
+msgen "Metallic asteroid chunk"
+msgru "Кусок металлического астероида"
+msgstr "Komad metalnog asteroida"
+
+msgctxt "asteroid-chunk-name.carbonic-asteroid-chunk"
+msgen "Carbonic asteroid chunk"
+msgru "Кусок углеродного астероида"
+msgstr "Komad ugljeničnog asteroida"
+
+msgctxt "asteroid-chunk-name.oxide-asteroid-chunk"
+msgen "Oxide asteroid chunk"
+msgru "Кусок оксидного астероида"
+msgstr "Komad oksidnog asteroida"
+
+msgctxt "asteroid-chunk-name.promethium-asteroid-chunk"
+msgen "Promethium asteroid chunk"
+msgru "Кусок прометиевого астероида"
+msgstr "Komad prometijumskog asteroida"
+
+msgctxt "item-name.yumako-mash"
+msgen "Yumako mash"
+msgru "Пюре из юмако"
+msgstr "Jumako kaša"
+
+msgctxt "item-name.jelly"
+msgen "Jelly"
+msgru "Желе"
+msgstr "Žele"
+
+msgctxt "item-name.iron-bacteria"
+msgen "Iron bacteria"
+msgru "Железобактерия"
+msgstr "Gvozdene bakterije"
+
+msgctxt "item-name.copper-bacteria"
+msgen "Copper bacteria"
+msgru "Меднобактерия"
+msgstr "Bakarne bakterije"
+
+msgctxt "item-name.bioflux"
+msgen "Bioflux"
+msgru "Биофлюс"
+msgstr "Biofluks"
+
+msgctxt "item-name.artificial-yumako-soil"
+msgen "Artificial yumako soil"
+msgru "Искусственная почва юмако"
+msgstr "Veštačko jumako zemljište"
+
+msgctxt "item-name.overgrowth-yumako-soil"
+msgen "Overgrowth yumako soil"
+msgru "Проросшая почва юмако"
+msgstr "Obraslo jumako zemljište"
+
+msgctxt "item-name.artificial-jellynut-soil"
+msgen "Artificial jellynut soil"
+msgru "Искусственная почва желеореха"
+msgstr "Veštačko zemljište za želeorah"
+
+msgctxt "item-name.overgrowth-jellynut-soil"
+msgen "Overgrowth jellynut soil"
+msgru "Проросшая почва желеореха"
+msgstr "Obraslo zemljište za želeorah"
+
+msgctxt "item-name.nutrients"
+msgen "Nutrients"
+msgru "Питательные вещества"
+msgstr "Hranljive materije"
+
+msgctxt "item-name.jellynut"
+msgen "Jellynut"
+msgru "Желеорех"
+msgstr "Želeorah"
+
+msgctxt "item-name.yumako-seed"
+msgen "Yumako seed"
+msgru "Семечко юмако"
+msgstr "Jumako seme"
+
+msgctxt "item-name.jellynut-seed"
+msgen "Jellynut seed"
+msgru "Семечко желеореха"
+msgstr "Seme želeoraha"
+
+msgctxt "item-name.tree-seed"
+msgen "Tree seed"
+msgru "Семечко дерева"
+msgstr "Seme drveta"
+
+msgctxt "item-name.ice"
+msgen "Ice"
+msgru "Лёд"
+msgstr "Led"
+
+msgctxt "item-name.scrap"
+msgen "Scrap"
+msgru "Металлолом"
+msgstr "Otpad"
+
+msgctxt "item-name.space-platform-foundation"
+msgen "Space platform foundation"
+msgru "Фундамент космической платформы"
+msgstr "Temelj svemirske platforme"
+
+msgctxt "item-name.space-platform-starter-pack"
+msgen "Space platform starter pack"
+msgru "Стартовый набор космической платформы"
+msgstr "Početni paket svemirske platforme"
+
+msgctxt "item-name.agricultural-science-pack"
+msgen "Agricultural science pack"
+msgru "Сельскохозяйственный исследовательский пакет"
+msgstr "Poljoprivredni naučni paket"
+
+msgctxt "item-name.metallic-asteroid-chunk"
+msgen "Metallic asteroid chunk"
+msgru "Кусок металлического астероида"
+msgstr "Komad metalnog asteroida"
+
+msgctxt "item-name.carbonic-asteroid-chunk"
+msgen "Carbonic asteroid chunk"
+msgru "Кусок углеродного астероида"
+msgstr "Komad ugljeničnog asteroida"
+
+msgctxt "item-name.oxide-asteroid-chunk"
+msgen "Oxide asteroid chunk"
+msgru "Кусок оксидного астероида"
+msgstr "Komad oksidnog asteroida"
+
+msgctxt "item-name.promethium-asteroid-chunk"
+msgen "Promethium asteroid chunk"
+msgru "Кусок прометиевого астероида"
+msgstr "Komad prometijumskog asteroida"
+
+msgctxt "item-name.big-mining-drill"
+msgen "Big mining drill"
+msgru "Большой бур"
+msgstr "Velika bušilica"
+
+msgctxt "item-name.calcite"
+msgen "Calcite"
+msgru "Кальцит"
+msgstr "Kalcit"
+
+msgctxt "item-name.captive-biter-spawner"
+msgen "Captive biter spawner"
+msgru "Захваченный улей кусак"
+msgstr "Zarobljeno gnezdo ugrizača"
+
+msgctxt "item-name.biolab"
+msgen "Biolab"
+msgru "Биолаборатория"
+msgstr "Biološka laboratorija"
+
+msgctxt "item-name.capture-robot-rocket"
+msgen "Capture bot rocket"
+msgru "Ракета с дронами-захватчиками"
+msgstr "Raketa robota zarobljivača"
+
+msgctxt "item-name.carbon"
+msgen "Carbon"
+msgru "Углерод"
+msgstr "Ugljenik"
+
+msgctxt "item-name.crusher"
+msgen "Crusher"
+msgru "Дробилка"
+msgstr "Drobilica"
+
+msgctxt "item-name.cryogenic-plant"
+msgen "Cryogenic plant"
+msgru "Криогенный завод"
+msgstr "Kriogena fabrika"
+
+msgctxt "item-name.cryogenic-science-pack"
+msgen "Cryogenic science pack"
+msgru "Криогенный исследовательский пакет"
+msgstr "Kriogeni naučni paket"
+
+msgctxt "item-name.promethium-science-pack"
+msgen "Promethium science pack"
+msgru "Прометиевый исследовательский пакет"
+msgstr "Prometijumski naučni paket"
+
+msgctxt "item-name.electromagnetic-science-pack"
+msgen "Electromagnetic science pack"
+msgru "Электромагнитный исследовательский пакет"
+msgstr "Elektromagnetni naučni paket"
+
+msgctxt "item-name.fusion-power-cell"
+msgen "Fusion power cell"
+msgru "Термоядерный топливный элемент"
+msgstr "Fuziona gorivna ćelija"
+
+msgctxt "item-name.holmium-ore"
+msgen "Holmium ore"
+msgru "Гольмиевая руда"
+msgstr "Ruda holmijuma"
+
+msgctxt "item-name.holmium-plate"
+msgen "Holmium plate"
+msgru "Гольмиевая плита"
+msgstr "Holmijumska ploča"
+
+msgctxt "item-name.lithium"
+msgen "Lithium"
+msgru "Литий"
+msgstr "Litijum"
+
+msgctxt "item-name.lithium-plate"
+msgen "Lithium plate"
+msgru "Литиевая плита"
+msgstr "Litijumska ploča"
+
+msgctxt "item-name.mech-armor"
+msgen "Mech armor"
+msgru "Меха-броня"
+msgstr "Meha-oklop"
+
+msgctxt "item-name.metallurgic-science-pack"
+msgen "Metallurgic science pack"
+msgru "Металлургический исследовательский пакет"
+msgstr "Metalurški naučni paket"
+
+msgctxt "item-name.quantum-processor"
+msgen "Quantum processor"
+msgru "Квантовый процессор"
+msgstr "Kvantni procesor"
+
+msgctxt "item-name.railgun"
+msgen "Railgun"
+msgru "Рельсотрон"
+msgstr "Elektromagnetni top"
+
+msgctxt "item-name.railgun-ammo"
+msgen "Railgun ammo"
+msgru "Рельсотронный снаряд"
+msgstr "Municija za elektromagnetni top"
+
+msgctxt "item-name.supercapacitor"
+msgen "Supercapacitor"
+msgru "Суперконденсатор"
+msgstr "Superkondenzator"
+
+msgctxt "item-name.superconductor"
+msgen "Superconductor"
+msgru "Сверхпроводник"
+msgstr "Superprovodnik"
+
+msgctxt "item-name.tesla-ammo"
+msgen "Tesla ammo"
+msgru "Тесла-заряды"
+msgstr "Tesla municija"
+
+msgctxt "item-name.teslagun"
+msgen "Tesla gun"
+msgru "Тесла-пушка"
+msgstr "Tesla puška"
+
+msgctxt "item-name.tungsten-carbide"
+msgen "Tungsten carbide"
+msgru "Карбид вольфрама"
+msgstr "Volfram-karbid"
+
+msgctxt "item-name.tungsten-ore"
+msgen "Tungsten ore"
+msgru "Вольфрамовая руда"
+msgstr "Ruda volframa"
+
+msgctxt "item-name.tungsten-plate"
+msgen "Tungsten plate"
+msgru "Вольфрамовая балка"
+msgstr "Volframska ploča"
+
+msgctxt "item-name.turbo-splitter"
+msgen "Turbo splitter"
+msgru "Турбо-разделитель"
+msgstr "Turbo razdeljivač"
+
+msgctxt "item-name.turbo-transport-belt"
+msgen "Turbo transport belt"
+msgru "Турбо-конвейер"
+msgstr "Turbo pokretna traka"
+
+msgctxt "item-name.turbo-underground-belt"
+msgen "Turbo underground belt"
+msgru "Подземный турбо-конвейер"
+msgstr "Turbo podzemna pokretna traka"
+
+msgctxt "item-name.yumako"
+msgen "Yumako"
+msgru "Юмако"
+msgstr "Jumako"
+
+msgctxt "item-name.spoilage"
+msgen "Spoilage"
+msgru "Гниль"
+msgstr "Trulež"
+
+msgctxt "item-name.carbon-fiber"
+msgen "Carbon fiber"
+msgru "Углеволокно"
+msgstr "Ugljenično vlakno"
+
+msgctxt "item-name.biter-egg"
+msgen "Biter egg"
+msgru "Яйцо кусаки"
+msgstr "Jaje ugrizača"
+
+msgctxt "item-name.pentapod-egg"
+msgen "Pentapod egg"
+msgru "Яйцо пятинога"
+msgstr "Jaje petonošca"
+
+msgctxt "item-name.ice-platform"
+msgen "Ice platform"
+msgru "Ледяная платформа"
+msgstr "Ledena platforma"
+
+msgctxt "item-name.foundation"
+msgen "Foundation"
+msgru "Фундамент"
+msgstr "Temelj"
+
+msgctxt "modifier-description.belt-stack-size-bonus"
+msgen "Transport belt capacity: +__1__"
+msgru "Вместимость конвейера: +__1__"
+msgstr "Kapacitet pokretne trake: +__1__"
+
+msgctxt "modifier-description.railgun-shooting-speed-bonus"
+msgen "Railgun shooting speed: +__1__"
+msgru "Скорострельность рельсотрона: +__1__"
+msgstr "Brzina paljbe elektromagnetnog topa: +__1__"
+
+msgctxt "modifier-description.railgun-damage-bonus"
+msgen "Railgun damage: +__1__"
+msgru "Урон рельсотрона: +__1__"
+msgstr "Šteta elektromagnetnog topa: +__1__"
+
+msgctxt "modifier-description.tesla-damage-bonus"
+msgen "Tesla damage: +__1__"
+msgru "Урон тесла-зарядов: +__1__"
+msgstr "Šteta Tesla oružja: +__1__"
+
+msgctxt "modifier-description.rail-support-on-deep-oil-ocean"
+msgen "Allows building elevated rails also on the deep parts of the oil ocean."
+msgru "Позволяет строить надземные рельсы над глубокими участками нефтяного океана."
+msgstr "Omogućava gradnju podignute pruge i na dubokim delovima naftnog okeana."
+
+msgctxt "recipe-name.molten-iron-from-lava"
+msgen "Molten iron from lava"
+msgru "Расплавленное железо из лавы"
+msgstr "Rastopljeno gvožđe iz lave"
+
+msgctxt "recipe-name.molten-copper-from-lava"
+msgen "Molten copper from lava"
+msgru "Расплавленная медь из лавы"
+msgstr "Rastopljeni bakar iz lave"
+
+msgctxt "recipe-name.iron-ore-melting"
+msgen "Iron ore melting"
+msgru "Плавка железной руды"
+msgstr "Topljenje rude gvožđa"
+
+msgctxt "recipe-name.copper-ore-melting"
+msgen "Copper ore melting"
+msgru "Плавка медной руды"
+msgstr "Topljenje rude bakra"
+
+msgctxt "recipe-name.yumako-processing"
+msgen "Yumako processing"
+msgru "Переработка юмако"
+msgstr "Prerada jumaka"
+
+msgctxt "recipe-name.rocket-fuel-from-jelly"
+msgen "Rocket fuel from jelly"
+msgru "Ракетное топливо из желе"
+msgstr "Raketno gorivo iz želea"
+
+msgctxt "recipe-name.jellynut-processing"
+msgen "Jellynut processing"
+msgru "Переработка желеореха"
+msgstr "Prerada želeoraha"
+
+msgctxt "recipe-name.iron-bacteria"
+msgen "Iron bacteria"
+msgru "Железобактерия"
+msgstr "Gvozdene bakterije"
+
+msgctxt "recipe-name.iron-bacteria-cultivation"
+msgen "Iron bacteria cultivation"
+msgru "Культивирование железобактерий"
+msgstr "Uzgoj gvozdenih bakterija"
+
+msgctxt "recipe-name.copper-bacteria"
+msgen "Copper bacteria"
+msgru "Меднобактерия"
+msgstr "Bakarne bakterije"
+
+msgctxt "recipe-name.copper-bacteria-cultivation"
+msgen "Copper bacteria cultivation"
+msgru "Культивирование меднобактерий"
+msgstr "Uzgoj bakarnih bakterija"
+
+msgctxt "recipe-name.burnt-spoilage"
+msgen "Burnt spoilage"
+msgru "Сжигание гнили"
+msgstr "Spaljivanje truleži"
+
+msgctxt "recipe-name.nutrients-from-spoilage"
+msgen "Nutrients from spoilage"
+msgru "Питательные вещества из гнили"
+msgstr "Hranljive materije iz truleži"
+
+msgctxt "recipe-name.nutrients-from-yumako-mash"
+msgen "Nutrients from yumako mash"
+msgru "Питательные вещества из пюре юмако"
+msgstr "Hranljive materije iz jumako kaše"
+
+msgctxt "recipe-name.nutrients-from-bioflux"
+msgen "Nutrients from bioflux"
+msgru "Питательные вещества из биофлюса"
+msgstr "Hranljive materije iz biofluksa"
+
+msgctxt "recipe-name.nutrients-from-fish"
+msgen "Nutrients from fish"
+msgru "Питательные вещества из рыбы"
+msgstr "Hranljive materije iz ribe"
+
+msgctxt "recipe-name.nutrients-from-biter-egg"
+msgen "Nutrients from biter egg"
+msgru "Питательные вещества из яиц кусак"
+msgstr "Hranljive materije iz jaja ugrizača"
+
+msgctxt "recipe-name.biosulfur"
+msgen "Biosulfur"
+msgru "Биосера"
+msgstr "Biosumpor"
+
+msgctxt "recipe-name.biolubricant"
+msgen "Biolubricant"
+msgru "Биосмазка"
+msgstr "Biomazivo"
+
+msgctxt "recipe-name.fish-breeding"
+msgen "Fish breeding"
+msgru "Разведение рыбы"
+msgstr "Uzgoj ribe"
+
+msgctxt "recipe-name.simple-coal-liquefaction"
+msgen "Simple coal liquefaction"
+msgru "Простое сжижение угля"
+msgstr "Jednostavno utečnjavanje uglja"
+
+msgctxt "recipe-name.coal-synthesis"
+msgen "Coal synthesis"
+msgru "Синтез угля"
+msgstr "Sinteza uglja"
+
+msgctxt "recipe-name.advanced-metallic-asteroid-crushing"
+msgen "Advanced metallic asteroid crushing"
+msgru "Продвинутое дробление металлического астероида"
+msgstr "Napredno drobljenje metalnog asteroida"
+
+msgctxt "recipe-name.advanced-carbonic-asteroid-crushing"
+msgen "Advanced carbonic asteroid crushing"
+msgru "Продвинутое дробление углеродного астероида"
+msgstr "Napredno drobljenje ugljeničnog asteroida"
+
+msgctxt "recipe-name.advanced-oxide-asteroid-crushing"
+msgen "Advanced oxide asteroid crushing"
+msgru "Продвинутое дробление оксидного астероида"
+msgstr "Napredno drobljenje oksidnog asteroida"
+
+msgctxt "recipe-name.ice-melting"
+msgen "Ice melting"
+msgru "Плавка льда"
+msgstr "Topljenje leda"
+
+msgctxt "recipe-name.metallic-asteroid-crushing"
+msgen "Metallic asteroid crushing"
+msgru "Дробление металлического астероида"
+msgstr "Drobljenje metalnog asteroida"
+
+msgctxt "recipe-name.metallic-asteroid-reprocessing"
+msgen "Metallic asteroid reprocessing"
+msgru "Переработка металлического астероида"
+msgstr "Ponovna prerada metalnog asteroida"
+
+msgctxt "recipe-name.carbonic-asteroid-crushing"
+msgen "Carbonic asteroid crushing"
+msgru "Дробление углеродного астероида"
+msgstr "Drobljenje ugljeničnog asteroida"
+
+msgctxt "recipe-name.carbonic-asteroid-reprocessing"
+msgen "Carbonic asteroid reprocessing"
+msgru "Переработка углеродного астероида"
+msgstr "Ponovna prerada ugljeničnog asteroida"
+
+msgctxt "recipe-name.oxide-asteroid-crushing"
+msgen "Oxide asteroid crushing"
+msgru "Дробление оксидного астероида"
+msgstr "Drobljenje oksidnog asteroida"
+
+msgctxt "recipe-name.oxide-asteroid-reprocessing"
+msgen "Oxide asteroid reprocessing"
+msgru "Переработка оксидного астероида"
+msgstr "Ponovna prerada oksidnog asteroida"
+
+msgctxt "recipe-name.fluoroketone"
+msgen "Fluoroketone"
+msgru "Фторкетон"
+msgstr "Fluoroketon"
+
+msgctxt "recipe-name.fluoroketone-cooling"
+msgen "Cooling hot fluoroketone"
+msgru "Охлаждение горячего фторкетона"
+msgstr "Hlađenje vrućeg fluoroketona"
+
+msgctxt "recipe-name.bioplastic"
+msgen "Bioplastic"
+msgru "Биопластик"
+msgstr "Bioplastika"
+
+msgctxt "recipe-name.acid-neutralisation"
+msgen "Acid neutralisation"
+msgru "Нейтрализация кислоты"
+msgstr "Neutralizacija kiseline"
+
+msgctxt "recipe-name.ammoniacal-solution-separation"
+msgen "Ammoniacal solution separation"
+msgru "Разделение аммиачного раствора"
+msgstr "Razdvajanje amonijačnog rastvora"
+
+msgctxt "recipe-name.solid-fuel-from-ammonia"
+msgen "Solid fuel from ammonia"
+msgru "Твёрдое топливо из аммиака"
+msgstr "Čvrsto gorivo iz amonijaka"
+
+msgctxt "recipe-name.advanced-thruster-fuel"
+msgen "Advanced thruster fuel"
+msgru "Улучшенное топливо для ускорителя"
+msgstr "Napredno gorivo za potisnike"
+
+msgctxt "recipe-name.advanced-thruster-oxidizer"
+msgen "Advanced thruster oxidizer"
+msgru "Улучшенный окислитель для ускорителя"
+msgstr "Napredni oksidator za potisnike"
+
+msgctxt "recipe-name.concrete-from-molten-iron"
+msgen "Concrete from molten iron"
+msgru "Бетон из расплавленного железа"
+msgstr "Beton od rastopljenog gvožđa"
+
+msgctxt "recipe-name.casting-low-density-structure"
+msgen "Casting low density structure"
+msgru "Литьё конструкций малой плотности"
+msgstr "Livenje strukture male gustine"
+
+msgctxt "recipe-name.casting-iron"
+msgen "Casting iron"
+msgru "Литьё железа"
+msgstr "Livenje gvožđa"
+
+msgctxt "recipe-name.casting-steel"
+msgen "Casting steel"
+msgru "Литьё стали"
+msgstr "Livenje čelika"
+
+msgctxt "recipe-name.casting-copper"
+msgen "Casting copper"
+msgru "Литьё меди"
+msgstr "Livenje bakra"
+
+msgctxt "recipe-name.casting-iron-gear-wheel"
+msgen "Casting iron gear wheel"
+msgru "Литьё железных шестерён"
+msgstr "Livenje gvozdenih zupčanika"
+
+msgctxt "recipe-name.casting-iron-stick"
+msgen "Casting iron stick"
+msgru "Литьё железных прутьев"
+msgstr "Livenje gvozdenih šipki"
+
+msgctxt "recipe-name.casting-pipe"
+msgen "Casting pipe"
+msgru "Литьё труб"
+msgstr "Livenje cevi"
+
+msgctxt "recipe-name.casting-pipe-to-ground"
+msgen "Casting pipe to ground"
+msgru "Литьё подземных труб"
+msgstr "Livenje podzemnih cevi"
+
+msgctxt "recipe-name.casting-copper-cable"
+msgen "Casting copper cable"
+msgru "Литьё медных кабелей"
+msgstr "Livenje bakarne žice"
+
+msgctxt "recipe-name.steam-condensation"
+msgen "Steam condensation"
+msgru "Конденсация пара"
+msgstr "Kondenzacija pare"
+
+msgctxt "recipe-name.scrap-recycling"
+msgen "Scrap recycling"
+msgru "Переработка металлолома"
+msgstr "Reciklaža otpada"
+
+msgctxt "recipe-name.ammonia-rocket-fuel"
+msgen "Ammonia rocket fuel"
+msgru "Ракетное топливо из аммиака"
+msgstr "Raketno gorivo iz amonijaka"
+
+msgctxt "recipe-description.ammoniacal-solution-separation"
+msgen "[fluid=ammoniacal-solution] is gained by an [entity=offshore-pump] in the oceans of [planet=aquilo]."
+msgru "[entity=offshore-pump] качает [fluid=ammoniacal-solution] из океанов на [planet=aquilo]."
+msgstr "[fluid=ammoniacal-solution] se dobija pomoću [entity=offshore-pump] u okeanima planete [planet=aquilo]."
+
+msgctxt "recipe-description.ammonia-rocket-fuel"
+msgen "A convenient use of ammonia."
+msgru "Удобное применение аммиака."
+msgstr "Zgodna primena amonijaka."
+
+msgctxt "technology-name.space-platform"
+msgen "Space platform"
+msgru "Космическая платформа"
+msgstr "Svemirska platforma"
+
+msgctxt "technology-name.landing-pad-unloading-bay"
+msgen "Landing pad unloading bay"
+msgru "Разгрузочный отсек посадочной площадки"
+msgstr "Istovarni odeljak teretnog sletališta"
+
+msgctxt "technology-name.bioflux"
+msgen "Bioflux"
+msgru "Биофлюс"
+msgstr "Biofluks"
+
+msgctxt "technology-name.bacteria-cultivation"
+msgen "Bacteria cultivation"
+msgru "Культивирование бактерий"
+msgstr "Uzgoj bakterija"
+
+msgctxt "technology-name.artificial-soil"
+msgen "Artificial soil"
+msgru "Искусственная почва"
+msgstr "Veštačko zemljište"
+
+msgctxt "technology-name.stack-inserter"
+msgen "Stack inserter"
+msgru "Пакетный манипулятор"
+msgstr "Slažući umetač"
+
+msgctxt "technology-name.transport-belt-capacity"
+msgen "Transport belt capacity"
+msgru "Вместимость конвейера"
+msgstr "Kapacitet pokretne trake"
+
+msgctxt "technology-name.toolbelt-equipment"
+msgen "Toolbelt equipment"
+msgru "Пояс для инструментов (оборудование)"
+msgstr "Opasač za alat"
+
+msgctxt "technology-name.biolab"
+msgen "Biolab"
+msgru "Биолаборатория"
+msgstr "Biološka laboratorija"
+
+msgctxt "technology-name.fish-breeding"
+msgen "Fish breeding"
+msgru "Разведение рыбы"
+msgstr "Uzgoj ribe"
+
+msgctxt "technology-name.space-platform-thruster"
+msgen "Space platform thruster"
+msgru "Ускоритель космической платформы"
+msgstr "Potisnik svemirske platforme"
+
+msgctxt "technology-name.planet-discovery-vulcanus"
+msgen "Planet discovery Vulcanus"
+msgru "Открытие планеты Вулкан"
+msgstr "Otkriće planete Vulcanus"
+
+msgctxt "technology-name.planet-discovery-gleba"
+msgen "Planet discovery Gleba"
+msgru "Открытие планеты Глеба"
+msgstr "Otkriće planete Gleba"
+
+msgctxt "technology-name.planet-discovery-fulgora"
+msgen "Planet discovery Fulgora"
+msgru "Открытие планеты Фульгора"
+msgstr "Otkriće planete Fulgora"
+
+msgctxt "technology-name.planet-discovery-aquilo"
+msgen "Planet discovery Aquilo"
+msgru "Открытие планеты Аквило"
+msgstr "Otkriće planete Aquilo"
+
+msgctxt "technology-name.electric-weapons-damage"
+msgen "Electric weapons damage"
+msgru "Урон электрического оружия"
+msgstr "Šteta električnog oružja"
+
+msgctxt "technology-name.scrap-recycling-productivity"
+msgen "Scrap recycling productivity"
+msgru "Продуктивность переработки металлолома"
+msgstr "Produktivnost reciklaže otpada"
+
+msgctxt "technology-name.battery-mk3-equipment"
+msgen "Personal battery MK3"
+msgru "Личный аккумулятор МК3"
+msgstr "Lična baterija MK3"
+
+msgctxt "technology-name.fusion-reactor-equipment"
+msgen "Portable fusion reactor"
+msgru "Портативный термоядерный реактор"
+msgstr "Prenosivi fuzioni reaktor"
+
+msgctxt "technology-name.artillery-shell-damage"
+msgen "Artillery shell damage"
+msgru "Урон артиллерийских снарядов"
+msgstr "Šteta artiljerijskih granata"
+
+msgctxt "technology-name.foundry"
+msgen "Foundry"
+msgru "Литейная"
+msgstr "Livnica"
+
+msgctxt "technology-name.tungsten-carbide"
+msgen "Tungsten carbide"
+msgru "Карбид вольфрама"
+msgstr "Volfram-karbid"
+
+msgctxt "technology-name.tungsten-steel"
+msgen "Tungsten steel"
+msgru "Вольфрамовая сталь"
+msgstr "Volframski čelik"
+
+msgctxt "technology-name.turbo-transport-belt"
+msgen "Turbo transport belt"
+msgru "Турбо-конвейер"
+msgstr "Turbo pokretna traka"
+
+msgctxt "technology-name.big-mining-drill"
+msgen "Big mining drill"
+msgru "Большой бур"
+msgstr "Velika bušilica"
+
+msgctxt "technology-name.metallurgic-science-pack"
+msgen "Metallurgic science pack"
+msgru "Металлургический исследовательский пакет"
+msgstr "Metalurški naučni paket"
+
+msgctxt "technology-name.railgun"
+msgen "Railgun"
+msgru "Рельсотрон"
+msgstr "Elektromagnetni top"
+
+msgctxt "technology-name.laser-weapons-damage"
+msgen "Laser weapons damage"
+msgru "Урон лазерного оружия"
+msgstr "Šteta laserskog oružja"
+
+msgctxt "technology-name.railgun-shooting-speed"
+msgen "Railgun shooting speed"
+msgru "Скорострельность рельсотрона"
+msgstr "Brzina paljbe elektromagnetnog topa"
+
+msgctxt "technology-name.railgun-damage"
+msgen "Railgun damage"
+msgru "Урон рельсотрона"
+msgstr "Šteta elektromagnetnog topa"
+
+msgctxt "technology-name.mech-armor"
+msgen "Mech armor"
+msgru "Меха-броня"
+msgstr "Meha-oklop"
+
+msgctxt "technology-name.agriculture"
+msgen "Agriculture"
+msgru "Сельское хозяйство"
+msgstr "Poljoprivreda"
+
+msgctxt "technology-name.tree-seeding"
+msgen "Tree seeding"
+msgru "Выращивание деревьев"
+msgstr "Sadnja drveća"
+
+msgctxt "technology-name.captivity"
+msgen "Captivity"
+msgru "Пленение"
+msgstr "Zatočeništvo"
+
+msgctxt "technology-name.captive-biter-spawner"
+msgen "Captive biter spawner"
+msgru "Захваченный улей кусак"
+msgstr "Zarobljeno gnezdo ugrizača"
+
+msgctxt "technology-name.jellynut"
+msgen "Jellynut"
+msgru "Желеорех"
+msgstr "Želeorah"
+
+msgctxt "technology-name.bioflux-processing"
+msgen "Bioflux processing"
+msgru "Переработка биофлюса"
+msgstr "Prerada biofluksa"
+
+msgctxt "technology-name.biochamber"
+msgen "Biochamber"
+msgru "Биокамера"
+msgstr "Biokomora"
+
+msgctxt "technology-name.agricultural-science-pack"
+msgen "Agricultural science pack"
+msgru "Сельскохозяйственный исследовательский пакет"
+msgstr "Poljoprivredni naučni paket"
+
+msgctxt "technology-name.biter-egg-handling"
+msgen "Biter egg handling"
+msgru "Обработка яиц кусак"
+msgstr "Rukovanje jajima ugrizača"
+
+msgctxt "technology-name.overgrowth-soil"
+msgen "Overgrowth soil"
+msgru "Проросшая почва"
+msgstr "Obraslo zemljište"
+
+msgctxt "technology-name.health"
+msgen "Health"
+msgru "Здоровье"
+msgstr "Zdravlje"
+
+msgctxt "technology-name.holmium-processing"
+msgen "Holmium processing"
+msgru "Переработка гольмия"
+msgstr "Prerada holmijuma"
+
+msgctxt "technology-name.electromagnetic-plant"
+msgen "Electromagnetic plant"
+msgru "Электромагнитный завод"
+msgstr "Elektromagnetna fabrika"
+
+msgctxt "technology-name.electromagnetic-science-pack"
+msgen "Electromagnetic science pack"
+msgru "Электромагнитный исследовательский пакет"
+msgstr "Elektromagnetni naučni paket"
+
+msgctxt "technology-name.rail-support-foundations"
+msgen "Rail support foundations"
+msgru "Фундамент опоры для рельсов"
+msgstr "Temelji nosača šina"
+
+msgctxt "technology-name.tesla-weapons"
+msgen "Tesla weapons"
+msgru "Оружие Тесла"
+msgstr "Tesla oružje"
+
+msgctxt "technology-name.heating-tower"
+msgen "Heating tower"
+msgru "Нагревательная башня"
+msgstr "Grejni toranj"
+
+msgctxt "technology-name.cryogenic-plant"
+msgen "Cryogenic plant"
+msgru "Криогенный завод"
+msgstr "Kriogena fabrika"
+
+msgctxt "technology-name.quantum-processor"
+msgen "Quantum processor"
+msgru "Квантовый процессор"
+msgstr "Kvantni procesor"
+
+msgctxt "technology-name.cryogenic-science-pack"
+msgen "Cryogenic science pack"
+msgru "Криогенный исследовательский пакет"
+msgstr "Kriogeni naučni paket"
+
+msgctxt "technology-name.fusion-reactor"
+msgen "Fusion reactor"
+msgru "Термоядерный реактор"
+msgstr "Fuzioni reaktor"
+
+msgctxt "technology-name.research-productivity"
+msgen "Research productivity"
+msgru "Продуктивность исследований"
+msgstr "Produktivnost istraživanja"
+
+msgctxt "technology-name.asteroid-productivity"
+msgen "Asteroid productivity"
+msgru "Продуктивность астероидов"
+msgstr "Produktivnost asteroida"
+
+msgctxt "technology-name.asteroid-reprocessing"
+msgen "Asteroid reprocessing"
+msgru "Переработка астероидов"
+msgstr "Ponovna prerada asteroida"
+
+msgctxt "technology-name.advanced-asteroid-processing"
+msgen "Advanced asteroid processing"
+msgru "Продвинутая переработка астероидов"
+msgstr "Napredna obrada asteroida"
+
+msgctxt "technology-name.lightning-collector"
+msgen "Lightning collector"
+msgru "Сборщик молний"
+msgstr "Sakupljač munje"
+
+msgctxt "technology-name.processing-unit-productivity"
+msgen "Processing unit productivity"
+msgru "Продуктивность процессоров"
+msgstr "Produktivnost procesnih jedinica"
+
+msgctxt "technology-name.steel-plate-productivity"
+msgen "Steel plate productivity"
+msgru "Продуктивность стальных балок"
+msgstr "Produktivnost čeličnih ploča"
+
+msgctxt "technology-name.low-density-structure-productivity"
+msgen "Low density structure productivity"
+msgru "Продуктивность конструкций малой плотности"
+msgstr "Produktivnost struktura male gustine"
+
+msgctxt "technology-name.plastic-bar-productivity"
+msgen "Plastic bar productivity"
+msgru "Продуктивность пластмассовых брусков"
+msgstr "Produktivnost tehničke plastike"
+
+msgctxt "technology-name.rocket-fuel-productivity"
+msgen "Rocket fuel productivity"
+msgru "Продуктивность ракетного топлива"
+msgstr "Produktivnost raketnog goriva"
+
+msgctxt "technology-name.rocket-part-productivity"
+msgen "Rocket part productivity"
+msgru "Продуктивность деталей ракеты"
+msgstr "Produktivnost raketnih delova"
+
+msgctxt "technology-name.yumako"
+msgen "Yumako"
+msgru "Юмако"
+msgstr "Jumako"
+
+msgctxt "technology-name.rocket-turret"
+msgen "Rocket turret"
+msgru "Ракетная турель"
+msgstr "Raketna kupola"
+
+msgctxt "technology-name.carbon-fiber"
+msgen "Carbon fiber"
+msgru "Углеволокно"
+msgstr "Ugljenično vlakno"
+
+msgctxt "technology-name.calcite-processing"
+msgen "Calcite processing"
+msgru "Переработка кальцита"
+msgstr "Prerada kalcita"
+
+msgctxt "technology-name.lithium-processing"
+msgen "Lithium processing"
+msgru "Переработка лития"
+msgstr "Prerada litijuma"
+
+msgctxt "technology-name.promethium-science-pack"
+msgen "Promethium science pack"
+msgru "Прометиевый исследовательский пакет"
+msgstr "Prometijumski naučni paket"
+
+msgctxt "technology-name.foundation"
+msgen "Foundation"
+msgru "Фундамент"
+msgstr "Temelj"
+
+msgctxt "technology-name.stellar-discovery-solar-system-edge"
+msgen "Stellar discovery solar system edge"
+msgru "Звёздное открытие границ солнечной системы"
+msgstr "Otkriće ruba Sunčevog sistema"
+
+msgctxt "technology-description.space-platform"
+msgen "Process asteroid chunks into useful materials."
+msgru "Перерабатывает куски астероидов в полезные материалы."
+msgstr "Prerađuj komade asteroida u korisne materijale."
+
+msgctxt "technology-description.bioflux"
+msgen "A combination of different plants could have a lot of uses."
+msgru "Комбинация различных растений может иметь множество применений."
+msgstr "Kombinacija različitih biljaka mogla bi imati mnogo primena."
+
+msgctxt "technology-description.bioflux-processing"
+msgen "Using bioflux to get chemicals in a biological way."
+msgru "Использование биофлюса для получения химических веществ биологическим путем."
+msgstr "Dobijanje hemikalija biološkim putem uz pomoć biofluksa."
+
+msgctxt "technology-description.bacteria-cultivation"
+msgen "Multiply bacteria by feeding them some bioflux."
+msgru "Размножайте бактерии, подкармливая их биофлюсом."
+msgstr "Umnožavaj bakterije hraneći ih biofluksom."
+
+msgctxt "technology-description.artificial-soil"
+msgen "Create soil for seeding more plants."
+msgru "Создайте почву для посадки новых растений."
+msgstr "Napravi zemljište za sadnju još biljaka."
+
+msgctxt "technology-description.rocket-silo"
+msgen "Used to launch items and players to space platforms."
+msgru "Используется для запуска предметов и игроков на космические платформы."
+msgstr "Služi za lansiranje predmeta i igrača na svemirske platforme."
+
+msgctxt "technology-description.stack-inserter"
+msgen "Stack inserters capable of putting items on transport belts in layered stacks, but they wait for their hand to be full until they swing."
+msgru "Пакетные манипуляторы способны укладывать предметы на конвейеры в многослойные стопки, но они ждут, пока их рука заполнится, чтобы сделать поворот."
+msgstr "Slažući umetači stavljaju predmete na pokretne trake u slojevima, ali čekaju da im se ruka napuni pre nego što se okrenu."
+
+msgctxt "technology-description.belt-capacity"
+msgen "Increase the height of layered stacks of items on transport belts."
+msgru "Увеличивает высоту многослойных стопок предметов на конвейерах."
+msgstr "Povećava visinu slojeva predmeta na pokretnim trakama."
+
+msgctxt "technology-description.space-science-pack-space-age"
+msgen "Production of [item=space-science-pack] on a space platform."
+msgru "Производство [item=space-science-pack] на космической платформе."
+msgstr "Proizvodnja [item=space-science-pack] na svemirskoj platformi."
+
+msgctxt "technology-description.space-platform-thruster"
+msgen "Allows space platforms to move to other planets."
+msgru "Позволяет платформам летать к другим планетам."
+msgstr "Omogućava svemirskim platformama da putuju na druge planete."
+
+msgctxt "technology-description.planet-discovery-vulcanus"
+msgen "A hot volcanic planet with mountainous volcanoes, rivers of lava, plains of ash, and sulfuric acid geysers. Rich in metals. Lava can only be crossed by elevated rail."
+msgru "Горячая вулканическая планета с горными вулканами, реками лавы, равнинами пепла и гейзерами серной кислоты. Богата металлами. Лаву можно пересечь только по надземной железной дороге."
+msgstr "Vrela vulkanska planeta sa planinskim vulkanima, rekama lave, ravnicama pepela i gejzirima sumporne kiseline. Bogata metalima. Lava se može preći samo podignutom prugom."
+
+msgctxt "technology-description.planet-discovery-gleba"
+msgen "A humid swampy planet with deep bogs. Wetland can support agriculture but is difficult to build on, it can be landfilled but stone is scarce.\nSnaking hills have stone and are better to build on but can't support agriculture."
+msgru "Влажная болотистая планета с водоёмами, богатыми питательными веществами. На заболоченной местности можно заниматься сельским хозяйством, но строить там сложно. Её можно засыпать землей, но камня не хватает.\nИзвилистые холмы богаты камнем, и на них удобнее строить, но они не подходят для сельского хозяйства."
+msgstr "Vlažna močvarna planeta sa dubokim tresetištima. Močvarno tlo je pogodno za poljoprivredu, ali je teško za gradnju; može se nasuti, ali kamena je malo.\nVijugava brda imaju kamena i bolja su za gradnju, ali na njima nema poljoprivrede."
+
+msgctxt "technology-description.planet-discovery-fulgora"
+msgen "A dry wind-swept planet with lightning storms on plateaus, and oceans of oil that can be bridged by elevated rails.\nThere appear to be some ruins."
+msgru "Сухая, продуваемая ветрами планета с грозами на плоскогорьях и океанами нефти, через которые можно перебросить надземные рельсы.\nПохоже, что здесь есть какие-то руины."
+msgstr "Suva, vetrovita planeta sa olujama munja na visoravnima i okeanima nafte koji se mogu premostiti podignutom prugom.\nIzgleda da ima nekih ruševina."
+
+msgctxt "technology-description.planet-discovery-aquilo"
+msgen "A freezing wasteland with bottomless oceans of liquid ammonia that cannot be landfilled. Precarious icebergs are the closest thing to solid ground and can be extended with floating ice platform. Structures and belts will freeze if not heated by adjacent heat pipe or other hot structures, but must be placed on concrete to not melt the ice below."
+msgru "Замерзающая пустошь с бездонными океанами жидкого аммиака, которые невозможно засыпать. Шаткие айсберги - самое близкое к твёрдой земле, и их можно расширить с помощью плавучей ледяной платформы. Конструкции и конвейеры замерзают, если не обогреваются соседними тепловыми трубами или другими горячими конструкциями, и должны быть расположены на бетоне, чтобы не растопить лед под собой."
+msgstr "Ledena pustoš sa beskrajnim okeanima tečnog amonijaka koji se ne mogu nasipati. Nestabilni ledeni bregovi predstavljaju jedino čvrsto tlo, a mogu se proširiti pomoću plutajućih ledenih platformi. Konstrukcije i transportne trake će se zamrznuti ako se ne zagrevaju pomoću susednih toplotnih cevi ili drugih zagrejanih konstrukcija, ali moraju se postavljati na beton kako se led ispod njih ne bi otopio."
+
+msgctxt "technology-description.electric-weapons-damage"
+msgen "Increases the damage of electric beams."
+msgru "Увеличивает урон электрических разрядов."
+msgstr "Povećava štetu električnih zraka."
+
+msgctxt "technology-description.artillery-shell-damage"
+msgen "Increases the damage of artillery."
+msgru "Увеличивает урон артиллерии."
+msgstr "Povećava štetu artiljerije."
+
+msgctxt "technology-description.battery-mk3-equipment"
+msgen "Inserted into armor to store massive amounts of energy for later."
+msgru "Вставляется в броню для хранения больших объёмов энергии на будущее."
+msgstr "Ugrađuje se u oklop i skladišti ogromne količine energije za kasnije."
+
+msgctxt "technology-description.fusion-reactor-equipment"
+msgen "Inserted into armor to power other equipment."
+msgru "Вставляется в броню для питания другого оборудования."
+msgstr "Ugrađuje se u oklop i napaja ostalu opremu."
+
+msgctxt "technology-description.foundry"
+msgen "Allows more advanced smelting and other metallurgic advances."
+msgru "Позволяет производить более совершенную плавку и другие достижения металлургии."
+msgstr "Omogućava naprednije topljenje i druga metalurška dostignuća."
+
+msgctxt "technology-description.tungsten-carbide"
+msgen "Allows you to make tungsten carbide, a hard heat resistant ceramic. Easily accessible tungsten ore can be found in some surface rocks of Vulcanus."
+msgru "Позволяет изготавливать карбид вольфрама, твёрдую жаропрочную керамику. Легкодоступную вольфрамовую руду можно найти в некоторых камнях на поверхности Вулкана."
+msgstr "Omogućava izradu volfram-karbida, tvrde keramike otporne na toplotu. Lako dostupna ruda volframa nalazi se u nekim stenama na površini Vulcanusa."
+
+msgctxt "technology-description.tungsten-steel"
+msgen "Allows you to make tungsten-steel plate."
+msgru "Позволяет изготавливать вольфрамово-стальные плиты."
+msgstr "Omogućava izradu ploča od volframskog čelika."
+
+msgctxt "technology-description.turbo-transport-belt"
+msgen "Even faster transport belts."
+msgru "Ещё более быстрые конвейеры."
+msgstr "Još brže pokretne trake."
+
+msgctxt "technology-description.big-mining-drill"
+msgen "A larger more powerful mining drill with a wider mining area. Allows the mining of harder ores, such as the harder parts of tungsten deposits."
+msgru "Более крупный и мощный бур с расширенной областью добычи. Позволяет добывать более твёрдые руды, например, твёрдые части вольфрамовых месторождений."
+msgstr "Veća i moćnija bušilica sa većom površinom kopanja. Može da kopa tvrđe rude, kao što su tvrđi delovi nalazišta volframa."
+
+msgctxt "technology-description.metallurgic-science-pack"
+msgen "Allows study beyond the basics of metallurgy."
+msgru "Позволяет выйти за пределы базовой металлургии."
+msgstr "Omogućava proučavanje metalurgije iznad osnovnog nivoa."
+
+msgctxt "technology-description.railgun"
+msgen "An electrically powered cross between a cannon and a sniper rifle."
+msgru "Электрический кроссовер между пушкой и снайперской винтовкой."
+msgstr "Električni melez topa i snajperske puške."
+
+msgctxt "technology-description.railgun-shooting-speed"
+msgen "Improved cooling systems mean the railgun can shoot more often."
+msgru "Благодаря улучшенной системе охлаждения рельсотрон может стрелять чаще."
+msgstr "Unapređeno hlađenje omogućava elektromagnetnom topu da češće puca."
+
+msgctxt "technology-description.railgun-damage"
+msgen "Making railgun projectiles denser and sturdier results in more damage."
+msgru "Если сделать снаряды для рельсотрона более плотными и прочными, это приведёт к увеличению урона."
+msgstr "Gušći i čvršći projektili elektromagnetnog topa nanose više štete."
+
+msgctxt "technology-description.mech-armor"
+msgen "Be one with the machine."
+msgru "Будь одним целым с машиной."
+msgstr "Budi jedno sa mašinom."
+
+msgctxt "technology-description.agriculture"
+msgen "The basics of farming."
+msgru "Основы фермерства."
+msgstr "Osnove uzgoja."
+
+msgctxt "technology-description.tree-seeding"
+msgen "Collect tree seeds and plant them on grass or dirt."
+msgru "Соберите семена деревьев и посадите их на траву или в землю."
+msgstr "Sakupljaj seme drveća i sadi ga na travi ili zemlji."
+
+msgctxt "technology-description.captivity"
+msgen "A robot capsule shot from a [item=rocket-launcher] injects a dose of [item=bioflux] into the spawner, capturing it. With regular doses of [item=bioflux], the spawner will remain captured."
+msgru "Капсула с дронами, выпущенная из [item=rocket-launcher], впрыскивает [item=bioflux] в улей, захватывая его. Регулярно получая [item=bioflux], улей останется в плену."
+msgstr "Robotska kapsula ispaljena iz [item=rocket-launcher] ubrizgava dozu [item=bioflux] u gnezdo i tako ga zarobljava. Redovnim ubrizgavanjem doza [item=bioflux], gnezdo će ostati zarobljeno."
+
+msgctxt "technology-description.captive-biter-spawner"
+msgen "Hatch eggs into captive spawners and place them anywhere on Nauvis."
+msgru "Выращивайте яйца в захваченных ульях кусак и размещайте их в любом месте Наувиса."
+msgstr "Od jaja uzgajaj zarobljena gnezda i postavljaj ih bilo gde na Nauvisu."
+
+msgctxt "technology-description.biolab"
+msgen "There appears to be a way to cultivate eggs into something..."
+msgru "Оказывается, существует способ выращивания яиц во что-то..."
+msgstr "Izgleda da postoji način da se od jaja nešto uzgaji..."
+
+msgctxt "technology-description.agricultural-science-pack"
+msgen "More advanced farming applications."
+msgru "Более продвинутые варианты фермерства."
+msgstr "Naprednije primene poljoprivrede."
+
+msgctxt "technology-description.biter-egg-handling"
+msgen "Capturing a biter spawner and supplying it regular doses of [item=bioflux] allows biter eggs to be harvested, perhaps they could be made use of..."
+msgru "Захват улья кусак и регулярное снабжение его дозами [item=bioflux] позволяет собирать яйца кусак, которые, возможно, пригодятся..."
+msgstr "Zarobljeno gnezdo ugrizača koje redovno dobija [item=bioflux] daje jaja ugrizača, koja možda mogu biti korisna..."
+
+msgctxt "technology-description.overgrowth-soil"
+msgen "More robust soil which allows growing plants anywhere in their biome."
+msgru "Более надёжная почва, позволяющая выращивать растения в любой точке биома."
+msgstr "Otpornije zemljište na kome biljke mogu rasti bilo gde u svom biomu."
+
+msgctxt "technology-description.health"
+msgen "Healthy food, healthy body."
+msgru "Здоровая еда - здоровое тело."
+msgstr "Zdrava hrana, zdravo telo."
+
+msgctxt "technology-description.holmium-processing"
+msgen "Allows you to convert holmium ore to holmium plate."
+msgru "Позволяет переплавлять гольмиевую руду в гольмиевые плиты."
+msgstr "Omogućava preradu rude holmijuma u holmijumske ploče."
+
+msgctxt "technology-description.electromagnetic-plant"
+msgen "A crafting facility for more advanced use of magnets and electricity."
+msgru "Мастерская для более продвинутого использования магнитов и электричества."
+msgstr "Postrojenje za izradu uz napredniju primenu magneta i elektriciteta."
+
+msgctxt "technology-description.electromagnetic-science-pack"
+msgen "More advanced electromagnetic applications."
+msgru "Более продвинутые электромагнитные приложения."
+msgstr "Naprednije elektromagnetne primene."
+
+msgctxt "technology-description.rail-support-foundations"
+msgen "Allows building elevated rails also on the deep parts of the oil ocean on [planet=fulgora]."
+msgru "Позволяет строить надземные рельсы над глубокими частями нефтяного океана на [planet=fulgora]."
+msgstr "Omogućava gradnju podignute pruge i na dubokim delovima naftnog okeana na [planet=fulgora]."
+
+msgctxt "technology-description.tesla-weapons"
+msgen "Weapons that deal electrical damage and bounce between enemies."
+msgru "Оружие, наносящее электрический урон нескольким врагам цепью разрядов."
+msgstr "Oružje koje nanosi električnu štetu i preskače sa neprijatelja na neprijatelja."
+
+msgctxt "technology-description.heating-tower"
+msgen "Generates heat from chemical fuels with very high efficiency. Does not stop burning when at maximum temperature. Passes heat to connected heat pipes which can be used for steam power, or to prevent freezing."
+msgru "Генерирует тепло из химического топлива с очень высокой эффективностью. Не прекращает горение при достижении максимальной температуры. Передаёт тепло в подключённые тепловые трубы, которые можно использовать для получения пара или для предотвращения замерзания."
+msgstr "Veoma efikasno proizvodi toplotu sagorevanjem hemijskog goriva. Ne prestaje sa sagorevanjem ni kada dostigne maksimalnu temperaturu. Prenosi toplotu na povezane toplotne cevi, koje se mogu koristiti za proizvodnju parne energije ili sprečavanje smrzavanja."
+
+msgctxt "technology-description.laser-weapons-damage"
+msgen "Increases the damage of laser beams."
+msgru "Увеличивает урон лазерных лучей."
+msgstr "Povećava štetu laserskih zraka."
+
+msgctxt "technology-description.cryogenic-plant"
+msgen "A crafting facility that can handle the extreme low temperatures needed for cryogenics."
+msgru "Установка для производства, способная выдерживать экстремально низкие температуры, необходимые для криогенной техники."
+msgstr "Postrojenje za izradu koje podnosi izuzetno niske temperature potrebne za kriogeniku."
+
+msgctxt "technology-description.quantum-processor"
+msgen "A processor that exploits several quantum phenomena for various applications."
+msgru "Процессор, использующий несколько квантовых явлений для различных приложений."
+msgstr "Procesor koji koristi više kvantnih pojava za razne primene."
+
+msgctxt "technology-description.cryogenic-science-pack"
+msgen "More advanced cryogenic applications."
+msgru "Более продвинутые криогенные приложения."
+msgstr "Naprednije kriogene primene."
+
+msgctxt "technology-description.fusion-reactor"
+msgen "The dense plasma focus system allows us to create energy directly from the fusion reaction without the need to use steam engines."
+msgru "Система фокусировки плотной плазмы позволяет нам создавать энергию непосредственно из термоядерной реакции без необходимости использования паровых двигателей."
+msgstr "Sistem fokusiranja guste plazme omogućava dobijanje energije direktno iz fuzije, bez parnih motora."
+
+msgctxt "technology-description.research-productivity"
+msgen "Increases the amount of research progress per consumed science pack."
+msgru "Увеличивает количество прогресса исследования за потреблённый исследовательский пакет."
+msgstr "Povećava napredak istraživanja po utrošenom naučnom paketu."
+
+msgctxt "technology-description.asteroid-productivity"
+msgen "Increased yield from asteroid crushing."
+msgru "Увеличенная добыча при дроблении астероидов."
+msgstr "Veći prinos pri drobljenju asteroida."
+
+msgctxt "technology-description.asteroid-reprocessing"
+msgen "Reprocess the impurities in asteroids to get a more suitable balance of resources."
+msgru "Переработайте примеси в астероидах, чтобы получить более подходящий баланс ресурсов."
+msgstr "Ponovo prerađuj nečistoće u asteroidima za povoljniji odnos resursa."
+
+msgctxt "technology-description.advanced-asteroid-processing"
+msgen "Get a wider range of resources from asteroids."
+msgru "Получайте более широкий спектр ресурсов из астероидов."
+msgstr "Dobijaj širi spektar resursa iz asteroida."
+
+msgctxt "technology-description.lightning-collector"
+msgen "Collect lightning from a wide area and generate power more efficiently."
+msgru "Собирает молнии с большой площади и генерирует энергию более эффективно."
+msgstr "Sakupljaj munje sa velikog područja i proizvodi struju efikasnije."
+
+msgctxt "technology-description.yumako"
+msgen "The yumako tree yields tasty nutritious fruit. Plant the seeds on yumako soil (yellow on map)."
+msgru "Дерево юмако даёт вкусные питательные фрукты. Посадите семена в почву юмако (жёлтый цвет на карте)."
+msgstr "Jumako drvo daje ukusne i hranljive plodove. Seme sadi na jumako zemljištu (žuto na mapi)."
+
+msgctxt "technology-description.jellynut"
+msgen "The jellystem yields gelatinous jellynuts. Plant the seeds on jellynut soil (magenta on map)."
+msgru "Желейник даёт желеорехи. Посадите семена в желейную почву (пурпурный цвет на карте)."
+msgstr "Želestablo daje želatinaste želeorahe. Seme sadi na zemljištu za želeorah (purpurno na mapi)."
+
+msgctxt "technology-description.rocket-turret"
+msgen "A long range turret that fires rockets."
+msgru "Дальнобойная турель, стреляющая ракетами."
+msgstr "Kupola velikog dometa koja ispaljuje rakete."
+
+msgctxt "technology-description.carbon-fiber"
+msgen "Some plants naturally grow carbon nanotubes, which can be spun into fiber, and woven into extremely strong cloth."
+msgru "Некоторые растения естественным образом выращивают углеродные нанотрубки, которые можно скручивать в волокна и ткать из них чрезвычайно прочные ткани."
+msgstr "Neke biljke prirodno stvaraju ugljenične nanocevi koje se mogu upresti u vlakna i istkati u izuzetno čvrstu tkaninu."
+
+msgctxt "technology-description.calcite-processing"
+msgen "Use calcite to get steam, water, and heavy oil."
+msgru "Используйте кальцит для получения пара, воды и мазута."
+msgstr "Koristi kalcit za dobijanje pare, vode i teškog ulja."
+
+msgctxt "technology-description.lithium-processing"
+msgen "Lithium is the least dense solid element, highly flammable, and difficult to store."
+msgru "Литий - наименее плотный твёрдый элемент, легко воспламеняющийся и сложный для хранения."
+msgstr "Litijum je najređi čvrsti element, veoma zapaljiv i težak za skladištenje."
+
+msgctxt "technology-description.promethium-science-pack"
+msgen "Used to increase research productivity, which makes it easier to research other upgrades that make future expeditions to the shattered planet easier."
+msgru "Используется для повышения продуктивности исследований, что облегчает исследование других улучшений, позволяющих сделать легче будущие экспедиции на разрушенную планету."
+msgstr "Služi za povećanje produktivnosti istraživanja, što olakšava unapređenja za buduće pohode ka razbijenoj planeti."
+
+msgctxt "technology-description.foundation"
+msgen "Engineered structural foundation with heat shielding and deep screw piles. Can be placed on lava, oil ocean, and most water."
+msgru "Спроектированный структурный фундамент с теплозащитой и глубокими винтовыми сваями. Может быть установлен на лаве, нефтяном океане и большинстве водных объектов."
+msgstr "Projektovani noseći temelj sa toplotnom zaštitom i dubokim zavrtanjskim šipovima. Može se postaviti na lavu, naftni okean i većinu voda."
+
+msgctxt "technology-description.stellar-discovery-solar-system-edge"
+msgen "The end! Or rather, a new beginning. Building a space platform capable of surviving this far beyond the relative safety of the crash landing site proves your capability to travel anywhere else in the great depths of interstellar space beyond. For a space platform to survive this trip, it would need to be particularly self-sufficient and have the tools needed to turn the large, dangerous asteroids along the way into usable resources."
+msgru "Конец! Или, скорее, новое начало. Создание космической платформы, способной выжить так далеко за пределами относительной безопасности места аварийной посадки, доказывает вашу способность путешествовать в любом месте огромных глубин межзвёздного пространства. Чтобы космическая платформа выдержала такое путешествие, она должна быть самодостаточной и обладать инструментами, необходимыми для превращения крупных и опасных астероидов, встречающихся на пути, в полезные ресурсы."
+msgstr "Kraj! Ili bolje, novi početak. Izgradnja svemirske platforme sposobne da preživi ovako daleko od relativne sigurnosti mesta pada dokazuje da možeš otputovati bilo gde u velikim dubinama međuzvezdanog prostora. Da bi preživela ovaj put, platforma mora biti naročito samodovoljna i imati alate kojima velike, opasne asteroide usput pretvara u upotrebljive resurse."
+
+msgctxt "technology-description.landing-pad-unloading-bay"
+msgen "Inserters can remove items from the unloading bay if it is attached to a cargo landing pad."
+msgru "Манипуляторы могут выгружать предметы из разгрузочного отсека, если он присоединён к грузовой посадочной площадке."
+msgstr "Umetači mogu da vade predmete iz istovarnog odeljka ako je priključen na teretno sletalište."
+
+msgctxt "technology-description.biochamber"
+msgen "A crafting facility for biological processes."
+msgru "Установка для работы с биологическими процессами."
+msgstr "Postrojenje za biološke procese."
+
+msgctxt "technology-description.toolbelt-equipment"
+msgen "Inserted into armor to expand your inventory."
+msgru "Вставляется в броню для расширения инвентаря."
+msgstr "Ugrađuje se u oklop i proširuje inventar."
+
+msgctxt "technology-description.fish-breeding"
+msgen "Turn fish into more fish."
+msgru "Сделайте из рыбы больше рыбы."
+msgstr "Pretvori ribu u još ribe."
+
+msgctxt "technology-description.processing-unit-productivity"
+msgen "Increases productivity for the processing unit recipe."
+msgru "Увеличивает продуктивность рецепта процессоров."
+msgstr "Povećava produktivnost recepta za procesne jedinice."
+
+msgctxt "technology-description.steel-plate-productivity"
+msgen "Increases productivity for steel plate and casting steel."
+msgru "Увеличивает продуктивность плавки и литья стали."
+msgstr "Povećava produktivnost izrade i livenja čeličnih ploča."
+
+msgctxt "technology-description.low-density-structure-productivity"
+msgen "Increases productivity for low density structure recipes."
+msgru "Увеличивает продуктивность рецептов конструкции малой плотности."
+msgstr "Povećava produktivnost recepata za strukture male gustine."
+
+msgctxt "technology-description.plastic-bar-productivity"
+msgen "Increases productivity for plastic bar recipes."
+msgru "Увеличивает продуктивность рецептов пластмассового бруска."
+msgstr "Povećava produktivnost recepata za tehničku plastiku."
+
+msgctxt "technology-description.rocket-fuel-productivity"
+msgen "Increases productivity for rocket fuel recipes."
+msgru "Увеличивает продуктивность рецептов ракетного топлива."
+msgstr "Povećava produktivnost recepata za raketno gorivo."
+
+msgctxt "technology-description.rocket-part-productivity"
+msgen "Increases productivity for rocket part crafting."
+msgru "Увеличивает продуктивность создания деталей ракеты."
+msgstr "Povećava produktivnost izrade raketnih delova."
+
+msgctxt "technology-description.scrap-recycling-productivity"
+msgen "Increased yield from scrap recycling."
+msgru "Увеличивает выход при переработке металлолома."
+msgstr "Veći prinos pri reciklaži otpada."
+
+msgctxt "tile-name.lowland-olive-blubber"
+msgen "Olive blubber lichen"
+msgru "Оливковый жирный лишайник"
+msgstr "Maslinasti slaninasti lišaj"
+
+msgctxt "tile-name.lowland-olive-blubber-2"
+msgen "Olive blubber"
+msgru "Оливковый жир"
+msgstr "Maslinasto salo"
+
+msgctxt "tile-name.lowland-olive-blubber-3"
+msgen "Olive blubber bright"
+msgru "Светлый оливковый жир"
+msgstr "Svetlo maslinasto salo"
+
+msgctxt "tile-name.lowland-brown-blubber"
+msgen "Brown blubber"
+msgru "Коричневый жир"
+msgstr "Braon salo"
+
+msgctxt "tile-name.lowland-pale-green"
+msgen "Sickly blubber"
+msgru "Бледный жир"
+msgstr "Bolešljivo salo"
+
+msgctxt "tile-name.lowland-cream-cauliflower"
+msgen "Cauliflower lichen"
+msgru "Лишайник \"цветная капуста\""
+msgstr "Karfiolasti lišaj"
+
+msgctxt "tile-name.lowland-cream-cauliflower-2"
+msgen "Cauliflower mold"
+msgru "Цветная капуста"
+msgstr "Karfiolasta plesan"
+
+msgctxt "tile-name.lowland-cream-red"
+msgen "Cauliflower red mold"
+msgru "Красная цветная капуста"
+msgstr "Crvena karfiolasta plesan"
+
+msgctxt "tile-name.lowland-dead-skin"
+msgen "Deadskin mold"
+msgru "Мёртвая плесень"
+msgstr "Mrtvokožna plesan"
+
+msgctxt "tile-name.lowland-dead-skin-2"
+msgen "Deadskin mold bright"
+msgru "Светлая мёртвая плесень"
+msgstr "Svetla mrtvokožna plesan"
+
+msgctxt "tile-name.lowland-red-vein"
+msgen "Sanguine lichen"
+msgru "Красно-коричневый лишайник"
+msgstr "Krvavi lišaj"
+
+msgctxt "tile-name.lowland-red-vein-2"
+msgen "Red vein bulges"
+msgru "Выпуклые красные прожилки"
+msgstr "Crvene ispupčene žile"
+
+msgctxt "tile-name.lowland-red-vein-3"
+msgen "Red vein dull"
+msgru "Тусклые красные прожилки"
+msgstr "Tamne crvene žile"
+
+msgctxt "tile-name.lowland-red-vein-4"
+msgen "Red vein bright"
+msgru "Яркие красные прожилки"
+msgstr "Jarke crvene žile"
+
+msgctxt "tile-name.lowland-red-vein-dead"
+msgen "Red vein dead"
+msgru "Мёртвые красные прожилки"
+msgstr "Mrtve crvene žile"
+
+msgctxt "tile-name.lowland-red-infection"
+msgen "Red infection"
+msgru "Красная инфекция"
+msgstr "Crvena zaraza"
+
+msgctxt "tile-name.midland-cracked-lichen"
+msgen "Cracked lichen"
+msgru "Растрескавшийся лишайник"
+msgstr "Ispucali lišaj"
+
+msgctxt "tile-name.midland-cracked-lichen-dull"
+msgen "Cracked lichen dull"
+msgru "Тусклый растрескавшийся лишайник"
+msgstr "Bledunjavi ispucali lišaj"
+
+msgctxt "tile-name.midland-cracked-lichen-dark"
+msgen "Cracked lichen dark"
+msgru "Тёмный растрескавшийся лишайник"
+msgstr "Tamni ispucali lišaj"
+
+msgctxt "tile-name.midland-turquoise-bark"
+msgen "Turquoise bark lichen"
+msgru "Лишайник с бирюзовой корой"
+msgstr "Tirkizni korasti lišaj"
+
+msgctxt "tile-name.midland-turquoise-bark-2"
+msgen "Turquoise bark"
+msgru "Бирюзовая кора"
+msgstr "Tirkizna kora"
+
+msgctxt "tile-name.midland-yellow-crust"
+msgen "Orange crust lichen"
+msgru "Лишайник с оранжевой коркой"
+msgstr "Narandžasti korasti lišaj"
+
+msgctxt "tile-name.midland-yellow-crust-2"
+msgen "Red crust lichen"
+msgru "Лишайник с красной коркой"
+msgstr "Crveni korasti lišaj"
+
+msgctxt "tile-name.midland-yellow-crust-3"
+msgen "Beige crust lichen"
+msgru "Лишайник с бежевой коркой"
+msgstr "Bež korasti lišaj"
+
+msgctxt "tile-name.midland-yellow-crust-4"
+msgen "Yellow crust lichen"
+msgru "Лишайник с жёлтой коркой"
+msgstr "Žuti korasti lišaj"
+
+msgctxt "tile-name.highland-dark-rock"
+msgen "Dark dry lichen"
+msgru "Тёмный сухой лишайник"
+msgstr "Tamni suvi lišaj"
+
+msgctxt "tile-name.highland-dark-rock-2"
+msgen "Highland rock"
+msgru "Высокогорный камень"
+msgstr "Visijski kamen"
+
+msgctxt "tile-name.highland-yellow-rock"
+msgen "Highland yellow rock"
+msgru "Жёлтый высокогорный камень"
+msgstr "Žuti visijski kamen"
+
+msgctxt "tile-name.pit-rock"
+msgen "Pit rock"
+msgru "Карьерный камень"
+msgstr "Jamski kamen"
+
+msgctxt "tile-name.empty-space"
+msgen "Empty space"
+msgru "Пустой космос"
+msgstr "Prazan svemir"
+
+msgctxt "tile-name.space-platform-foundation"
+msgen "Space platform foundation"
+msgru "Фундамент космической платформы"
+msgstr "Temelj svemirske platforme"
+
+msgctxt "tile-name.snow-flat"
+msgen "Snow flat"
+msgru "Ровный снег"
+msgstr "Ravan sneg"
+
+msgctxt "tile-name.snow-crests"
+msgen "Snow crests"
+msgru "Снежные гребни"
+msgstr "Snežni grebeni"
+
+msgctxt "tile-name.snow-lumpy"
+msgen "Snow lumpy"
+msgru "Снежные комья"
+msgstr "Grudvasti sneg"
+
+msgctxt "tile-name.snow-patchy"
+msgen "Snow patchy"
+msgru "Пятна снега"
+msgstr "Sneg u krpama"
+
+msgctxt "tile-name.dust-flat"
+msgen "Dust flat"
+msgru "Ровная пыль"
+msgstr "Ravna prašina"
+
+msgctxt "tile-name.dust-crests"
+msgen "Dust crests"
+msgru "Пыльные гребни"
+msgstr "Grebeni prašine"
+
+msgctxt "tile-name.dust-lumpy"
+msgen "Dust lumpy"
+msgru "Комья пыли"
+msgstr "Grudvasta prašina"
+
+msgctxt "tile-name.dust-patchy"
+msgen "Dust patchy"
+msgru "Пятна пыли"
+msgstr "Prašina u krpama"
+
+msgctxt "tile-name.brash-ice"
+msgen "Brash ice"
+msgru "Ледяная каша"
+msgstr "Ledena kaša"
+
+msgctxt "tile-name.ice-rough"
+msgen "Rough ice"
+msgru "Грубый лёд"
+msgstr "Hrapav led"
+
+msgctxt "tile-name.ice-smooth"
+msgen "Smooth ice"
+msgru "Гладкий лёд"
+msgstr "Gladak led"
+
+msgctxt "tile-name.ice-platform"
+msgen "Ice platform"
+msgru "Ледяная платформа"
+msgstr "Ledena platforma"
+
+msgctxt "tile-name.frozen-stone-path"
+msgen "Frozen stone path"
+msgru "Замороженный каменный путь"
+msgstr "Zaleđena kamena staza"
+
+msgctxt "tile-name.frozen-concrete"
+msgen "Frozen concrete"
+msgru "Замёрзший бетон"
+msgstr "Zaleđeni beton"
+
+msgctxt "tile-name.frozen-foundation"
+msgen "Frozen foundation"
+msgru "Замороженный фундамент"
+msgstr "Zaleđeni temelj"
+
+msgctxt "tile-name.frozen-hazard-concrete-left"
+msgen "Frozen hazard concrete left"
+msgru "Замерзший слева бетон с разметкой опасности"
+msgstr "Zaleđeni levi beton sa crtama"
+
+msgctxt "tile-name.frozen-hazard-concrete-right"
+msgen "Frozen hazard concrete right"
+msgru "Замерзший справа бетон с разметкой опасности"
+msgstr "Zaleđeni desni beton sa crtama"
+
+msgctxt "tile-name.frozen-refined-concrete"
+msgen "Frozen refined concrete"
+msgru "Замерзший железобетон"
+msgstr "Zaleđeni armirani beton"
+
+msgctxt "tile-name.frozen-refined-hazard-concrete-left"
+msgen "Frozen refined hazard concrete left"
+msgru "Замерзший слева железобетон с разметкой опасности"
+msgstr "Zaleđeni levi armirani beton sa crtama"
+
+msgctxt "tile-name.frozen-refined-hazard-concrete-right"
+msgen "Frozen refined hazard concrete right"
+msgru "Замерзший справа железобетон с разметкой опасности"
+msgstr "Zaleđeni desni armirani beton sa crtama"
+
+msgctxt "tile-name.oil-ocean-shallow"
+msgen "Oil ocean"
+msgru "Нефтяной океан"
+msgstr "Naftni okean"
+
+msgctxt "tile-name.oil-ocean-shallow-2"
+msgen "Oil ocean 2"
+msgru "Нефтяной океан 2"
+msgstr "Naftni okean 2"
+
+msgctxt "tile-name.oil-ocean-deep"
+msgen "Deep oil ocean"
+msgru "Глубокий нефтяной океан"
+msgstr "Duboki naftni okean"
+
+msgctxt "tile-name.oil-ocean-deep-2"
+msgen "Deep oil ocean 2"
+msgru "Глубокий нефтяной океан 2"
+msgstr "Duboki naftni okean 2"
+
+msgctxt "tile-name.wetland-yumako"
+msgen "Yumako wetland"
+msgru "Болото юмако"
+msgstr "Jumako močvara"
+
+msgctxt "tile-name.wetland-jellynut"
+msgen "Jellynut wetland"
+msgru "Болото желеореха"
+msgstr "Močvara želeoraha"
+
+msgctxt "tile-name.ammoniacal-ocean"
+msgen "Ammoniacal ocean"
+msgru "Аммиачный океан"
+msgstr "Amonijačni okean"
+
+msgctxt "tile-name.ammoniacal-ocean-2"
+msgen "Ammoniacal ocean 2"
+msgru "Аммиачный океан 2"
+msgstr "Amonijačni okean 2"
+
+msgctxt "tile-name.natural-yumako-soil"
+msgen "Natural yumako soil"
+msgru "Природная почва юмако"
+msgstr "Prirodno jumako zemljište"
+
+msgctxt "tile-name.natural-jellynut-soil"
+msgen "Natural jellynut soil"
+msgru "Природная почва желеореха"
+msgstr "Prirodno zemljište za želeorah"
+
+msgctxt "tile-name.artificial-yumako-soil"
+msgen "Artificial yumako soil"
+msgru "Искусственная почва юмако"
+msgstr "Veštačko jumako zemljište"
+
+msgctxt "tile-name.artificial-jellynut-soil"
+msgen "Artificial jellynut soil"
+msgru "Искусственная почва желеореха"
+msgstr "Veštačko zemljište za želeorah"
+
+msgctxt "tile-name.overgrowth-yumako-soil"
+msgen "Overgrowth yumako soil"
+msgru "Проросшая почва юмако"
+msgstr "Obraslo jumako zemljište"
+
+msgctxt "tile-name.overgrowth-jellynut-soil"
+msgen "Overgrowth jellynut soil"
+msgru "Проросшая почва желеореха"
+msgstr "Obraslo zemljište za želeorah"
+
+msgctxt "tile-name.wetland-light-green-slime"
+msgen "Light green marsh"
+msgru "Светло-зелёное болото"
+msgstr "Svetlozelena močvara"
+
+msgctxt "tile-name.wetland-green-slime"
+msgen "Green marsh"
+msgru "Зелёное болото"
+msgstr "Zelena močvara"
+
+msgctxt "tile-name.wetland-light-dead-skin"
+msgen "Light deadskin marsh"
+msgru "Бледное болото"
+msgstr "Svetla mrtvokožna močvara"
+
+msgctxt "tile-name.wetland-dead-skin"
+msgen "Deadskin marsh"
+msgru "Мёртвое болото"
+msgstr "Mrtvokožna močvara"
+
+msgctxt "tile-name.wetland-pink-tentacle"
+msgen "Pink marsh"
+msgru "Розовое болото"
+msgstr "Ružičasta močvara"
+
+msgctxt "tile-name.wetland-red-tentacle"
+msgen "Red coral marsh"
+msgru "Красное коралловое болото"
+msgstr "Crvena koralna močvara"
+
+msgctxt "tile-name.wetland-blue-slime"
+msgen "Blue marsh"
+msgru "Синее болото"
+msgstr "Plava močvara"
+
+msgctxt "tile-name.gleba-deep-lake"
+msgen "Deep lake"
+msgru "Глубокое озеро"
+msgstr "Duboko jezero"
+
+msgctxt "tile-name.lava-hot"
+msgen "Hot lava"
+msgru "Горячая лава"
+msgstr "Vrela lava"
+
+msgctxt "tile-name.lava"
+msgen "Lava"
+msgru "Лава"
+msgstr "Lava"
+
+msgctxt "tile-name.volcanic-cracks-hot"
+msgen "Volcanic cracks hot"
+msgru "Горячие вулканические трещины"
+msgstr "Vrele vulkanske pukotine"
+
+msgctxt "tile-name.volcanic-cracks-warm"
+msgen "Volcanic cracks warm"
+msgru "Тёплые вулканические трещины"
+msgstr "Tople vulkanske pukotine"
+
+msgctxt "tile-name.volcanic-cracks"
+msgen "Volcanic cracks"
+msgru "Вулканические трещины"
+msgstr "Vulkanske pukotine"
+
+msgctxt "tile-name.volcanic-smooth-stone"
+msgen "Volcanic smooth stone"
+msgru "Гладкий вулканческий камень"
+msgstr "Glatki vulkanski kamen"
+
+msgctxt "tile-name.volcanic-smooth-stone-warm"
+msgen "Volcanic smooth stone warm"
+msgru "Тёплый гладкий вулканический камень"
+msgstr "Topli glatki vulkanski kamen"
+
+msgctxt "tile-name.volcanic-folds-warm"
+msgen "Volcanic folds warm"
+msgru "Тёплые вулканические складки"
+msgstr "Topli vulkanski nabori"
+
+msgctxt "tile-name.volcanic-folds"
+msgen "Volcanic folds"
+msgru "Вулканические складки"
+msgstr "Vulkanski nabori"
+
+msgctxt "tile-name.volcanic-folds-flat"
+msgen "Volcanic folds flat"
+msgru "Плоские вулканические складки"
+msgstr "Ravni vulkanski nabori"
+
+msgctxt "tile-name.volcanic-jagged-ground"
+msgen "Volcanic jagged ground"
+msgru "Вулканические зазубрины"
+msgstr "Nazubljeno vulkansko tlo"
+
+msgctxt "tile-name.volcanic-pumice-stones"
+msgen "Volcanic pumice stones"
+msgru "Вулканическая пемза"
+msgstr "Vulkanska plovućka"
+
+msgctxt "tile-name.volcanic-soil-dark"
+msgen "Volcanic soil dark"
+msgru "Тёмная вулканическая почва"
+msgstr "Tamno vulkansko zemljište"
+
+msgctxt "tile-name.volcanic-soil-light"
+msgen "Volcanic soil light"
+msgru "Светлая вулканическая почва"
+msgstr "Svetlo vulkansko zemljište"
+
+msgctxt "tile-name.volcanic-ash-dark"
+msgen "Volcanic ash dark"
+msgru "Тёмный вулканический пепел"
+msgstr "Tamni vulkanski pepeo"
+
+msgctxt "tile-name.volcanic-ash-light"
+msgen "Volcanic ash light"
+msgru "Светлый вулканический пепел"
+msgstr "Svetli vulkanski pepeo"
+
+msgctxt "tile-name.volcanic-ash-flats"
+msgen "Volcanic ash flat"
+msgru "Плоский вулканический пепел"
+msgstr "Ravni vulkanski pepeo"
+
+msgctxt "tile-name.volcanic-ash-soil"
+msgen "Volcanic ash soil"
+msgru "Почва из вулканического пепла"
+msgstr "Zemljište od vulkanskog pepela"
+
+msgctxt "tile-name.volcanic-ash-cracks"
+msgen "Volcanic ash cracks"
+msgru "Трещины в вулканическом пепле"
+msgstr "Pukotine u vulkanskom pepelu"
+
+msgctxt "tile-name.fulgoran-rock"
+msgen "Fulgoran rock"
+msgru "Фульгорианский камень"
+msgstr "Fulgorski kamen"
+
+msgctxt "tile-name.fulgoran-dust"
+msgen "Fulgoran dust"
+msgru "Фульгорианская пыль"
+msgstr "Fulgorska prašina"
+
+msgctxt "tile-name.fulgoran-sand"
+msgen "Fulgoran sand"
+msgru "Фульгорианский песок"
+msgstr "Fulgorski pesak"
+
+msgctxt "tile-name.fulgoran-dunes"
+msgen "Fulgoran dunes"
+msgru "Фульгорианские дюны"
+msgstr "Fulgorske dine"
+
+msgctxt "tile-name.fulgoran-paving"
+msgen "Fulgoran paving"
+msgru "Фульгорианская мостовая"
+msgstr "Fulgorski pločnik"
+
+msgctxt "tile-name.fulgoran-walls"
+msgen "Fulgoran walls"
+msgru "Фульгорианские стены"
+msgstr "Fulgorski zidovi"
+
+msgctxt "tile-name.fulgoran-conduit"
+msgen "Fulgoran conduit"
+msgru "Фульгорианский канал"
+msgstr "Fulgorski kanal"
+
+msgctxt "tile-name.fulgoran-machinery"
+msgen "Fulgoran machinery"
+msgru "Фульгорианское оборудование"
+msgstr "Fulgorska mašinerija"
+
+msgctxt "tile-name.foundation"
+msgen "Foundation"
+msgru "Фундамент"
+msgstr "Temelj"
+
+msgctxt "ammo-category-name.railgun"
+msgen "Railgun"
+msgru "Рельсотрон"
+msgstr "Elektromagnetni top"
+
+msgctxt "ammo-category-name.tesla"
+msgen "Tesla"
+msgru "Тесла"
+msgstr "Tesla"
+
+msgctxt "ammo-category-name.seismic"
+msgen "Seismic"
+msgru "Сейсмическое"
+msgstr "Seizmičko"
+
+msgctxt "airborne-pollutant-name.spores"
+msgen "Spores"
+msgru "Споры"
+msgstr "Spore"
+
+msgctxt "airborne-pollutant-name-with-amount.spores"
+msgen "__1__ __plural_for_parameter__1__{1=spore|rest=spores}__"
+msgru "__1__ __plural_for_parameter__1__{ends in 11,ends in 12,ends in 13,ends in 14=спор|ends in 1=спора|ends in 2,ends in 3,ends in 4=споры|rest=спор}__"
+msgstr "__1__ __plural_for_parameter__1__{ends in 11,ends in 12,ends in 13,ends in 14=spora|ends in 1=spora|ends in 2,ends in 3,ends in 4=spore|rest=spora}__"
+
+msgctxt "achievement-name.second-star-to-the-right-and-straight-on-till-morning"
+msgen "Second star to the right and straight on till morning"
+msgru "У второй звезды направо и прямо до утра"
+msgstr "Druga zvezda desno, pa pravo do jutra"
+
+msgctxt "achievement-name.rush-to-space"
+msgen "Rush to space"
+msgru "Космическая гонка"
+msgstr "Juriš u svemir"
+
+msgctxt "achievement-name.todays-fish-is-trout-a-la-creme"
+msgen "Today's fish is trout a la creme"
+msgru "Рыба дня - форель а-ля крем"
+msgstr "Današnja riba je pastrmka a la krem"
+
+msgctxt "achievement-name.work-around-the-clock"
+msgen "Work around the clock"
+msgru "Круглосуточная работа"
+msgstr "Rad bez prestanka"
+
+msgctxt "achievement-name.express-delivery"
+msgen "Express delivery"
+msgru "Экспресс-доставка"
+msgstr "Ekspresna dostava"
+
+msgctxt "achievement-name.reach-for-the-stars"
+msgen "Reach for the stars"
+msgru "Дотянуться до звёзд"
+msgstr "Posegni za zvezdama"
+
+msgctxt "achievement-name.visit-fulgora"
+msgen "Visit Fulgora"
+msgru "Посетить Фульгору"
+msgstr "Poseta Fulgori"
+
+msgctxt "achievement-name.visit-vulcanus"
+msgen "Visit Vulcanus"
+msgru "Посетить Вулкан"
+msgstr "Poseta Vulcanusu"
+
+msgctxt "achievement-name.visit-gleba"
+msgen "Visit Gleba"
+msgru "Посетить Глебу"
+msgstr "Poseta Glebi"
+
+msgctxt "achievement-name.visit-aquilo"
+msgen "Visit Aquilo"
+msgru "Посетить Аквило"
+msgstr "Poseta planeti Aquilo"
+
+msgctxt "achievement-name.research-with-metallurgics"
+msgen "Research with metallurgics"
+msgru "Исследование с металлургией"
+msgstr "Istraživanje metalurgijom"
+
+msgctxt "achievement-name.research-with-agriculture"
+msgen "Research with agriculture"
+msgru "Исследование с сельским хозяйством"
+msgstr "Istraživanje poljoprivredom"
+
+msgctxt "achievement-name.research-with-electromagnetics"
+msgen "Research with electromagnetics"
+msgru "Исследование с электромагнетизмом"
+msgstr "Istraživanje elektromagnetikom"
+
+msgctxt "achievement-name.research-with-cryogenics"
+msgen "Research with cryogenics"
+msgru "Исследование с криогеникой"
+msgstr "Istraživanje kriogenikom"
+
+msgctxt "achievement-name.research-with-promethium"
+msgen "Research with promethium"
+msgru "Исследование с прометием"
+msgstr "Istraživanje prometijumom"
+
+msgctxt "achievement-name.crafting-with-quality"
+msgen "Crafting with quality"
+msgru "Качественное производство"
+msgstr "Izrada sa kvalitetom"
+
+msgctxt "achievement-name.if-it-bleeds"
+msgen "If it bleeds, we can kill it"
+msgru "Если оно кровоточит, мы можем это убить"
+msgstr "Ako krvari, možemo ga ubiti"
+
+msgctxt "achievement-name.we-need-bigger-guns"
+msgen "We need bigger guns"
+msgru "Нам нужны пушки побольше"
+msgstr "Trebaju nam veći topovi"
+
+msgctxt "achievement-name.size-doesnt-matter"
+msgen "Size doesn't matter"
+msgru "Размер не имеет значения"
+msgstr "Veličina nije bitna"
+
+msgctxt "achievement-name.make-it-better"
+msgen "Make it better"
+msgru "Сделать лучше"
+msgstr "Učini to boljim"
+
+msgctxt "achievement-name.look-at-my-shiny-rare-armor"
+msgen "Look at my shiny rare armor"
+msgru "Посмотрите на мои сверкающие доспехи"
+msgstr "Pogledaj moj sjajni retki oklop"
+
+msgctxt "achievement-name.my-modules-are-legendary"
+msgen "My modules are legendary"
+msgru "Мои модули легендарны"
+msgstr "Moji moduli su legendarni"
+
+msgctxt "achievement-name.no-room-for-more"
+msgen "No room for more"
+msgru "Больше нет места"
+msgstr "Nema više mesta"
+
+msgctxt "achievement-name.fusion-power"
+msgen "Fusion power"
+msgru "Термоядерная энергия"
+msgstr "Fuziona energija"
+
+msgctxt "achievement-name.shattered-planet-1"
+msgen "Going to shattered planet 1"
+msgru "Отправиться на разрушенную планету 1"
+msgstr "Ka razbijenoj planeti 1"
+
+msgctxt "achievement-name.shattered-planet-2"
+msgen "Going to shattered planet 2"
+msgru "Отправиться на разрушенную планету 2"
+msgstr "Ka razbijenoj planeti 2"
+
+msgctxt "achievement-name.shattered-planet-3"
+msgen "Going to shattered planet 3"
+msgru "Отправиться на разрушенную планету 3"
+msgstr "Ka razbijenoj planeti 3"
+
+msgctxt "achievement-name.it-stinks-and-they-do-like-it"
+msgen "It stinks and they do like it"
+msgru "Это воняет, и им это нравится"
+msgstr "Smrdi, i to im se sviđa"
+
+msgctxt "achievement-name.get-off-my-lawn"
+msgen "Get off my lawn"
+msgru "Убирайся с моей поляны"
+msgstr "Marš sa mog travnjaka"
+
+msgctxt "achievement-description.second-star-to-the-right-and-straight-on-till-morning"
+msgen "Finish the game."
+msgru "Завершите игру."
+msgstr "Završi igru."
+
+msgctxt "achievement-description.rush-to-space"
+msgen "Research a technology using another planet's science pack before unlocking production or utility science packs."
+msgru "Исследуйте технологию с помощью исследовательского пакета с другой планеты, прежде чем разблокировать производственный или вспомогательный исследовательские пакеты."
+msgstr "Istraži tehnologiju naučnim paketom sa druge planete pre nego što otključaš proizvodne ili uslužne naučne pakete."
+
+msgctxt "achievement-description.todays-fish-is-trout-a-la-creme"
+msgen "Eat a legendary fish."
+msgru "Съешьте легендарную рыбу."
+msgstr "Pojedi legendarnu ribu."
+
+msgctxt "achievement-description.work-around-the-clock"
+msgen "Finish the game within 100 hours."
+msgru "Закончите игру за 100 часов."
+msgstr "Završi igru u roku od 100 sati."
+
+msgctxt "achievement-description.express-delivery"
+msgen "Finish the game within 40 hours."
+msgru "Закончите игру за 40 часов."
+msgstr "Završi igru u roku od 40 sati."
+
+msgctxt "achievement-description.reach-for-the-stars"
+msgen "Create a space platform."
+msgru "Создайте космическую платформу."
+msgstr "Napravi svemirsku platformu."
+
+msgctxt "achievement-description.visit-fulgora"
+msgen "Travel to planet Fulgora."
+msgru "Отправьтесь на планету Фульгора."
+msgstr "Otputuj na planetu Fulgora."
+
+msgctxt "achievement-description.visit-vulcanus"
+msgen "Travel to planet Vulcanus."
+msgru "Отправьтесь на планету Вулкан."
+msgstr "Otputuj na planetu Vulcanus."
+
+msgctxt "achievement-description.visit-gleba"
+msgen "Travel to planet Gleba."
+msgru "Отправьтесь на планету Глеба."
+msgstr "Otputuj na planetu Gleba."
+
+msgctxt "achievement-description.visit-aquilo"
+msgen "Travel to planet Aquilo."
+msgru "Отправьтесь на планету Аквило."
+msgstr "Otputuj na planetu Aquilo."
+
+msgctxt "achievement-description.research-with-metallurgics"
+msgen "Research a technology using metallurgic science packs."
+msgru "Исследуйте технологию, используя металлургические исследовательские пакеты."
+msgstr "Istraži tehnologiju pomoću metalurških naučnih paketa."
+
+msgctxt "achievement-description.research-with-agriculture"
+msgen "Research a technology using agricultural science packs."
+msgru "Исследуйте технологию, используя сельскохозяйственные исследовательские пакеты."
+msgstr "Istraži tehnologiju pomoću poljoprivrednih naučnih paketa."
+
+msgctxt "achievement-description.research-with-electromagnetics"
+msgen "Research a technology using electromagnetic science packs."
+msgru "Исследуйте технологию, используя электромагнитные исследовательские пакеты."
+msgstr "Istraži tehnologiju pomoću elektromagnetnih naučnih paketa."
+
+msgctxt "achievement-description.research-with-cryogenics"
+msgen "Research a technology using cryogenic science packs."
+msgru "Исследуйте технологию, используя криогенные исследовательские пакеты."
+msgstr "Istraži tehnologiju pomoću kriogenih naučnih paketa."
+
+msgctxt "achievement-description.research-with-promethium"
+msgen "Research a technology using promethium science packs."
+msgru "Исследуйте технологию, используя прометиевые исследовательские пакеты."
+msgstr "Istraži tehnologiju pomoću prometijumskih naučnih paketa."
+
+msgctxt "achievement-description.crafting-with-quality"
+msgen "Craft a quality module 3."
+msgru "Создайте модуль качества 3."
+msgstr "Napravi modul za kvalitet 3."
+
+msgctxt "achievement-description.if-it-bleeds"
+msgen "Kill a small demolisher."
+msgru "Убейте малого разрушителя."
+msgstr "Ubij malog uništavača."
+
+msgctxt "achievement-description.we-need-bigger-guns"
+msgen "Kill a medium demolisher."
+msgru "Убейте среднего разрушителя."
+msgstr "Ubij srednjeg uništavača."
+
+msgctxt "achievement-description.size-doesnt-matter"
+msgen "Kill a big demolisher."
+msgru "Убейте большого разрушителя."
+msgstr "Ubij velikog uništavača."
+
+msgctxt "achievement-description.make-it-better"
+msgen "Manually insert a quality module into a module slot."
+msgru "Вручную вставьте модуль качества в ячейку для модулей."
+msgstr "Ručno ubaci modul za kvalitet u mesto za modul."
+
+msgctxt "achievement-description.look-at-my-shiny-rare-armor"
+msgen "Equip rare or better quality of power armor MK2 or mech armor."
+msgru "Экипируйтесь в редкую или более лучшего качества силовую броню МК2 или меха-броню."
+msgstr "Opremi električni oklop MK2 ili meha-oklop retkog ili boljeg kvaliteta."
+
+msgctxt "achievement-description.my-modules-are-legendary"
+msgen "Craft a legendary quality module 3."
+msgru "Создайте легендарный модуль качества 3."
+msgstr "Napravi legendarni modul za kvalitet 3."
+
+msgctxt "achievement-description.no-room-for-more"
+msgen "Fill every tile of legendary mech armor with legendary equipment."
+msgru "Заполните каждую клетку легендарной меха-брони легендарным снаряжением."
+msgstr "Popuni svako polje legendarnog meha-oklopa legendarnom opremom."
+
+msgctxt "achievement-description.fusion-power"
+msgen "Start producing electric power by fusion powerplant."
+msgru "Начните производство электроэнергии термоядерной электростанцией."
+msgstr "Započni proizvodnju električne energije fuzionom elektranom."
+
+msgctxt "achievement-description.shattered-planet-1"
+msgen "Travel 10 000 km towards the shattered planet."
+msgru "Пролетите 10 000 км по направлению к разрушенной планете."
+msgstr "Pređi 10 000 km ka razbijenoj planeti."
+
+msgctxt "achievement-description.shattered-planet-2"
+msgen "Travel 30 000 km towards the shattered planet."
+msgru "Пролетите 30 000 км по направлению к разрушенной планете."
+msgstr "Pređi 30 000 km ka razbijenoj planeti."
+
+msgctxt "achievement-description.shattered-planet-3"
+msgen "Travel 60 000 km towards the shattered planet."
+msgru "Пролетите 60 000 км по направлению к разрушенной планете."
+msgstr "Pređi 60 000 km ka razbijenoj planeti."
+
+msgctxt "achievement-description.it-stinks-and-they-do-like-it"
+msgen "Attract a group of pentapods using spores."
+msgru "Привлеките группу пятиногов с помощью спор."
+msgstr "Privuci grupu petonožaca pomoću spora."
+
+msgctxt "achievement-description.get-off-my-lawn"
+msgen "Disturb a demolisher by building on its territory."
+msgru "Потревожьте разрушителя, построив на его территории."
+msgstr "Uznemiri uništavača gradnjom na njegovoj teritoriji."
+
+msgctxt "agricultural-tower-gui.input"
+msgen "Input"
+msgru "Вход"
+msgstr "Ulaz"
+
+msgctxt "agricultural-tower-gui.output"
+msgen "Output"
+msgru "Выход"
+msgstr "Izlaz"
+
+msgctxt "agricultural-tower-gui.seeds"
+msgen "Seeds"
+msgru "Семена"
+msgstr "Seme"
+
+msgctxt "agricultural-tower-gui.seeds-description"
+msgen "Possible inputs"
+msgru "Возможные входы"
+msgstr "Mogući ulazi"
+
+msgctxt "agricultural-tower-gui.modules"
+msgen "Modules"
+msgru "Модули"
+msgstr "Moduli"
+
+msgctxt "mod-name.space-age"
+msgen "Space Age"
+msgru "Space Age"
+msgstr "Space Age"
+
+msgctxt "mod-description.space-age"
+msgen "Sky is not the limit!"
+msgru "Небо - не предел!"
+msgstr "Ni nebo nije granica!"
+
+msgctxt "space-location-name.vulcanus"
+msgen "Vulcanus"
+msgru "Вулкан"
+msgstr "Vulcanus"
+
+msgctxt "space-location-name.gleba"
+msgen "Gleba"
+msgru "Глеба"
+msgstr "Gleba"
+
+msgctxt "space-location-name.fulgora"
+msgen "Fulgora"
+msgru "Фульгора"
+msgstr "Fulgora"
+
+msgctxt "space-location-name.aquilo"
+msgen "Aquilo"
+msgru "Аквило"
+msgstr "Aquilo"
+
+msgctxt "space-location-name.solar-system-edge"
+msgen "Solar system edge"
+msgru "Граница солнечной системы"
+msgstr "Rub Sunčevog sistema"
+
+msgctxt "space-location-name.shattered-planet"
+msgen "Shattered planet"
+msgru "Разрушенная планета"
+msgstr "Razbijena planeta"
+
+msgctxt "space-location-description.vulcanus"
+msgen "A hot volcanic planet with mountainous volcanoes, rivers of lava, plains of ash, and sulfuric acid geysers. Rich in metals. Lava can only be crossed by elevated rail."
+msgru "Горячая вулканическая планета с горными вулканами, реками лавы, равнинами пепла и гейзерами серной кислоты. Богата металлами. Лаву можно пересечь только по надземной железной дороге."
+msgstr "Vrela vulkanska planeta sa planinskim vulkanima, rekama lave, ravnicama pepela i gejzirima sumporne kiseline. Bogata metalima. Lava se može preći samo podignutom prugom."
+
+msgctxt "space-location-description.gleba"
+msgen "A humid swampy planet with deep bogs. Wetland can support agriculture but is difficult to build on, it can be landfilled but stone is scarce.\nSnaking hills have stone and are better to build on but can't support agriculture."
+msgru "Влажная болотистая планета с водоёмами, богатыми питательными веществами. На заболоченной местности можно заниматься сельским хозяйством, но строить там сложно. Её можно засыпать землей, но камня не хватает.\nИзвилистые холмы богаты камнем, и на них удобнее строить, но они не подходят для сельского хозяйства."
+msgstr "Vlažna močvarna planeta sa dubokim tresetištima. Močvarno tlo je pogodno za poljoprivredu, ali je teško za gradnju; može se nasuti, ali kamena je malo.\nVijugava brda imaju kamena i bolja su za gradnju, ali na njima nema poljoprivrede."
+
+msgctxt "space-location-description.fulgora"
+msgen "A dry wind-swept planet with lightning storms on plateaus, and oceans of oil that can be bridged by elevated rails.\nThere appear to be some ruins."
+msgru "Сухая, продуваемая ветрами планета с грозами на плоскогорьях и океанами нефти, через которые можно перебросить надземные рельсы.\nПохоже, что здесь есть какие-то руины."
+msgstr "Suva, vetrovita planeta sa olujama munja na visoravnima i okeanima nafte koji se mogu premostiti podignutom prugom.\nIzgleda da ima nekih ruševina."
+
+msgctxt "space-location-description.aquilo"
+msgen "A freezing wasteland with oceans of liquid ammonia and fluorine vents. Structures and belts will freeze if not heated by adjacent heat pipe or other hot structures."
+msgru "Замерзающая пустошь с океанами жидкого аммиака и фторными источниками. Структуры и конвейеры замерзают, если их не обогревают соседние тепловые трубы или другие горячие структуры."
+msgstr "Zaleđena pustoš sa okeanima tečnog amonijaka i odušcima fluora. Građevine i trake se lede ako ih ne greju susedne toplotne cevi ili druge vruće građevine."
+
+msgctxt "space-location-description.solar-system-edge"
+msgen "The end! Or rather, a new beginning. Building a space platform capable of surviving this far beyond the relative safety of the crash landing site proves your capability to travel anywhere else in the great depths of interstellar space beyond. For a space platform to survive this trip, it would need to be particularly self-sufficient and have the tools needed to turn the large, dangerous asteroids along the way into usable resources."
+msgru "Конец! Или, скорее, новое начало. Создание космической платформы, способной выжить так далеко за пределами относительной безопасности места аварийной посадки, доказывает вашу способность путешествовать в любом месте огромных глубин межзвёздного пространства. Чтобы космическая платформа выдержала такое путешествие, она должна быть самодостаточной и обладать инструментами, необходимыми для превращения крупных и опасных астероидов, встречающихся на пути, в полезные ресурсы."
+msgstr "Kraj! Ili bolje, novi početak. Izgradnja svemirske platforme sposobne da preživi ovako daleko od relativne sigurnosti mesta pada dokazuje da možeš otputovati bilo gde u velikim dubinama međuzvezdanog prostora. Da bi preživela ovaj put, platforma mora biti naročito samodovoljna i imati alate kojima velike, opasne asteroide usput pretvara u upotrebljive resurse."
+
+msgctxt "space-location-description.shattered-planet"
+msgen "A mysterious remnant of a former world far in the depths of interstellar space. Its remnants, floating in the space it once occupied, hold the resources to unlock powerful technologies. However, accessing them is not without risk..."
+msgru "Таинственные остатки бывшего мира, находящиеся далеко в глубинах межзвёздного пространства. Его остатки, плавающие в пространстве, которое он когда-то занимал, хранят ресурсы для открытия мощных технологий. Однако доступ к ним сопряжён с немалым риском..."
+msgstr "Tajanstveni ostatak nekadašnjeg sveta daleko u dubinama međuzvezdanog prostora. Njegovi ostaci, koji plutaju tamo gde je nekada bio, kriju resurse za otključavanje moćnih tehnologija. Ipak, doći do njih nije bez rizika..."
+
+msgctxt "tips-and-tricks-item-name.fulgora-briefing"
+msgen "Fulgora briefing"
+msgru "Инструктаж по Фульгоре"
+msgstr "Upoznavanje sa Fulgorom"
+
+msgctxt "tips-and-tricks-item-name.lightning-mechanics"
+msgen "Lightning mechanics"
+msgru "Механика молний"
+msgstr "Mehanika munja"
+
+msgctxt "tips-and-tricks-item-name.gleba-briefing"
+msgen "Gleba briefing"
+msgru "Инструктаж по Глебе"
+msgstr "Upoznavanje sa Glebom"
+
+msgctxt "tips-and-tricks-item-name.agriculture"
+msgen "Agriculture"
+msgru "Сельское хозяйство"
+msgstr "Poljoprivreda"
+
+msgctxt "tips-and-tricks-item-name.vulcanus-briefing"
+msgen "Vulcanus briefing"
+msgru "Инструктаж по Вулкану"
+msgstr "Upoznavanje sa Vulcanusom"
+
+msgctxt "tips-and-tricks-item-name.lava-processing"
+msgen "Lava processing"
+msgru "Переработка лавы"
+msgstr "Prerada lave"
+
+msgctxt "tips-and-tricks-item-name.aquilo-briefing"
+msgen "Aquilo briefing"
+msgru "Инструктаж по Аквило"
+msgstr "Upoznavanje sa planetom Aquilo"
+
+msgctxt "tips-and-tricks-item-name.heating-mechanics"
+msgen "Heating mechanics"
+msgru "Механика нагрева"
+msgstr "Mehanika grejanja"
+
+msgctxt "tips-and-tricks-item-name.space-platform"
+msgen "Space platform"
+msgru "Космическая платформа"
+msgstr "Svemirska platforma"
+
+msgctxt "tips-and-tricks-item-name.orbital-logistics"
+msgen "Orbital logistics"
+msgru "Орбитальная логистика"
+msgstr "Orbitalna logistika"
+
+msgctxt "tips-and-tricks-item-name.removing-trash-in-space"
+msgen "Removing trash in space"
+msgru "Удаление мусора в космосе"
+msgstr "Uklanjanje otpada u svemiru"
+
+msgctxt "tips-and-tricks-item-name.asteroid-defense"
+msgen "Asteroid defense"
+msgru "Защита от астероидов"
+msgstr "Odbrana od asteroida"
+
+msgctxt "tips-and-tricks-item-name.space-science"
+msgen "Space science"
+msgru "Космическая наука"
+msgstr "Svemirska nauka"
+
+msgctxt "tips-and-tricks-item-name.spoilables"
+msgen "Spoilables"
+msgru "Портящиеся предметы"
+msgstr "Kvarljivi predmeti"
+
+msgctxt "tips-and-tricks-item-name.spoilables-result"
+msgen "Spoilage percentage in production"
+msgru "Процент порчи в продукции"
+msgstr "Procenat kvarenja u proizvodnji"
+
+msgctxt "tips-and-tricks-item-name.spoilables-research"
+msgen "Spoilables and research"
+msgru "Порча и исследования"
+msgstr "Kvarljivi predmeti i istraživanje"
+
+msgctxt "tips-and-tricks-item-description.production-entity-list"
+msgen "[entity=electric-mining-drill] Electric mining drill \n[entity=big-mining-drill] Big mining drill \n[entity=pumpjack] Pumpjack \n[entity=assembling-machine-2] Assembling machine 2 \n[entity=assembling-machine-3] Assembling machine 3 \n[entity=electric-furnace] Electric furnace \n[entity=recycler] Recycler \n[entity=chemical-plant] Chemical plant \n[entity=centrifuge] Centrifuge \n[entity=crusher] Crusher \n[entity=foundry] Foundry \n[entity=agricultural-tower] Agricultural tower \n[entity=electromagnetic-plant] Electromagnetic plant \n[entity=cryogenic-plant] Cryogenic plant"
+msgru "[entity=electric-mining-drill] Электрический бур \n[entity=big-mining-drill] Большой бур \n[entity=pumpjack] Насосная станция \n[entity=assembling-machine-2] Сборочный автомат 2 \n[entity=assembling-machine-3] Сборочный автомат 3 \n[entity=electric-furnace] Электрическая печь \n[entity=recycler] Переработчик \n[entity=chemical-plant] Химический завод \n[entity=centrifuge] Центрифуга \n[entity=crusher] Дробилка \n[entity=foundry] Литейная \n[entity=agricultural-tower] Сельскохозяйственная башня \n[entity=electromagnetic-plant] Электромагнитный завод \n[entity=cryogenic-plant] Криогенный завод"
+msgstr "[entity=electric-mining-drill] Električna bušilica \n[entity=big-mining-drill] Velika bušilica \n[entity=pumpjack] Naftna pumpa \n[entity=assembling-machine-2] Mašina za sklapanje 2 \n[entity=assembling-machine-3] Mašina za sklapanje 3 \n[entity=electric-furnace] Električna peć \n[entity=recycler] Reciklator \n[entity=chemical-plant] Hemijska fabrika \n[entity=centrifuge] Centrifuga \n[entity=crusher] Drobilica \n[entity=foundry] Livnica \n[entity=agricultural-tower] Poljoprivredni toranj \n[entity=electromagnetic-plant] Elektromagnetna fabrika \n[entity=cryogenic-plant] Kriogena fabrika"
+
+msgctxt "tips-and-tricks-item-description.fulgora-briefing"
+msgen "[planet=fulgora] is a dry barren planet with no signs of life and dangerous lightning activity in the frequent night cycles.\n[entity=solar-panel] is much less effective however lightning can be collected by [entity=lightning-rod] and stored in [entity=accumulator].\nThere are no natural resources found anywhere on the planet. The only things available are leftovers in the form of [entity=scrap].\nWhat might have been oceans is now full of [fluid=heavy-oil] that can be extracted by [entity=offshore-pump].\n[tile=oil-ocean-shallow] isn't landfillable until much later but it can be crossed by elevated rails. Building [entity=rail-support] on deep parts of the ocean will require additional research."
+msgru "[planet=fulgora] - сухая бесплодная планета без признаков жизни, с опасной активностью молний в частых ночных циклах.\n[entity=solar-panel] гораздо менее эффективна, однако молнии можно собирать с помощью [entity=lightning-rod] и хранить энергию в [entity=accumulator].\nНа планете нет природных ресурсов. Единственное, что доступно - это [entity=scrap].\nТо, что могло быть океанами, теперь заполняет [fluid=heavy-oil], который можно добыть с помощью [entity=offshore-pump].\n[tile=oil-ocean-shallow] невозможно засыпать, но позже его можно будет пересечь с помощью надземных рельсов. Строительство [entity=rail-support] в глубоких частях океана потребует дополнительных исследований."
+msgstr "[planet=fulgora] je suva, pusta planeta bez znakova života, sa opasnim munjama tokom čestih noćnih ciklusa.\n[entity=solar-panel] je mnogo manje efikasan, ali munje se mogu sakupljati pomoću [entity=lightning-rod] i čuvati u [entity=accumulator].\nNa planeti nema prirodnih resursa. Jedino što postoji su ostaci u vidu [entity=scrap].\nOno što su nekada možda bili okeani sada je puno [fluid=heavy-oil], koje se vadi pomoću [entity=offshore-pump].\n[tile=oil-ocean-shallow] se dugo ne može nasuti, ali se može preći podignutom prugom. Za gradnju [entity=rail-support] na dubokim delovima okeana potrebno je dodatno istraživanje."
+
+msgctxt "tips-and-tricks-item-description.lightning-mechanics"
+msgen "[entity=lightning-rod] protects a small area from lightning strikes and converts the energy into the electric network.\nLightning generates a large amount of energy for a short period. Having more [entity=accumulator] will allow better usage of every lightning strike.\nIt can be later replaced by a more efficient [entity=lightning-collector]."
+msgru "[entity=lightning-rod] защищает небольшой участок от ударов молний и передаёт энергию в электрическую сеть.\nМолния генерирует большое количество энергии в течение короткого периода времени. Наличие большего количества [entity=accumulator] позволит лучше использовать каждый удар молнии.\nВпоследствии его можно заменить на более эффективный [entity=lightning-collector]."
+msgstr "[entity=lightning-rod] štiti malo područje od udara munje i njenu energiju šalje u električnu mrežu.\nMunja za kratko vreme daje veliku količinu energije. Više [entity=accumulator] omogućava bolje iskorišćenje svakog udara.\nKasnije se može zameniti efikasnijim [entity=lightning-collector]."
+
+msgctxt "tips-and-tricks-item-description.gleba-briefing"
+msgen "[planet=gleba] is a humid swampy planet with rich exotic vegetation that can be cultivated using [entity=agricultural-tower] and processed in the [entity=biochamber].\nYou can't find [entity=iron-ore], [entity=copper-ore], [entity=crude-oil], [entity=coal], and [entity=uranium-ore] there but plants provide alternative ways of producing needed items.\nMost of the items from agriculture come with the added challenge of spoiling over time. Even [item=agricultural-science-pack] has limited lifespan and can't be stockpiled.\nLarge 5-legged creatures are native species of this planet. [entity=solar-panel] is weaker but still usable."
+msgru "[planet=gleba] - влажная болотистая планета с богатой экзотической растительностью, которую можно выращивать с помощью [entity=agricultural-tower] и отправлять на переработку в [entity=biochamber].\nЗдесь отсутствует [entity=iron-ore], [entity=copper-ore], [entity=crude-oil], [entity=coal] и [entity=uranium-ore], но растения обеспечивают альтернативные способы производства необходимых предметов.\nБольшинство предметов сельского хозяйства имеют дополнительную проблему - они портятся со временем. Даже [item=agricultural-science-pack] имеет ограниченный срок службы и не может быть накоплен.\nБольшие пятиногие существа являются родным видом для этой планеты. [entity=solar-panel] слабее, но всё ещё пригодна для использования."
+msgstr "[planet=gleba] je vlažna močvarna planeta sa bujnim egzotičnim rastinjem koje se može uzgajati pomoću [entity=agricultural-tower] i prerađivati u [entity=biochamber].\nTamo nema [entity=iron-ore], [entity=copper-ore], [entity=crude-oil], [entity=coal] ni [entity=uranium-ore], ali biljke nude druge načine za proizvodnju potrebnih predmeta.\nVećina poljoprivrednih predmeta vremenom se kvari. Čak i [item=agricultural-science-pack] ima ograničen rok trajanja i ne može se gomilati.\nVelika petonoga stvorenja su domaće vrste ove planete. [entity=solar-panel] je slabiji, ali još uvek upotrebljiv."
+
+msgctxt "tips-and-tricks-item-description.agriculture"
+msgen "Seeds planted into seedable soil grow into trees that can be harvested. [entity=agricultural-tower] automates planting seeds.\n[entity=yumako-tree] can grow on [tile=natural-yumako-soil]. It produces [item=yumako] which contains [item=yumako-seed] to replant the tree.\nThe plantation can be extended by landfilling nearby [tile=wetland-yumako] by [item=artificial-yumako-soil]. These areas are yellow on the map.\n[entity=jellystem] can grow on [tile=natural-jellynut-soil]. It produces [item=jellynut] which contains [item=jellynut-seed] to replant the tree.\nThe plantation can be extended by landfilling nearby [tile=wetland-jellynut] by [item=artificial-jellynut-soil]. These areas are magenta on the map."
+msgru "Посаженные в подходящую почву семена вырастают в деревья, которые могут быть собраны. [entity=agricultural-tower] автоматизирует посадку семян.\n[entity=yumako-tree] может расти на [tile=natural-yumako-soil]. Оно производит [item=yumako], которое содержит [item=yumako-seed] для посадки дерева снова.\nПлантацию можно расширить, засыпав близлежащее [tile=wetland-yumako] с помощью [item=artificial-yumako-soil]. Эти области показаны жёлтым цветом на карте.\n[entity=jellystem] может расти на [tile=natural-jellynut-soil]. Он производит [item=jellynut], который содержит [item=jellynut-seed], чтобы посадить его заново.\nПлантацию можно расширить, засыпав близлежащее [tile=wetland-jellynut] с помощью [item=artificial-jellynut-soil]. Эти области показаны пурпурным цветом на карте."
+msgstr "Seme posađeno u pogodno zemljište izrasta u drveće koje se može brati. [entity=agricultural-tower] automatizuje sadnju.\n[entity=yumako-tree] raste na [tile=natural-yumako-soil]. Daje [item=yumako], koji sadrži [item=yumako-seed] za ponovnu sadnju.\nPlantaža se može proširiti nasipanjem obližnjeg [tile=wetland-yumako] pomoću [item=artificial-yumako-soil]. Ta područja su žuta na mapi.\n[entity=jellystem] raste na [tile=natural-jellynut-soil]. Daje [item=jellynut], koji sadrži [item=jellynut-seed] za ponovnu sadnju.\nPlantaža se može proširiti nasipanjem obližnjeg [tile=wetland-jellynut] pomoću [item=artificial-jellynut-soil]. Ta područja su purpurna na mapi."
+
+msgctxt "tips-and-tricks-item-description.vulcanus-briefing"
+msgen "[planet=vulcanus] is a hot planet without [fluid=water], you can't find [entity=crude-oil] or [entity=uranium-ore] there but it contains several new [tooltip=resources,tips-and-tricks-item-description.vulcanus-resources].\n[fluid=lava] is an infinite resource of minerals as a substitute for patches of [item=stone], [item=iron-ore], and [item=copper-ore]. Those can be found in raw form only in [entity=big-volcanic-rock].\n[entity=solar-panel] is much more effective. The environment is inhospitable with mountainous volcanoes, rivers of lava, plains of ash, and sulfuric acid geysers.\n[tile=lava] isn't landfillable until much later but it can be crossed by elevated rails."
+msgru "[planet=vulcanus] - горячая планета, [fluid=water] отсутствует, [entity=crude-oil] или [entity=uranium-ore] тоже, но есть несколько новых [tooltip=resources,tips-and-tricks-item-description.vulcanus-resources].\n[fluid=lava] - бесконечный ресурс минералов, заменяющий [item=stone], [item=iron-ore] и [item=copper-ore]. В сыром виде её содержит только [entity=big-volcanic-rock].\n[entity=solar-panel] здесь гораздо эффективнее. Окружающая среда негостеприимна: горные вулканы, реки лавы, равнины пепла и гейзеры серной кислоты.\n[tile=lava] нельзя засыпать, но гораздо позже её можно будет пересечь по надземным рельсам."
+msgstr "[planet=vulcanus] je vrela planeta bez [fluid=water]; tamo nema [entity=crude-oil] ni [entity=uranium-ore], ali ima nekoliko novih [tooltip=resursa,tips-and-tricks-item-description.vulcanus-resources].\n[fluid=lava] je neiscrpan izvor minerala i zamena za nalazišta [item=stone], [item=iron-ore] i [item=copper-ore]. U sirovom obliku oni se nalaze samo u [entity=big-volcanic-rock].\n[entity=solar-panel] je mnogo efikasniji. Okruženje je negostoljubivo: planinski vulkani, reke lave, ravnice pepela i gejziri sumporne kiseline.\n[tile=lava] se dugo ne može nasuti, ali se može preći podignutom prugom."
+
+msgctxt "tips-and-tricks-item-description.vulcanus-resources"
+msgen "Vulcanus resources:\n[entity=sulfuric-acid-geyser] Sulfuric acid geyser \n[entity=calcite] Calcite \n[entity=tungsten-ore] Tungsten ore"
+msgru "Ресурсы Вулкана:\n[entity=sulfuric-acid-geyser] Гейзер серной кислоты \n[entity=calcite] Кальцит \n[entity=tungsten-ore] Вольфрамовая руда"
+msgstr "Resursi Vulcanusa:\n[entity=sulfuric-acid-geyser] Gejzir sumporne kiseline \n[entity=calcite] Kalcit \n[entity=tungsten-ore] Ruda volframa"
+
+msgctxt "tips-and-tricks-item-description.lava-processing"
+msgen "[fluid=lava] can be pumped by [entity=offshore-pump] and processed in [entity=foundry] into [item=stone], [fluid=molten-iron] and [fluid=molten-copper].\nIt is possible to remove waste items by moving them directly into [tile=lava]."
+msgru "[entity=offshore-pump] может качать [fluid=lava] в [entity=foundry] для переработки в [item=stone], [fluid=molten-iron] и [fluid=molten-copper].\nУдалить отходы можно, переместив их прямо в [tile=lava]."
+msgstr "[fluid=lava] se pumpa pomoću [entity=offshore-pump] i prerađuje u [entity=foundry] u [item=stone], [fluid=molten-iron] i [fluid=molten-copper].\nSuvišnih predmeta možeš se rešiti tako što ih ubaciš pravo u [tile=lava]."
+
+msgctxt "tips-and-tricks-item-description.aquilo-briefing"
+msgen "[planet=aquilo] is a freezing wasteland with ammoniacal oceans. It is the most distant planet where the usage of [entity=solar-panel] is practically impossible.\n[entity=logistic-robot] and [entity=construction-robot] are much weaker here.\nThe only familiar resource here is [entity=crude-oil] so the base will be dependent on planetary logistics. The player could end up stranded without enough support from other planets!\nThe surface is quite small and needs to be expanded. Oceans can be landfilled by [item=ice-platform] to be walkable. [item=concrete] is used as a foundation for buildings and protects the ice from melting.\nEntities need to be heated to operate using [entity=heating-tower] and [entity=heat-pipe]."
+msgru "[planet=aquilo] - это ледяная пустошь с аммиачными океанами. Это самая отдалённая планета, где [entity=solar-panel] почти бесполезна.\n[entity=logistic-robot] и [entity=construction-robot] здесь гораздо слабее.\nЕдинственный привычный ресурс здесь - [entity=crude-oil], поэтому база будет зависеть от планетарной логистики. Игрок может оказаться на мели, если не получит достаточной поддержки с других планет.\nПоверхность довольно мала и нуждается в расширении. Океаны могут быть засыпаны [item=ice-platform], чтобы по ним можно было ходить. [item=concrete] используется в качестве фундамента для зданий и защищает лёд от таяния.\nДля работы объектов необходимо обогревать их с помощью [entity=heating-tower] и [entity=heat-pipe]."
+msgstr "[planet=aquilo] je zaleđena pustoš sa amonijačnim okeanima. To je najudaljenija planeta, na kojoj je [entity=solar-panel] praktično neupotrebljiv.\n[entity=logistic-robot] i [entity=construction-robot] su ovde mnogo slabiji.\nJedini poznati resurs je [entity=crude-oil], pa će baza zavisiti od međuplanetarne logistike. Bez dovoljne podrške sa drugih planeta igrač može ostati zaglavljen!\nPovršina je prilično mala i mora se proširiti. Okeani se mogu prekriti pomoću [item=ice-platform] da bi se po njima hodalo. [item=concrete] služi kao temelj za građevine i čuva led od topljenja.\nObjekti se moraju grejati da bi radili, pomoću [entity=heating-tower] i [entity=heat-pipe]."
+
+msgctxt "tips-and-tricks-item-description.heating-mechanics"
+msgen "[entity=heating-tower] can generate heat from fuel and does not stop burning when at maximum temperature.\nIt uses [entity=heat-pipe] to transfer heat into other entities.\nEvery entity needs to be touching a heat source in order to not freeze.\nThe exception is electric poles, [entity=solar-panel] and [entity=accumulator]."
+msgru "[entity=heating-tower] может генерировать тепло из топлива и не прекращает гореть при достижении максимальной температуры.\n[entity=heat-pipe] используется для передачи тепла другим объектам.\nКаждый объект должен касаться источника тепла, чтобы не замёрзнуть.\nИсключения составляют опоры ЛЭП, [entity=solar-panel] и [entity=accumulator]."
+msgstr "[entity=heating-tower] može da proizvodi toplotu sagorevanjem goriva i ne prestaje sa sagorevanjem ni kada dostigne maksimalnu temperaturu.\nKoristi [entity=heat-pipe] za prenos toplote na druge objekte.\nSvaki objekat mora biti u dodiru sa izvorom toplote kako se ne bi zamrznuo.\nIzuzetak su električne bandere, [entity=solar-panel] i [entity=accumulator]."
+
+msgctxt "tips-and-tricks-item-description.space-platform"
+msgen "Space platform is built remotely, with construction materials delivered by rockets. It can be used to transport players and cargo between planets.\n\n- [item=space-platform-starter-pack] is used to initialize platform, which is then expanded using [item=space-platform-foundation].\n- [entity=asteroid-collector] catches asteroids from space for materials.\n- [entity=crusher] is used to crush asteroids for resources."
+msgru "Космическая платформа строится дистанционно, строительные материалы доставляются ракетами. Она может использоваться для транспортировки игроков и грузов между планетами.\n\n- [item=space-platform-starter-pack] используется для инициализации платформы, для расширения используется [item=space-platform-foundation].\n- [entity=asteroid-collector] ловит астероиды из космоса для получения материалов.\n- [entity=crusher] используется для дробления астероидов для получения ресурсов."
+msgstr "Svemirska platforma se gradi na daljinu, a građevinski materijal dopremaju rakete. Može prevoziti igrače i teret između planeta.\n\n- [item=space-platform-starter-pack] služi za osnivanje platforme, koja se zatim širi pomoću [item=space-platform-foundation].\n- [entity=asteroid-collector] hvata asteroide iz svemira radi materijala.\n- [entity=crusher] drobi asteroide radi resursa."
+
+msgctxt "tips-and-tricks-item-description.orbital-logistics"
+msgen "[entity=space-platform-hub] can request items from the logistic network to be delivered by rockets. It is possible to auto-request missing construction materials.\n[entity=rocket-silo] can be set to automatically fulfill requests from space platforms.\n[entity=cargo-landing-pad] can request items from a space platform orbiting its planet, unless it is already requesting the item on this planet.\n__CONTROL__stack-transfer__ in the space platform hub GUI transfers a single stack manually to planet. Items will appear in [entity=cargo-pod-container] on starting coordinates."
+msgru "[entity=space-platform-hub] может запрашивать предметы из логистической сети для доставки ракетами. Можно автоматически запрашивать недостающие строительные материалы.\n[entity=rocket-silo] может быть настроена на автоматическое выполнение запросов космических платформ.\n[entity=cargo-landing-pad] может запрашивать предметы с космической платформы, находящейся на орбите планеты, если только она уже не запрашивает предметы на этой планете.\n__CONTROL__stack-transfer__ в интерфейсе хаба космической платформы вручную переносит одну пачку на планету. Предметы попадут в [entity=cargo-pod-container] на стартовых координатах."
+msgstr "[entity=space-platform-hub] može tražiti predmete iz logističke mreže, koje isporučuju rakete. Građevinski materijal koji nedostaje može se tražiti automatski.\n[entity=rocket-silo] se može podesiti da automatski ispunjava zahteve svemirskih platformi.\n[entity=cargo-landing-pad] može tražiti predmete sa svemirske platforme u orbiti svoje planete, osim ako platforma već traži taj predmet na toj planeti.\n__CONTROL__stack-transfer__ u interfejsu haba svemirske platforme ručno šalje jednu gomilu na planetu. Predmeti će se pojaviti u [entity=cargo-pod-container] na početnim koordinatama."
+
+msgctxt "tips-and-tricks-item-description.removing-trash-in-space"
+msgen "[entity=inserter] can be used to remove waste items by moving them into the void of space."
+msgru "[entity=inserter] можно использовать для удаления ненужных предметов, перемещая их в пустоту космоса."
+msgstr "[entity=inserter] se može koristiti za uklanjanje otpada tako što ga izbacuje u svemirsku prazninu."
+
+msgctxt "tips-and-tricks-item-description.asteroid-defense"
+msgen "[entity=gun-turret] can be used to break larger asteroids into asteroid chunks. These can be picked by [entity=asteroid-collector] and processed on the platform for resources. Larger asteroids damage the platform on impact."
+msgru "[entity=gun-turret] может использоваться для разбивания крупных астероидов на куски. [entity=asteroid-collector] собирает куски для переработки на платформе для получения ресурсов. Более крупные астероиды повреждают платформу при столкновении."
+msgstr "[entity=gun-turret] može razbijati veće asteroide u komade. Njih sakuplja [entity=asteroid-collector], a platforma ih prerađuje u resurse. Veći asteroidi pri udaru oštećuju platformu."
+
+msgctxt "tips-and-tricks-item-description.space-science"
+msgen "In Space Age, [item=space-science-pack] can only be produced on a space platform using processed asteroid chunks."
+msgru "В Space Age [item=space-science-pack] можно производить только на космической платформе, используя переработанные куски астероидов."
+msgstr "U Space Age, [item=space-science-pack] se može proizvoditi samo na svemirskoj platformi, od prerađenih komada asteroida."
+
+msgctxt "tips-and-tricks-item-description.spoilables"
+msgen "An item with [img=utility/tooltip_category_spoilable] spoilable property has a limited lifespan. When the time expires, the item spoils into a different one, like [item=spoilage].\nAn item with higher quality stays fresh for a longer time."
+msgru "Предмет со свойством [img=utility/tooltip_category_spoilable] \"портящийся\" имеет ограниченное время жизни. По истечении этого времени предмет превращается в другой, например [item=spoilage].\nПредмет с более высоким качеством дольше остается свежим."
+msgstr "Predmet sa osobinom kvarljivosti [img=utility/tooltip_category_spoilable] ima ograničen rok trajanja. Kad vreme istekne, pretvara se u nešto drugo, na primer [item=spoilage].\nPredmet višeg kvaliteta duže ostaje svež."
+
+msgctxt "tips-and-tricks-item-description.spoilables-result"
+msgen "Spoil progress of an ingredient affects spoil progress of the product."
+msgru "Прогресс порчи ингредиента влияет на прогресс порчи готовой продукции."
+msgstr "Stepen kvarenja sastojka utiče na stepen kvarenja proizvoda."
+
+msgctxt "tips-and-tricks-item-description.spoilables-research"
+msgen "[item=agricultural-science-pack] gives less value the more it is spoiled."
+msgru "[item=agricultural-science-pack] даёт тем меньше очков исследования, чем сильнее он испортился."
+msgstr "[item=agricultural-science-pack] vredi manje što je više pokvaren."
+
+msgctxt "noise-expression.vulcanus_elevation"
+msgen "Vulcanus elevation"
+msgru "Возвышенности Вулкана"
+msgstr "Nadmorska visina Vulcanusa"
+
+msgctxt "noise-expression.vulcanus_temperature"
+msgen "Vulcanus temperature"
+msgru "Температура Вулкана"
+msgstr "Temperatura Vulcanusa"
+
+msgctxt "noise-expression.vulcanus_moisture"
+msgen "Vulcanus moisture"
+msgru "Влажность Вулкана"
+msgstr "Vlažnost Vulcanusa"
+
+msgctxt "noise-expression.vulcanus_aux"
+msgen "Vulcanus aux"
+msgru "Как на Вулкане"
+msgstr "Pomoćna vrednost Vulcanusa"
+
+msgctxt "noise-expression.gleba_elevation"
+msgen "Gleba elevation"
+msgru "Возвышенности Глебы"
+msgstr "Nadmorska visina Glebe"
+
+msgctxt "noise-expression.gleba_temperature"
+msgen "Gleba temperature"
+msgru "Тепература Глебы"
+msgstr "Temperatura Glebe"
+
+msgctxt "noise-expression.gleba_moisture"
+msgen "Gleba moisture"
+msgru "Влажность Глебы"
+msgstr "Vlažnost Glebe"
+
+msgctxt "noise-expression.gleba_aux"
+msgen "Gleba aux"
+msgru "Как на Глебе"
+msgstr "Pomoćna vrednost Glebe"
+
+msgctxt "noise-expression.gleba-plants"
+msgen "Gleba plants"
+msgru "Растения Глебы"
+msgstr "Biljke Glebe"
+
+msgctxt "noise-expression.fulgora_elevation"
+msgen "Fulgora elevation"
+msgru "Возвышенности Фульгоры"
+msgstr "Nadmorska visina Fulgore"
+
+msgctxt "noise-expression.fulgora_cliffiness"
+msgen "Fulgora cliffiness"
+msgru "Скалистость Фульгоры"
+msgstr "Litičavost Fulgore"
+
+msgctxt "noise-expression.aquilo_elevation"
+msgen "Aquilo elevation"
+msgru "Возвышенности Аквило"
+msgstr "Nadmorska visina Akvila"
+
+msgctxt "fuel-category-name.food"
+msgen "Food"
+msgru "Еда"
+msgstr "Hrana"
+
+msgctxt "fuel-category-name.nutrients"
+msgen "Nutrients"
+msgru "Питательные вещества"
+msgstr "Hranljive materije"
+
+msgctxt "fuel-category-name.fusion"
+msgen "Fusion fuel"
+msgru "Термоядерное топливо"
+msgstr "Fuziono gorivo"
+
+msgctxt "gui-rocket-silo.auto-launch-tooltip"
+msgen "Launches the rocket automatically for space platforms."
+msgru "Автоматически запускает ракеты на космические платформы."
+msgstr "Automatski lansira raketu na svemirske platforme."
+
+msgctxt "gui-map-editor-instructions.asteroid-chunks-only-buildable-on-platforms"
+msgen "Asteroid chunks can only be built on space platforms."
+msgru "Куски астероидов можно создать только на космических платформах."
+msgstr "Komadi asteroida mogu se postaviti samo na svemirskim platformama."
+
+msgctxt "gui-asteroid-collector.chunk-filter"
+msgen "Asteroid chunk filter"
+msgru "Фильтр кусков астероида"
+msgstr "Filter komada asteroida"
+
+msgctxt "gui-asteroid-collector.chunk-filter-description"
+msgen "When set the Asteroid Collector only captures these chunks."
+msgru "При заданной настройке сборщик астероидов захватывает только эти куски."
+msgstr "Kada je postavljen, sakupljač asteroida hvata samo ove komade."
+
+msgctxt "description.collection-arm-count"
+msgen "Collection arm count"
+msgru "Количество рук"
+msgstr "Broj sakupljačkih ruku"
+
+msgctxt "description.collection-arm-usage"
+msgen "Collection arm usage"
+msgru "Использование рук"
+msgstr "Upotreba sakupljačkih ruku"
+
+msgctxt "description.collection-arm-max-speed"
+msgen "Collection arm max speed"
+msgru "Макс. скорость рук"
+msgstr "Najveća brzina sakupljačkih ruku"
+
+msgctxt "description.collector-arm-storage-size"
+msgen "Collection arm storage size"
+msgru "Макс. вместимость рук"
+msgstr "Kapacitet sakupljačke ruke"
+
+msgctxt "quality-tooltip.collection-area"
+msgen "Increases the collection area at higher qualities."
+msgru "Увеличивает область сбора при более высоком качестве."
+msgstr "Viši kvalitet povećava područje sakupljanja."
+
+msgctxt "quality-tooltip.collection-arm-count"
+msgen "More arms collect asteroids at higher qualities."
+msgru "Больше рук для сбора астероидов при более высоком качестве."
+msgstr "Viši kvalitet daje više ruku za sakupljanje asteroida."
+
+msgctxt "quality-tooltip.collection-arm-max-speed"
+msgen "The collector arms move faster at higher qualities."
+msgru "Руки сборщика двигаются быстрее при более высоком качестве."
+msgstr "Viši kvalitet ubrzava sakupljačke ruke."
+
+msgctxt "quality-tooltip.storage-size"
+msgen "Increases the storage size at higher qualities."
+msgru "Увеличенная вместимость при более высоком качестве."
+msgstr "Viši kvalitet povećava kapacitet skladišta."
+
+msgctxt "quality-tooltip.collector-arm-storage-size"
+msgen "Increases the collector arm storage size at higher qualities."
+msgru "Увеличенная вместимость руки сборщика при более высоком качестве."
+msgstr "Viši kvalitet povećava kapacitet sakupljačke ruke."
+
+msgctxt "surface-name.space-platform"
+msgen "Space platform"
+msgru "Космическая платформа"
+msgstr "Svemirska platforma"
+
+msgctxt "factoriopedia-description.fusion-generator"
+msgen "Consumes plasma from the [entity=fusion-reactor] to create electric energy. Power production is nominal, but less plasma is consumed if the temperature is higher. It outputs heated coolant equal to the amount of plasma consumed that can be cooled in an [entity=cryogenic-plant]. Fusion generators can be linked and transfer plasma to each other."
+msgru "Потребляет плазму из [entity=fusion-reactor] для создания электрической энергии. Производство электроэнергии номинальное, но при более высокой температуре потребляется меньше плазмы. Вырабатывает нагретый теплоноситель, равный количеству потребленной плазмы, который может быть охлаждён в [entity=cryogenic-plant]. Термоядерные генераторы могут быть связаны между собой и передавать плазму друг другу."
+msgstr "Troši plazmu iz [entity=fusion-reactor] i proizvodi električnu energiju. Snaga je nominalna, ali se pri višoj temperaturi troši manje plazme. Ispušta zagrejano rashladno sredstvo u količini jednakoj utrošenoj plazmi, koje se može ohladiti u [entity=cryogenic-plant]. Fuzioni generatori se mogu povezati i prenositi plazmu jedan drugom."
+
+msgctxt "factoriopedia-description.fusion-reactor"
+msgen "Uses fluoroketone coolant with fusion power cells to make super-heated plasma. It can only be output directly to an [entity=fusion-generator]. The neighbor bonus with other fusion reactors greatly increases the plasma temperature without increasing the amount of coolant used."
+msgru "Использует фторкетоновый теплоноситель с термоядерными топливными элементами для получения перегретой плазмы. Её можно вывести только непосредственно на [entity=fusion-generator]. Бонус соседних термоядерных реакторов значительно повышает температуру плазмы без увеличения количества используемого теплоносителя."
+msgstr "Od fluoroketonskog rashladnog sredstva i fuzionih gorivnih ćelija pravi pregrejanu plazmu. Ona se može slati samo direktno u [entity=fusion-generator]. Bonus susednih fuzionih reaktora znatno povećava temperaturu plazme bez povećanja potrošnje rashladnog sredstva."

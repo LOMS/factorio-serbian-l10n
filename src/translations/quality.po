@@ -1,0 +1,154 @@
+msgctxt "mod-name.quality"
+msgen "Quality"
+msgru "Качество"
+msgstr "Kvalitet"
+
+msgctxt "mod-description.quality"
+msgen "Legendary!"
+msgru "Легендарное!"
+msgstr "Legendarno!"
+
+msgctxt "quality-name.normal"
+msgen "Normal"
+msgru "Обычное"
+msgstr "Običan"
+
+msgctxt "quality-name.uncommon"
+msgen "Uncommon"
+msgru "Необычное"
+msgstr "Neobičan"
+
+msgctxt "quality-name.rare"
+msgen "Rare"
+msgru "Редкое"
+msgstr "Redak"
+
+msgctxt "quality-name.epic"
+msgen "Epic"
+msgru "Эпическое"
+msgstr "Epski"
+
+msgctxt "quality-name.legendary"
+msgen "Legendary"
+msgru "Легендарное"
+msgstr "Legendaran"
+
+msgctxt "technology-name.quality-module"
+msgen "Quality module"
+msgru "Модуль качества"
+msgstr "Modul za kvalitet"
+
+msgctxt "technology-name.epic-quality"
+msgen "Epic quality"
+msgru "Эпическое качество"
+msgstr "Epski kvalitet"
+
+msgctxt "technology-name.legendary-quality"
+msgen "Legendary quality"
+msgru "Легендарное качество"
+msgstr "Legendarni kvalitet"
+
+msgctxt "technology-description.quality-module"
+msgen "A module that allows machines to make higher quality products."
+msgru "Модуль, позволяющий машинам создавать более качественную продукцию."
+msgstr "Modul koji omogućava mašinama da prave proizvode višeg kvaliteta."
+
+msgctxt "technology-description.epic-quality"
+msgen "Allows production of epic quality items."
+msgru "Позволяет производить предметы эпического качества."
+msgstr "Omogućava proizvodnju predmeta epskog kvaliteta."
+
+msgctxt "technology-description.legendary-quality"
+msgen "Allows production of legendary quality items."
+msgru "Позволяет производить предметы легендарного качества."
+msgstr "Omogućava proizvodnju predmeta legendarnog kvaliteta."
+
+msgctxt "item-name.quality-module"
+msgen "Quality module"
+msgru "Модуль качества"
+msgstr "Modul za kvalitet"
+
+msgctxt "item-name.quality-module-2"
+msgen "Quality module 2"
+msgru "Модуль качества 2"
+msgstr "Modul za kvalitet 2"
+
+msgctxt "item-name.quality-module-3"
+msgen "Quality module 3"
+msgru "Модуль качества 3"
+msgstr "Modul za kvalitet 3"
+
+msgctxt "item-description.quality-module"
+msgen "Allows machine to make higher quality products."
+msgru "Позволяет машинам создавать более качественную продукцию."
+msgstr "Omogućava mašini da pravi proizvode višeg kvaliteta."
+
+msgctxt "tips-and-tricks-item-name.quality"
+msgen "Quality"
+msgru "Качество"
+msgstr "Kvalitet"
+
+msgctxt "tips-and-tricks-item-name.quality-factoriopedia"
+msgen "Quality factoriopedia"
+msgru "Качество в Факториопедии"
+msgstr "Kvalitet u Factorio-pediji"
+
+msgctxt "tips-and-tricks-item-name.quality-modules"
+msgen "Quality modules"
+msgru "Модули качества"
+msgstr "Moduli za kvalitet"
+
+msgctxt "tips-and-tricks-item-name.quality-probabilities"
+msgen "Quality probabilities"
+msgru "Возможности качества"
+msgstr "Verovatnoće kvaliteta"
+
+msgctxt "tips-and-tricks-item-description.quality"
+msgen "Quality improves certain aspects of entities, items and equipment.\nEach entity has higher health with higher quality.\nEach entity type (apart from a few [tooltip=exceptions,tips-and-tricks-item-description.quality-bonus-exceptions]) gets its own unique bonus, like the reach of electric poles in this example.\nItems that can be used as buildable tiles can benefit from quality only as a part of other recipes. They revert to normal quality upon being placed as tiles."
+msgru "Качество улучшает некоторые аспекты объектов, предметов и снаряжения.\nКаждый объект имеет больше здоровья при более высоком качестве.\nКаждый тип объекта (за некоторыми [tooltip=исключениями,tips-and-tricks-item-description.quality-bonus-exceptions]) получает свой собственный уникальный бонус, как, например, досягаемость опор ЛЭП в этом примере.\nПредметы, которые можно использовать как плитки для строительства, могут получить преимущество от качества только в составе других рецептов. После того как они будут размещены как плитка, их качество возвращается к обычному."
+msgstr "Kvalitet poboljšava određene osobine objekata, predmeta i opreme.\nSvaki objekat višeg kvaliteta ima više zdravlja.\nSvaka vrsta objekta (osim nekoliko [tooltip=izuzetaka,tips-and-tricks-item-description.quality-bonus-exceptions]) dobija svoj jedinstveni bonus, kao što je domet bandera u ovom primeru.\nPredmeti koji se mogu postaviti kao pločice imaju korist od kvaliteta samo kao deo drugih recepata. Kada se postave kao pločice, vraćaju se na običan kvalitet."
+
+msgctxt "tips-and-tricks-item-description.quality-bonus-exceptions"
+msgen "Quality bonus exceptions:\n[entity=transport-belt] Transport belt \n[entity=pipe] Pipe \n[entity=straight-rail] Rail"
+msgru "Исключения бонусов качества:\n[entity=transport-belt] Конвейер \n[entity=pipe] Труба \n[entity=straight-rail] Рельсы"
+msgstr "Izuzeci od bonusa kvaliteta:\n[entity=transport-belt] Pokretna traka \n[entity=pipe] Cev \n[entity=straight-rail] Pruga"
+
+msgctxt "tips-and-tricks-item-description.quality-factoriopedia"
+msgen "Properties of entities, items and equipment are marked by the [img=quality_info] icon in the tooltip. \nWhen the related object is opened in Factoriopedia (__CONTROL__open-factoriopedia__), the icon can be hovered to show the specific values."
+msgru "Свойства объектов, предметов и оборудования, на которые влияет качество, отмечены значком [img=quality_info] во всплывающей подсказке.\nКогда соответствующий объект открывается в Факториопедии (__CONTROL__open-factoriopedia__), на значок можно навести курсор, чтобы увидеть конкретные значения."
+msgstr "Osobine objekata, predmeta i opreme na koje utiče kvalitet označene su ikonicom [img=quality_info] u objašnjenju. \nKada se taj objekat otvori u Factorio-pediji (__CONTROL__open-factoriopedia__), prelazom pokazivača preko ikonice prikazuju se tačne vrednosti."
+
+msgctxt "tips-and-tricks-item-description.quality-modules"
+msgen "[tooltip=Quality Modules,tips-and-tricks-item-description.quality-module-list] increase the chance of producing higher quality items in [tooltip=Production entities,tips-and-tricks-item-description.production-entity-list]."
+msgru "[tooltip=Модули качества,tips-and-tricks-item-description.quality-module-list] увеличивают шанс производства предметов более высокого качества в [tooltip=Производственных объектах,tips-and-tricks-item-description.production-entity-list]."
+msgstr "[tooltip=Moduli za kvalitet,tips-and-tricks-item-description.quality-module-list] povećavaju šansu za proizvodnju predmeta višeg kvaliteta u [tooltip=proizvodnim objektima,tips-and-tricks-item-description.production-entity-list]."
+
+msgctxt "tips-and-tricks-item-description.quality-module-list"
+msgen "[item=quality-module] Quality module \n[item=quality-module-2] Quality module 2 \n[item=quality-module-3] Quality module 3"
+msgru "[item=quality-module] Модуль качества \n[item=quality-module-2] Модуль качества 2 \n[item=quality-module-3] Модуль качества 3"
+msgstr "[item=quality-module] Modul za kvalitet \n[item=quality-module-2] Modul za kvalitet 2 \n[item=quality-module-3] Modul za kvalitet 3"
+
+msgctxt "tips-and-tricks-item-description.quality-probabilities"
+msgen "The chance of producing an item with higher quality is 1% with one [item=quality-module,quality=normal] and can go up to 25% with four [item=quality-module-3,quality=legendary].\nThere is also a small chance of skipping steps and getting higher quality directly as shown in the table."
+msgru "Шанс произвести предмет более высокого качества составляет 1% при одном [item=quality-module,quality=normal] и может увеличиться до 25% при четырех [item=quality-module-3,quality=legendary].\nТакже есть небольшой шанс пропустить шаги и получить более высокое качество напрямую, как показано в таблице."
+msgstr "Šansa da se proizvede predmet višeg kvaliteta je 1% sa jednim [item=quality-module,quality=normal] i može dostići 25% sa četiri [item=quality-module-3,quality=legendary].\nPostoji i mala šansa da se preskoče stepeni i direktno dobije viši kvalitet, kao što je prikazano u tabeli."
+
+msgctxt "tips-and-tricks-simulation.quality-calculation"
+msgen "Quality calculation"
+msgru "Подсчёт качества"
+msgstr "Računanje kvaliteta"
+
+msgctxt "tips-and-tricks-simulation.input"
+msgen "Input"
+msgru "Вход"
+msgstr "Ulaz"
+
+msgctxt "tips-and-tricks-simulation.chance"
+msgen "__1__ chance"
+msgru "Шанс на __1__"
+msgstr "Šansa: __1__"
+
+msgctxt "virtual-signal-name.signal-any-quality"
+msgen "Any quality"
+msgru "Любое качество"
+msgstr "Bilo koji kvalitet"

@@ -1,0 +1,79 @@
+msgctxt "entity-name.rail-ramp"
+msgen "Rail ramp"
+msgru "Рельсовый пандус"
+msgstr "Železnička rampa"
+
+msgctxt "entity-name.rail-ramp-remnants"
+msgen "Rail ramp remnants"
+msgru "Обломки рельсового пандуса"
+msgstr "Ostaci železničke rampe"
+
+msgctxt "entity-name.elevated-straight-rail"
+msgen "Elevated straight rail"
+msgru "Надземные прямые рельсы"
+msgstr "Podignute ravne šine"
+
+msgctxt "entity-name.elevated-half-diagonal-rail"
+msgen "Elevated half diagonal rail"
+msgru "Надземные полудиагональные рельсы"
+msgstr "Podignute poludijagonalne šine"
+
+msgctxt "entity-name.elevated-curved-rail-a"
+msgen "Elevated curved rail"
+msgru "Надземные изогнутые рельсы"
+msgstr "Podignute zakrivljene šine"
+
+msgctxt "entity-name.elevated-curved-rail-b"
+msgen "Elevated curved rail"
+msgru "Надземные изогнутые рельсы"
+msgstr "Podignute zakrivljene šine"
+
+msgctxt "entity-name.rail-support"
+msgen "Rail support"
+msgru "Опора для рельсов"
+msgstr "Nosač šina"
+
+msgctxt "entity-name.rail-support-remnants"
+msgen "Rail support remnants"
+msgru "Обломки опоры для рельсов"
+msgstr "Ostaci nosača šina"
+
+msgctxt "entity-name.elevated-rail-remnants"
+msgen "Elevated rail remnants"
+msgru "Обломки надземных рельсов"
+msgstr "Ostaci podignutih šina"
+
+msgctxt "technology-name.elevated-rail"
+msgen "Elevated rail"
+msgru "Надземные рельсы"
+msgstr "Podignute šine"
+
+msgctxt "technology-description.elevated-rail"
+msgen "Raised rail that can be placed over obstacles or water to reach new areas or make more efficient rail networks."
+msgru "Рельсы, которые можно проложить над препятствиями или водой, чтобы добраться до новых территорий или создать более эффективную железнодорожную сеть."
+msgstr "Podignute šine koje mogu biti postavljene iznad prepreka ili vode kako bi se stiglo do novih područja ili napravila efikasnija železnička mreža."
+
+msgctxt "tips-and-tricks-item-name.elevated-rails"
+msgen "Elevated rails"
+msgru "Надземные рельсы"
+msgstr "Podignute šine"
+
+msgctxt "tips-and-tricks-item-description.elevated-rails"
+msgen "Elevated rails are used to traverse impassible terrain or other obstacles.\nTo switch between ground and elevated rail press __CONTROL__toggle-rail-layer__ while in the rail building mode.\n[entity=rail-ramp] allows train to enter different rail layer. [entity=rail-support] is used to support elevated layer of rails over ground or water."
+msgru "Надземные рельсы используются для преодоления труднопроходимой местности или других препятствий.\nЧтобы переключаться между наземными и надземными рельсами, нажмите __CONTROL__toggle-rail-layer__ в режиме строительства рельсов.\n[entity=rail-ramp] позволяет поезду въехать на другой слой рельсов. [entity=rail-support] используется для поддержки надземного слоя рельсов над землей или водой."
+msgstr "Podignute šine se koriste za prelazak preko neprohodnog terena ili drugih prepreka.\nZa prebacivanje između prizemnih i podignutih šina pritisni __CONTROL__toggle-rail-layer__ u režimu gradnje šina.\n[entity=rail-ramp] omogućava vozu da pređe na drugi sloj šina. [entity=rail-support] podupire podignuti sloj šina iznad zemlje ili vode."
+
+msgctxt "mod-name.elevated-rails"
+msgen "Elevated Rails"
+msgru "Надземные рельсы"
+msgstr "Podignute šine"
+
+msgctxt "mod-description.elevated-rails"
+msgen "Mod that adds elevated rails."
+msgru "Мод, добавляющий надземные рельсы."
+msgstr "Mod koji dodaje podignute šine."
+
+msgctxt "item-description.rail"
+msgen "Use to build straight rails manually or through the rail planner.\n__CONTROL__build__ to build short paths directly.\n__CONTROL__build-ghost__ to place long ghost paths.\n__CONTROL__toggle-rail-layer__ to switch between ground and elevated paths."
+msgru "Используйте, чтобы построить рельсы вручную или при помощи планировщика.\n__CONTROL__build__ для постройки коротких путей сразу на месте.\n__CONTROL__build-ghost__ для размещения плана длинного пути.\n__CONTROL__toggle-rail-layer__ для переключения между обычными и надземными рельсами."
+msgstr "Služi za ručnu gradnju pravih šina ili gradnju pomoću planera pruge.\n__CONTROL__build__ za neposrednu gradnju kratkih deonica.\n__CONTROL__build-ghost__ za postavljanje dugih deonica od duhova.\n__CONTROL__toggle-rail-layer__ za prebacivanje između prizemnih i podignutih šina."

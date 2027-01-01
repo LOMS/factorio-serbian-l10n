@@ -1,0 +1,14 @@
+# Words that stay Latin in the Cyrillic variant, case sensitive, separated by spaces or lines.
+Factorio Wube Space Age Steam
+ALSA Alt Apple Chroma Con DirectSound GameSense Joy JSON LAN LED Linux Logitech Lua Nintendo
+OpenGL PipeWire PlayStation PulseAudio Razer Retina SDL AUDIODRIVER SteelSeries Switch TV VSync
+WASAPI Wayland Windows Xbox macOS
+CRC DLC GB GJ IP MB RAM VRAM hPa kB px fifo
+# keys, instrument names
+Tab Home End Kick Snare Hi hat High Percussion Crash Reverse cymbal Clap Shaker Triangle
+# console command arguments
+add admins cheat clear disable enable false get init mute remove string true unmute
+# names of keys on the keyboard and controller
+Escape Backspace Caps Lock Print Screen Scroll Pause Insert Page Up Delete Num Numpad Power Volume Down
+SysRq Left Right Control Shift Option Super Command Media Next Previous Rewind Fast Forward Stop Play
+Eject Search Back Refresh Bookmarks Sleep Touchpad AC Enter
