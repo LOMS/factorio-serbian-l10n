@@ -2,9 +2,13 @@
 
 Existing translations are kept. If the English text of a translated string has changed, the entry
 is marked "fuzzy". Entries no longer used by the game are commented out at the end of the file.
+
+The game version is saved to src/game-version, releases are tagged with it.
 """
+import json
+
 import po
-from common import GAME, load, modules
+from common import GAME, SRC, load, modules
 
 
 def game_modules():
@@ -37,7 +41,10 @@ def merge(english, russian, old):
 
 
 def main():
-    for module in game_modules():
+    found = game_modules()
+    info = json.loads((GAME / "data" / "base" / "info.json").read_text(encoding="utf-8-sig"))
+    (SRC / "game-version").write_text(info["version"] + "\n", encoding="utf-8", newline="\n")
+    for module in found:
         locale = GAME / "data" / module / "locale"
         old = po.load(po.path(module))
         entries = merge(load(locale / "en" / f"{module}.cfg"), load(locale / "ru" / f"{module}.cfg"), old)

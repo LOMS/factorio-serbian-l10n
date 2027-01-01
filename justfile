@@ -20,6 +20,10 @@ install *args:
 dry-run *args:
     python -B tools/install.py --dry-run {{args}}
 
+# publish a GitHub release from the pushed master, tagged with the game version or --tag <tag>
+release *args:
+    python -B tools/release.py {{args}}
+
 # translation coverage and broken tags
 check:
     python -B tools/check.py

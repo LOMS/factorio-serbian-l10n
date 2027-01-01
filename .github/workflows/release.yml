@@ -1,0 +1,45 @@
+name: release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (empty: game version, then -v2, -v3...)"
+        required: false
+
+permissions:
+  contents: write
+
+# one release at a time, so two runs cannot pick the same tag
+concurrency: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -B tools/compile.py
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          tags=$(git ls-remote --tags origin)
+          exists() { cut -f2 <<< "$tags" | grep -qxF "refs/tags/$1"; }
+          if [ -n "$TAG" ]; then
+            tag=$TAG
+            if exists "$tag"; then
+              echo "::error::Tag $tag already exists"
+              exit 1
+            fi
+          else
+            version=$(tr -d '[:space:]' < src/game-version)
+            tag=$version
+            n=2
+            while exists "$tag"; do
+              tag=$version-v$n
+              n=$((n + 1))
+            done
+          fi
+          gh release create "$tag" build/factorio-serbian-locale.zip \
+            --target "$GITHUB_SHA" --title "$tag" --generate-notes
